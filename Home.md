@@ -4,6 +4,11 @@ These pages are open for editing by the community. Please look here for details 
 
 If you find any problems with the information presented, have a clearer method of presenting the information, or want to share the configuration you use, please create pages or otherwise edit as needed.
 
+# Installation
+
+
+
+
 # Downloaders
 
 ### usenet
