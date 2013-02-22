@@ -1,0 +1,1 @@
+# Example directory structure for Windows
