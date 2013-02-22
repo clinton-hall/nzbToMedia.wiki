@@ -1,14 +1,18 @@
-Welcome to the sabToCouchPotato wiki!
+Welcome to the nzbToMedia wiki!
+
+These pages are open for editing by the community. Please look here for details on how to configure and link the various applications for efficient postprocessing of your media.
+
+If you find any problems with the information presented, have a clearer method of presenting the information, or want to share the configuration you use, please create pages or otherwise edit as needed.
 
 # Downloaders
 
-## usenet
+### usenet
 
 [SABznbd](https://github.com/clinton-hall/nzbToMedia/wiki/sabnzbd)
 
 [NZBGet](https://github.com/clinton-hall/nzbToMedia/wiki/nzbget)
 
-## torrent
+### torrent
 
 [µTorrent](https://github.com/clinton-hall/nzbToMedia/wiki/utorrent)
 
