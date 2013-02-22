@@ -6,27 +6,26 @@ Welcome to the sabToCouchPotato wiki!
 
 [SABznbd](https://github.com/clinton-hall/nzbToMedia/wiki/sabnzbd)
 
-NZBGet
+[NZBGet](https://github.com/clinton-hall/nzbToMedia/wiki/nzbget)
 
 ## torrent
 
-µTorrent
+[µTorrent](https://github.com/clinton-hall/nzbToMedia/wiki/utorrent)
 
-Transmission
+[Transmission](https://github.com/clinton-hall/nzbToMedia/wiki/transmission)
 
-Deluge
+[Deluge](https://github.com/clinton-hall/nzbToMedia/wiki/deluge)
 
 # Media Tools
 
-SickBeard
+[SickBeard](https://github.com/clinton-hall/nzbToMedia/wiki/sickbeard)
 
-CouchPotatoServer
+[CouchPotatoServer](https://github.com/clinton-hall/nzbToMedia/wiki/couchpotato)
 
 # Required Software and Dependencies
 
 # Example Directory Structure
 
-Windows
+[Windows](https://github.com/clinton-hall/nzbToMedia/wiki/windows)
 
-Linux
-
+[Linux](https://github.com/clinton-hall/nzbToMedia/wiki/linux)
