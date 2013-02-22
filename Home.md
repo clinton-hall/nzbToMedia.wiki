@@ -6,8 +6,7 @@ If you find any problems with the information presented, have a clearer method o
 
 # Installation
 
-
-
+[Installation instructions](https://github.com/clinton-hall/nzbToMedia/wiki/installation)
 
 # Downloaders
 
