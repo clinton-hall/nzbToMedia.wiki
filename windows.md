@@ -1,3 +1,3 @@
-# Example directory structure for Windows
+## Example directory structure for Windows
 
 Coming Soon
