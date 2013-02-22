@@ -28,6 +28,16 @@ If you find any problems with the information presented, have a clearer method o
 
 # Required Software and Dependencies
 
+### Torrent extraction in Windows
+
+[7-zip](http://www.7-zip.org/ "7-zip")
+
+### Torrent extraction in Linux
+
+required packages/commands
+"unrar", "unzip", "tar", "7zr"
+"7zr" is available from the p7zip package. Available on optware.
+
 # Example Directory Structure
 
 [Windows](https://github.com/clinton-hall/nzbToMedia/wiki/windows)
