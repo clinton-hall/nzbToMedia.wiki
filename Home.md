@@ -10,6 +10,28 @@ If you find any problems with the information presented, have a clearer method o
 
 # Downloaders
 
+**The following downloaders have been confirmed to work with these scripts in Linux**
+
+SABnzbd
+
+NZBGet
+
+Deluge
+
+Transmission
+
+uTorrent (can only support copy mode. UseLink=0)
+
+**The following downloaders have been confirmed to work with these scripts in Windows**
+
+SABnzbd
+
+NZBGet (requires installation of shell environment files... Still testing)
+
+Deluge (Win 8 must run in "desktop mode" not "application mode"
+
+uTorrent (can only support copy mode. UseLink=0)
+
 ### usenet
 
 [SABznbd](https://github.com/clinton-hall/nzbToMedia/wiki/sabnzbd)
