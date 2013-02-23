@@ -18,11 +18,11 @@ If you find any problems with the information presented, have a clearer method o
 
 ### torrent
 
+[Deluge](https://github.com/clinton-hall/nzbToMedia/wiki/deluge)
+
 [µTorrent](https://github.com/clinton-hall/nzbToMedia/wiki/utorrent)
 
 [Transmission](https://github.com/clinton-hall/nzbToMedia/wiki/transmission)
-
-[Deluge](https://github.com/clinton-hall/nzbToMedia/wiki/deluge)
 
 # Media Tools
 
