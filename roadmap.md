@@ -6,6 +6,7 @@
 - Remove dependencies on external libraries
 - Have a clear strategy for how to handle incoming arguments/config variables
 - Only load the code that we **need** to process an invocation
+- Clear separation of processing strategies.  Possibly driver pattern.  See discussion on [#69](https://github.com/clinton-hall/nzbToMedia/issues/69)
 
 # Road Map #
 `FILL ME IN PLEASE`
