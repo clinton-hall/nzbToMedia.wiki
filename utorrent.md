@@ -26,16 +26,18 @@ If you are using µTorrent, perform the following steps to configure postprocess
 	vi.  [Torrent] metaExtentions: all other extensions you want to be processed. other extensions will be ignored.
 		
 		.nfo,.sub,.srt,.jpg,.gif
+    
+    vii. [Torrent] uTorrentWEBui, you shouldnt have to change this value, change uTorrentUSR and uTorrentPWD to desired username and password
 
-	vii. [CouchPotato] & [SickBeard] category: you must set the category that is passed from these applications
+	viii. [CouchPotato] & [SickBeard] category: you must set the category that is passed from these applications
 		If using "blackhole-subdirectory", this is the last folder name used in the blackhole.
 		
 		e.g. tv or movies
 		
-	viii.[CouchPotato] & [SickBeard] outputDirectory: you must set the absoluet path to extract videos to.
+	ix.[CouchPotato] & [SickBeard] outputDirectory: you must set the absoluet path to extract videos to.
 		this destination, for CouchPotato, must match the CouchPotato Renamer's, "from" directory.
 		
-	ix.  [CouchPotato] & [SickBeard]: 
+	x.  [CouchPotato] & [SickBeard]: 
 		Configure the remaining settings as describes in nzbToCouchPotato and nzbToSickBeard above.
 
 
@@ -63,4 +65,4 @@ If you are using µTorrent, perform the following steps to configure postprocess
 
 5. This is mandatory if your going to use hardlinks with uTorrent, go to preferences > Advanced > Web UI
 
-    i. Set a username, password and also set an "alternative listening port" to 8090 or something easy to remember
+    i. Set a username, password and also set an "alternative listening port" to 8090 (this should correspond with what you filled in at the top of this guide, in 1. vii)
