@@ -60,3 +60,7 @@ If you are using µTorrent, perform the following steps to configure postprocess
     		/usr/local/blackhole
 
 4. Output from TorrentToMedia will be logged where the scripts reside, in a file called "postprocess.log"
+
+5. This is mandatory if your going to use hardlinks with uTorrent, go to preferences > Advanced > Web UI
+
+    i. Set a username, password and also set an "alternative listening port" to 8090 or something easy to remember
