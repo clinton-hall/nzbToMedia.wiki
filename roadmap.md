@@ -9,9 +9,12 @@
 
 # Road Map #
 `FILL ME IN PLEASE`
-v6.0 steal underwear.
-v7.0 ??
-v8.0 profit.
+- v6.0 
+  - steal underwear.
+- v7.0 
+  - ??
+- v8.0
+  - profit.
 
 # nzbToMedia Architecture #
 `Discussion place for the overall architecture of the code`
