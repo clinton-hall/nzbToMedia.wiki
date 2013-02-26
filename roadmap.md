@@ -19,3 +19,6 @@
 
 # nzbToMedia Architecture #
 `Discussion place for the overall architecture of the code`
+
+## General Workflow ##
+![nzbToMedia Workflow](http://yuml.me/7bc97a77)
