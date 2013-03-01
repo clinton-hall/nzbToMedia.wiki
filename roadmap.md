@@ -6,19 +6,20 @@
 - Remove dependencies on external libraries
 - Have a clear strategy for how to handle incoming arguments/config variables
 - Only load the code that we **need** to process an invocation
-- Clear separation of processing strategies.  Possibly driver pattern.  See discussion on [#69](https://github.com/clinton-hall/nzbToMedia/issues/69)
+- Clear separation of processing strategies.  Possibly driver pattern.  See discussion on [#69](https://github.com/clinton-hall/nzbToMedia/issues/69) Other ideas: command pattern.  Adapter factory pattern.
 
 # Road Map #
 `FILL ME IN PLEASE`
 - v6.0 
   - Extractor library
   - uTorrent support for hardlinking.
-  - other stuff in dev branch
+  - Support for scenes that reverse their filenames
 - v7.0 
   - Move logic to classes.
   - Simplify and unify things like `category_search` and other complex methods
   - Refactor code into whatever architecture is decided on below.
-  - Transcoding  
+  - Transcoding support (possibly?)
+  - Scene exceptions to handle many different kinds of strange download formats (needs research)
 - v8.0
   - ??
 
