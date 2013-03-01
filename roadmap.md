@@ -11,11 +11,16 @@
 # Road Map #
 `FILL ME IN PLEASE`
 - v6.0 
-  - steal underwear.
+  - Extractor library
+  - uTorrent support for hardlinking.
+  - other stuff in dev branch
 - v7.0 
-  - ??
+  - Move logic to classes.
+  - Simplify and unify things like `category_search` and other complex methods
+  - Refactor code into whatever architecture is decided on below.
+  - Transcoding  
 - v8.0
-  - profit.
+  - ??
 
 # nzbToMedia Architecture #
 `Discussion place for the overall architecture of the code`
