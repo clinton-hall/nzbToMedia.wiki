@@ -21,6 +21,7 @@
   - Transcoding support (possibly?)
   - More Scene exceptions to handle many different kinds of strange download formats (needs research)
   - Remove torrents after some time (process scheduling? cron? daemon?)
+  - Per-tracker settings
 - v8.0
   - ??
 
