@@ -13,13 +13,14 @@
 - v6.0 
   - Extractor library
   - uTorrent support for hardlinking.
-  - Support for scenes that reverse their filenames
+  - Initial Scene exceptions - Support for scenes that reverse their filenames
 - v7.0 
   - Move logic to classes.
   - Simplify and unify things like `category_search` and other complex methods
   - Refactor code into whatever architecture is decided on below.
   - Transcoding support (possibly?)
-  - Scene exceptions to handle many different kinds of strange download formats (needs research)
+  - More Scene exceptions to handle many different kinds of strange download formats (needs research)
+  - Remove torrents after some time (process scheduling? cron? daemon?)
 - v8.0
   - ??
 
