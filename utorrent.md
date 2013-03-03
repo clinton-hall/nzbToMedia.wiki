@@ -4,40 +4,35 @@ If you are using µTorrent, perform the following steps to configure postprocess
 
 1. Rename the autoProcessMedia.cfg.sample to autoProcessMedia.cfg and edit the parameters:
 
-	i.   [Torrent] uselink = 0
-		This option cannot be used with uTorrent as uTorrent locks files while seeding them.
-
-	ii.  [Torrent] extractiontool (Windows Only...you will need to install [7-zip](http://www.7-zip.org/ "7-zip"))
+	i.   [Torrent] uselink = 1 
 		
-		C:\Program Files\7-Zip\7z.exe' 
-		
-	iii. [Torrent] categories: all categories/labels/sub-directories used by your downloader.
+	ii.  [Torrent] categories: all categories/labels/sub-directories used by your downloader.
 		
 		music,music_videos,pictures,software
 	
-	iv.  [Torrent] compressedExtentions: all extensions you want to be identified and extracted
+	iii. [Torrent] compressedExtentions: all extensions you want to be identified and extracted
 		
 		.zip,.rar,.7z,.gz,.bz,.tar,.arj
  	
-	v.   [Torrent] mediaExtentions: all extensions you want to be identified as videos and processed.
+	iv.  [Torrent] mediaExtentions: all extensions you want to be identified as videos and processed.
 		
 		.mkv,.avi,.divx,.xvid,.mov,.wmv,.mp4,.mpg,.mpeg,.vob,.iso
 	
-	vi.  [Torrent] metaExtentions: all other extensions you want to be processed. other extensions will be ignored.
+	v.   [Torrent] metaExtentions: all other extensions you want to be processed. other extensions will be ignored.
 		
 		.nfo,.sub,.srt,.jpg,.gif
     
-    vii. [Torrent] uTorrentWEBui, you shouldnt have to change this value, change uTorrentUSR and uTorrentPWD to desired username and password
+	vi.  [Torrent] uTorrentWEBui, you shouldn't have to change this value, change uTorrentUSR and uTorrentPWD to desired username and password
 
-	viii. [CouchPotato] & [SickBeard] category: you must set the category that is passed from these applications
+	vii. [CouchPotato] & [SickBeard] category: you must set the category that is passed from these applications
 		If using "blackhole-subdirectory", this is the last folder name used in the blackhole.
 		
 		e.g. tv or movies
 		
-	ix.[CouchPotato] & [SickBeard] outputDirectory: you must set the absoluet path to extract videos to.
+	viii.[CouchPotato] & [SickBeard] outputDirectory: you must set the absoluet path to extract videos to.
 		this destination, for CouchPotato, must match the CouchPotato Renamer's, "from" directory.
 		
-	x.  [CouchPotato] & [SickBeard]: 
+	ix.  [CouchPotato] & [SickBeard]: 
 		Configure the remaining settings as describes in nzbToCouchPotato and nzbToSickBeard above.
 
 
