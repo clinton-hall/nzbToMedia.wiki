@@ -8,6 +8,9 @@ If you find any problems with the information presented, have a clearer method o
 
 [Installation instructions](https://github.com/clinton-hall/nzbToMedia/wiki/installation)
 
+[Edit autoProcessMedia.cfg](https://github.com/clinton-hall/nzbToMedia/wiki/autoProcessMedia.cfg)
+
+
 # Downloaders
 
 **The following downloaders have been confirmed to work with these scripts in Linux**
