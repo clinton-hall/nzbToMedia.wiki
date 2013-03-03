@@ -16,11 +16,11 @@ SABnzbd
 
 NZBGet
 
-Deluge
+Deluge (currently only supports copy mode. UseLink=0)
 
-Transmission
+Transmission (currently only supports copy mode. UseLink=0)
 
-uTorrent (can only support copy mode. UseLink=0)
+uTorrent (only downloader that currently allows hard-link mode. UseLink=1)
 
 **The following downloaders have been confirmed to work with these scripts in Windows**
 
@@ -30,7 +30,7 @@ NZBGet (requires installation of shell environment files... Still testing)
 
 Deluge (Win 8 must run in "desktop mode" not "application mode"
 
-uTorrent (can only support copy mode. UseLink=0)
+uTorrent
 
 ### usenet
 
@@ -56,7 +56,7 @@ uTorrent (can only support copy mode. UseLink=0)
 
 ### Torrent extraction in Windows
 
-[7-zip](http://www.7-zip.org/ "7-zip")
+All tools have been provided in nzbToMedia.
 
 ### Torrent extraction in Linux
 
