@@ -51,9 +51,15 @@ uTorrent (only Torrent provider that allows hard-link mode in Windows. UseLink=1
 
 # Media Tools
 
-[SickBeard](https://github.com/clinton-hall/nzbToMedia/wiki/sickbeard)
+[SickBeard](https://github.com/clinton-hall/nzbToMedia/wiki/sickbeard) for TV automation
 
-[CouchPotatoServer](https://github.com/clinton-hall/nzbToMedia/wiki/couchpotato)
+[CouchPotatoServer](https://github.com/clinton-hall/nzbToMedia/wiki/couchpotato) for Movie automation
+
+[HeadPhones](https://github.com/clinton-hall/nzbToMedia/wiki/HeadPhones) for Music automation
+
+[LazyLibrarian](https://github.com/clinton-hall/nzbToMedia/wiki/LazyLibrarian) for eBook automation
+
+[Mylar](https://github.com/clinton-hall/nzbToMedia/wiki/Mylar) for Comic Book automation
 
 # Required Software and Dependencies
 
