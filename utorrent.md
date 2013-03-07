@@ -43,7 +43,7 @@ If you are using µTorrent, perform the following steps to configure postprocess
  
 	i.   Set full path to script, pass paramaters as "%D" "%N" "%L" "I".
 	
-		/usr/local/utorrent/nzbToMedia/TorrentToMedia.py "%D" "%N" "%L" "I"
+		/usr/local/utorrent/nzbToMedia/TorrentToMedia.py "%D" "%N" "%L" "%I"
 	
 3. In uTorrent set the following directories.
  
