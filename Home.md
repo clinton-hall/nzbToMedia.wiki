@@ -61,6 +61,8 @@ uTorrent (only Torrent provider that allows hard-link mode in Windows. UseLink=1
 
 [Mylar](https://github.com/clinton-hall/nzbToMedia/wiki/Mylar) for Comic Book automation
 
+[Gamez](https://github.com/clinton-hall/nzbToMedia/wiki/Gamez) for Game automation
+
 # Required Software and Dependencies
 
 ### Torrent extraction in Windows
