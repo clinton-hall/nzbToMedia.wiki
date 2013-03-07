@@ -61,7 +61,7 @@ If you are using µTorrent, perform the following steps to configure postprocess
 	ii.   Preferences, directories, "Automatically load .torrents from"
 		= The balckhole directory used by CouchPotato and/or SickBeard
 				 
-    		/usr/local/blackhole
+		/usr/local/blackhole
 
 4. Output from TorrentToMedia will be logged where the scripts reside, in a file called "postprocess.log"
 
