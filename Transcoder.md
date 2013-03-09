@@ -5,7 +5,7 @@ Please install ffmpeg to utilisze this feature.
 ### Windows:
 [ffmpeg build](http://ffmpeg.zeranoe.com/builds/win32/static/ffmpeg-latest-win32-static.7z)
 
-extract toe contents to your program files directory.
+extract the contents to your program files directory.
 
 ### Linux:
 [ffmpeg source](git clone git://source.ffmpeg.org/ffmpeg.git ffmpeg)
