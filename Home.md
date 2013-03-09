@@ -77,6 +77,10 @@ required packages/commands
 
 "7zr" is available from the p7zip package. Available on optware.
 
+### Transcoding
+
+[ffmpeg installation](https://github.com/clinton-hall/nzbToMedia/wiki/Transcoder
+
 # Example Directory Structure
 
 [Windows](https://github.com/clinton-hall/nzbToMedia/wiki/windows)
