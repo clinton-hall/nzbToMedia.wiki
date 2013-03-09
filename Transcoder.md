@@ -1,12 +1,13 @@
-
 # Installation
 
 Please install ffmpeg to utilisze this feature.
 
-Windows:
+### Windows:
 [ffmpeg build](http://ffmpeg.zeranoe.com/builds/win32/static/ffmpeg-latest-win32-static.7z)
 
-Linux:
+extract toe contents to your program files directory.
+
+### Linux:
 [ffmpeg source](git clone git://source.ffmpeg.org/ffmpeg.git ffmpeg)
 
 configure with the following command 
