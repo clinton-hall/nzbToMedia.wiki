@@ -79,7 +79,7 @@ required packages/commands
 
 ### Transcoding
 
-[ffmpeg installation](https://github.com/clinton-hall/nzbToMedia/wiki/Transcoder
+[ffmpeg installation](https://github.com/clinton-hall/nzbToMedia/wiki/Transcoder)
 
 # Example Directory Structure
 
