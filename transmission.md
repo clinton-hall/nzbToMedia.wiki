@@ -38,7 +38,7 @@ If you are using Transmission, perform the following steps to configure postproc
 		/usr/local/extracted/tv
 		
 	viii.[CouchPotato] & [SickBeard]: 
-		Configure the remaining settings as describes in nzbToCouchPotato and nzbToSickBeard above.
+		Configure the remaining settings as described in [couchpotato](couchpotato) and [sickbeard](sickbeard).
 
 
 2. In Transmission add the TorrentToMedia.py script to run on download complete.
