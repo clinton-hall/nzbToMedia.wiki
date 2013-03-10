@@ -4,7 +4,7 @@ If you are using Transmission, perform the following steps to configure postproc
 
 1. Rename the autoProcessMedia.cfg.sample to autoProcessMedia.cfg and edit the parameters:
 
-	i.   [Torrent} uselink = 1 to allow hard-linking of files
+	i.   [Torrent] uselink = 1 to allow hard-linking of files
 		quicker and less harddisk used, if download and final location are on the same hard-disk
 		set uselink = 0 to use normal copy options. 
 		Any movement across hard disks / network MUST use "0"
