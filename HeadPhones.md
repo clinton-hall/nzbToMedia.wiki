@@ -4,62 +4,59 @@ Currently Headphones only supports SABnzbd. NZBGet and Torrent users must use th
 The following must be configured in Headphones:
 
 # Configuring the Download Client
-Settings -> Download settings
+1. Settings -> Download settings
 
-SABnzbd
+    SABnzbd
 
-i. SABnzbd Host = The url/host and port for your download client.
+    i. SABnzbd Host = The url/host and port for your download client.
 
-ii. SABnzbd Username = The username you use to login to your SABnzbd client
+    ii. SABnzbd Username = The username you use to login to your SABnzbd client
 
-iii. SABnzbd Password = The password you use to login to your SABnzbd client
+    iii. SABnzbd Password = The password you use to login to your SABnzbd client
 
-iV. SABnzbd API = The api key used by SABnzbd (Sabnzbd only: Found in sabnzbd -> config -> general ->        SABnzbd Web Server)
+    iV. SABnzbd API = The api key used by SABnzbd (Sabnzbd only: Found in sabnzbd -> config -> general ->        SABnzbd Web Server)
 
-v. SABnzbd Category = A category that is used by your download client (e.g. "music", or "Headphones")
+    v. SABnzbd Category = A category that is used by your download client (e.g. "music", or "Headphones")
 
-Downloads
+    vi. Music Download Directory (SABnzbd Only) = Full path where SAB downloads your music. e.g.         /Users/name/Downloads/music
 
-Music Download Directory (SABnzbd Only) = Full path where SAB downloads your music. e.g. /Users/name/Downloads/music
+    Torrents
 
-Torrents
+    i. Black Hole Directory = Folder your Download program watches for Torrents (e.g. /mnt/Torrent/downloads)
 
-i. Black Hole Directory = Folder your Download program watches for Torrents
-   (e.g. /mnt/Torrent/downloads)
+    ii. Minimum seeders = Number of minimum seeders a torrent must have to be accepted
 
-ii. Minimum seeders = Number of minimum seeders a torrent must have to be accepted
-
-iii. Music Download Directory = Full path where your torrent client downloads your music 
+    iii. Music Download Directory = Full path where your torrent client downloads your music 
    (e.g. /mnt/Downloads/music)
 
-iv. Keep Files for Seeding = user choice. (option)
+    iv. Keep Files for Seeding = user choice. (option)
 
-Usenet (i.e. NZBGet)
+    Usenet (i.e. NZBGet)
 
-i. Use Black Hole = Check to enable NZBGet
+    i. Use Black Hole = Check to enable NZBGet
 
-ii. Black Hole Directory = Folder your Download program watches for NZBs
+    ii. Black Hole Directory = Folder your Download program watches for NZBs
    (e.g. /mnt/nzbget/nzb)
 
-iii. Usenet Retention = Retention days (Used for both SABnzbd and NZBGet)
+    iii. Usenet Retention = Retention days (Used for both SABnzbd and NZBGet)
 
 
-Settings -> Quality & Post Processing -> Post-Processing
+2. Settings -> Quality & Post Processing -> Post-Processing
 
-i. Move downloads to Destination Folder = must be ticked
+    i. Move downloads to Destination Folder = must be ticked
 
-ii. Rename files = user choice. (option)
+    ii. Rename files = user choice. (option)
 
-iii. Correct metadata = user choice. (option)
+    iii. Correct metadata = user choice. (option)
 
-iv. Delete leftover files = user choice. (option)
+    iv. Delete leftover files = user choice. (option)
 
-v. Add album art jpeg to album folder = user choice. (option)
+    v. Add album art jpeg to album folder = user choice. (option)
 
-vi. Embed album art in each file = user choice. (option)
+    vi. Embed album art in each file = user choice. (option)
 
-vii. Embed lyrics = user choice. (option)
+    vii. Embed lyrics = user choice. (option)
 
-viii. Path to Destination Folder = Edit to move files to final destination (i.e. /mnt/share/Music)
+    viii. Path to Destination Folder = Edit to move files to final destination (i.e. /mnt/share/Music)
 
-viv. Path to Lossless Destination = user choice. (optional)
+    viv. Path to Lossless Destination = user choice. (optional)
