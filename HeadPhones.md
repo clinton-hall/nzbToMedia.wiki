@@ -19,20 +19,28 @@ iV. SABnzbd API = The api key used by SABnzbd (Sabnzbd only: Found in sabnzbd ->
 v. SABnzbd Category = A category that is used by your download client (e.g. "music", or "Headphones")
 
 Downloads
+
 Music Download Directory (SABnzbd Only) = Full path where SAB downloads your music. e.g. /Users/name/Downloads/music
 
 Torrents
+
 i. Black Hole Directory = Folder your Download program watches for Torrents
    (e.g. /mnt/Torrent/downloads)
+
 ii. Minimum seeders = Number of minimum seeders a torrent must have to be accepted
+
 iii. Music Download Directory = Full path where your torrent client downloads your music 
    (e.g. /mnt/Downloads/music)
+
 iv. Keep Files for Seeding = user choice. (option)
 
 Usenet (i.e. NZBGet)
+
 i. Use Black Hole = Check to enable NZBGet
+
 ii. Black Hole Directory = Folder your Download program watches for NZBs
    (e.g. /mnt/nzbget/nzb)
+
 iii. Usenet Retention = Retention days (Used for both SABnzbd and NZBGet)
 
 
