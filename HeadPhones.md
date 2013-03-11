@@ -7,10 +7,14 @@ The following must be configured in Headphones:
 Settings -> Download settings
 
 SABnzbd
+
 i. SABnzbd Host = The url/host and port for your download client.
+
 ii. SABnzbd Username = The username you use to login to your SABnzbd client
+
 iii. SABnzbd Password = The password you use to login to your SABnzbd client
-iV. SABnzbd API = The api key used by SABnzbd (Sabnzbd only: Found in sabnzbd -> config -> general -> SABnzbd Web Server)
+
+iV. SABnzbd API = The api key used by SABnzbd (Sabnzbd only: Found in sabnzbd -> config -> general ->        SABnzbd Web Server)
 
 v. SABnzbd Category = A category that is used by your download client (e.g. "music", or "Headphones")
 
