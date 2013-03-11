@@ -11,10 +11,25 @@ i. SABnzbd Host = The url/host and port for your download client.
 ii. SABnzbd Username = The username you use to login to your SABnzbd client
 iii. SABnzbd Password = The password you use to login to your SABnzbd client
 iV. SABnzbd API = The api key used by SABnzbd (Sabnzbd only: Found in sabnzbd -> config -> general -> SABnzbd Web Server)
+
 v. SABnzbd Category = A category that is used by your download client (e.g. "music", or "Headphones")
 
 Downloads
 Music Download Directory (SABnzbd Only) = Full path where SAB downloads your music. e.g. /Users/name/Downloads/music
+
+Torrents
+i. Black Hole Directory = Folder your Download program watches for Torrents
+   (e.g. /mnt/Torrent/downloads)
+ii. Minimum seeders = Number of minimum seeders a torrent must have to be accepted
+iii. Music Download Directory = Full path where your torrent client downloads your music 
+   (e.g. /mnt/Downloads/music)
+iv. Keep Files for Seeding = user choice. (option)
+
+Usenet (i.e. NZBGet)
+i. Use Black Hole = Check to enable NZBGet
+ii. Black Hole Directory = Folder your Download program watches for NZBs
+   (e.g. /mnt/nzbget/nzb)
+iii. Usenet Retention = Retention days (Used for both SABnzbd and NZBGet)
 
 
 Settings -> Quality & Post Processing -> Post-Processing
@@ -36,9 +51,3 @@ vii. Embed lyrics = user choice. (option)
 viii. Path to Destination Folder = Edit to move files to final destination (i.e. /mnt/share/Music)
 
 viv. Path to Lossless Destination = user choice. (optional)
-
-Settings -> Post Processing -> Naming
-
-The naming must be specified as per user choice.
-
-This naming will be applied to all shows processed via the postprocess script.
