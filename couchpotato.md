@@ -33,7 +33,7 @@ The following must be configured in CouchPotatoServer:
 	
 	iii. Password = The password required to log in to NZBget's web GUI. (NZBget only)
 	
-	iv.  Category = A category that is used by your downlaod client (e.g. "movies", or "CouchPotato")
+	iv.  Category = A category that is used by your download client (e.g. "movies", or "CouchPotato")
 	
 	v.   Delete Failed = Should be unticked (Sabnzbd only)
 	
@@ -63,7 +63,7 @@ The following must be configured in CouchPotatoServer:
 		
 * Settings -> Downloaders -> BlackHole
 
-	i.   Directory = Enter your Torrent downlaoder's BlackHole Directory + movies sub directory
+	i.   Directory = Enter your Torrent downloader's BlackHole Directory + movies sub directory
 
 		/usr/local/blackhole/movies
 	
