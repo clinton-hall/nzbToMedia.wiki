@@ -1,18 +1,25 @@
 # Installation
 
-Please install ffmpeg to utilisze this feature.
-
 ### Windows:
-[ffmpeg build](http://ffmpeg.zeranoe.com/builds/win32/static/ffmpeg-latest-win32-static.7z)
-
-extract the contents to your program files directory.
+[ffmpeg build](http://ffmpeg.zeranoe.com/builds/win32/static/ffmpeg-latest-win32-static.7z) is included in the windows build of this script.
 
 ### Linux:
-[ffmpeg source](git clone git://source.ffmpeg.org/ffmpeg.git ffmpeg)
+
+If you select the option to enable transcoding the script will test for the existance of the ffmpeg command. If this is already installed you are good to go.
+
+If ffmpeg is not installed these scripts will try to install ffmpeg for you. This is time consuming so it is recommended that you install this prior to downloading content that you want transcoded.
+
+To make this easy, just run the getffmpeg.sh script supplied with this repo.
+
+        ./getffmpeg.sh
+
+otherwise you can download from here
+
+[ffmpeg source](http://source.ffmpeg.org/ffmpeg)
 
 configure with the following command 
     
-    ./configure --enable-gpl --enable-version3 --disable-w32threads --enable-avisynth --enable-bzlib --enable-fontconfig --enable-frei0r --enable-gnutls --enable-libass --enable-libbluray --enable-libcaca --enable-libfreetype --enable-libgsm --enable-libilbc --enable-libmp3lame --enable-libopencore-amrnb --enable-libopencore-amrwb --enable-libopenjpeg --enable-libopus --enable-librtmp --enable-libschroedinger --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvo-aacenc --enable-libvo-amrwbenc --enable-libvorbis --enable-libvpx --enable-libx264 --enable-libxavs --enable-libxvid --enable-zlib
+    ./configure 
 
 then issue the following commands to build ffmpeg
 
@@ -20,7 +27,4 @@ then issue the following commands to build ffmpeg
     make install
 
 Add the path to ffmpeg command to autoProcessMedia.cfg
-[Transcoder]
-ffmpeg = "C:\program files\ffmpeg\bin\ffmpeg.exe" (windows)
-ffmpeg = /usr/bin/ffmpeg (linux)
 
