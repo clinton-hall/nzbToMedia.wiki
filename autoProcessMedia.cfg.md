@@ -133,9 +133,11 @@ uTorrentPWD = your password
 
 deleteOriginal = Set to 1 (True) or 0 (False) depending on if you want to delete the original files and Torrent from uTorrent. 
 
+##[Extensions]
 compressedExtentions = .zip,.rar,.7z,.gz,.bz,.tar,.arj
 
 mediaExtentions = .mkv,.avi,.divx,.xvid,.mov,.wmv,.mp4,.mpg,.mpeg,.vob,.iso
+**Note. This is required if using Transcoder**
 
 metaExtentions = .nfo,.sub,.srt,.jpg,.gif
 
