@@ -2,11 +2,9 @@
 
 ## [CouchPotato]
 
-category = this should match the category passed to the downloader by CouchPotatoServer
+cpsCategory = this should match the category passed to the downloader by CouchPotatoServer
 
         movie
-
-outputDirectory = /abs/path/to/complete/movies
 
 apikey = Enter the api key used for CouchPotatoServer. Found in CouchPotatoServer->settings->general (addvanced setting)
 
@@ -35,11 +33,9 @@ delete_failed = Set this to "1" if you want this script to delete all files and 
 
 ## [SickBeard]
 
-category = this should match the category passed to the downloader by SickBeard
+sbCategory = this should match the category passed to the downloader by SickBeard
 
         tv
-
-outputDirectory = /abs/path/to/complete/tv
 
 host=localhost
 
@@ -57,17 +53,77 @@ watch_dir = Should be the same as outputDirectory. Only needed for manual run, o
 
 failed_fork = Set this to "1" if you are using the failed fork branch. Otherwise set this to "0". (optional)
 
+##[HeadPhones]
+
+hpCategory = this should match the category passed to the downloader by HeadPhones
+        music
+
+apikey = Enter the api key used for HeadPhones.
+
+host = localhost
+
+port = 8181
+
+username = Set this to the user name required to log on to the HeadPhones web GUI. (optional)
+
+password = Set this to the password required to log on to the HeadPhones web GUI. (optional)
+
+ssl = Set this to "1" if you access HeadPhones via ssl (https) otherwise leave this as "0" for http.
+
+web_root = Set this to the web_root value specified in HeadPhones for Apache Reverse Proxy. (optional)
+
+##[Mylar]
+
+mlCategory = this should match the category passed to the downloader by Mylar
+        comics
+
+host = localhost
+
+port = 8090
+
+username = Set this to the user name required to log on to the Mylar web GUI. (optional)
+
+password = Set this to the password required to log on to the Mylar web GUI. (optional)
+
+ssl = Set this to "1" if you access Mylar via ssl (https) otherwise leave this as "0" for http.
+
+web_root = Set this to the web_root value specified in Mylar for Apache Reverse Proxy. (optional)
+
+
+##[Gamez]
+
+gzCategory = this should match the category passed to the downloader by Gamez
+        games
+
+apikey = Enter the api key used for Gamez.
+
+host = localhost
+
+port = 8085
+
+username = Set this to the user name required to log on to the Gamez web GUI. (optional)
+
+password = Set this to the password required to log on to the Gamez web GUI. (optional)
+
+ssl = Set this to "1" if you access Gamez via ssl (https) otherwise leave this as "0" for http.
+
+web_root = Set this to the web_root value specified in Gamez for Apache Reverse Proxy. (optional)
+
+
+
 ## [Torrent]
 
 clientAgent = Set to whatever torrent client you use.
         Supported values: utorrent, transmission, deluge, other
 
-useLink = useLink - Set to true or false depending on if you want to use hardlinks (uTorrent) 
+useLink = Set to 1 (True) or 0 (False) depending on if you want to use hardlinks (uTorrent) 
 
 minSampleSize = Minimum required size to consider a file not an sample file (in MB, eg 200)
 
+outputDirectory = Default output directory (categories will be appended as sub directory to outputDirectory)
+
 categories = Complete list of categories/labels used in your downloader.
-        music,music_videos,pictures,software
+        music_videos,pictures,software
 
 uTorrentWEBui = http://localhost:8090/gui/
 
@@ -75,8 +131,32 @@ uTorrentUSR = your username
 
 uTorrentPWD = your password
 
+deleteOriginal = Set to 1 (True) or 0 (False) depending on if you want to delete the original files and Torrent from uTorrent. 
+
 compressedExtentions = .zip,.rar,.7z,.gz,.bz,.tar,.arj
 
 mediaExtentions = .mkv,.avi,.divx,.xvid,.mov,.wmv,.mp4,.mpg,.mpeg,.vob,.iso
 
 metaExtentions = .nfo,.sub,.srt,.jpg,.gif
+
+##[Transcoder]
+transcode = Set to 1 (True) or 0 (False) depending on if you want to delete transcode video files
+
+duplicate = Set to 1 (True) to create a transcoded file and keep the original, or 0 (False) to replace the original file wiht the new transcoded one.
+
+ignoreExtensions = a list of extensions that will NOT be transcoded
+        .avi,.mkv 
+
+outputVideoExtension = the files extension for the type of file you want the video transcoded to
+        .mp4
+
+###for these optional parameters, see the ffmpeg site.
+outputVideoCodec =  libx264 (Optional... leave blank to use file extension defaults)
+
+outputVideoFramerate = 24 (Optional... leave blank to use file extension / codec defaults)
+
+outputVideoBitrate = 800k (Optional... leave blank to use file extension / codec defaults)
+
+outputAudioCodec = libmp3lame (Optional... leave blank to use file extension / codec defaults)
+
+outputAudioBitrate = 128k (Optional... leave blank to use file extension / codec defaults)
