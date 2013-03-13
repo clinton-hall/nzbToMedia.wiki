@@ -31,7 +31,7 @@ SABnzbd
 
 NZBGet (requires installation of shell environment files... Still testing)
 
-Deluge (Win 8 must run in "desktop mode" not "application mode"
+Deluge (Win 8 must run in "desktop mode" not "application mode". UseLink=0 only)
 
 uTorrent (only Torrent provider that allows hard-link mode in Windows. UseLink=1)
 
