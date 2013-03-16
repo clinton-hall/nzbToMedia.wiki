@@ -94,19 +94,23 @@ If you are using NZBGet perform the following steps to configure postprocessing 
 		
 		Email_To=me@home.net
 
-	vi.  Enter smtp server and port. eg smtp.live.com:25 
+	vi.  Enter smtp server and port. eg smtp.live.com:25
 		
-		Email_Server=smtp.live.com:25
+		Email_Server=smtp.gmail.com
 
 	vii. Enter your smtp server user name (if required)
 		
-		Email_User=
+		Email_User=usernameonly (must not contain @gmail.com only the username.)
 
-	viii.Enter your smtp server password (if required)
+	viii.If your mail server requires tsl support, (e.g. gmail) select yes.
+
+	        Tsl=yes
+
+        ix.  Enter your smtp server password (if required)
 
 		Email_Pass=
 
-	ix.  Enter your email subject, in single quotes.
+	x.   Enter your email subject, in single quotes.
 
 		Use <status> to add 'completed'/'failed'
 	
@@ -118,10 +122,14 @@ If you are using NZBGet perform the following steps to configure postprocessing 
 		
 		Email_Subject='The download of <name> has <status>.'
 
-	x.   Enter your email message, in single quotes.
+	xi.  Enter your email message, in single quotes.
 	
 		Use the same substitutes as described above.
 	
 		Use \r\n for new line.
 		
 		Email_Message='The download of <name> has <status>. \r\n This has been processed by the script <script> for category <cat>' 
+ 
+        xii. If you want the postprocessing log file appended to the email select yes.
+        
+                Add_Log =yes
