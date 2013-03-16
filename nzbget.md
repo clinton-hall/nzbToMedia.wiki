@@ -102,9 +102,9 @@ If you are using NZBGet perform the following steps to configure postprocessing 
 		
 		Email_User=usernameonly (must not contain @gmail.com only the username.)
 
-	viii.If your mail server requires tsl support, (e.g. gmail) select yes.
+	viii.If your mail server requires tsl support select yes. If not, select no. Default is Auto which should choose as needed.
 
-	        Tsl=yes
+	        Tsl=auto
 
         ix.  Enter your smtp server password (if required)
 
@@ -133,3 +133,23 @@ If you are using NZBGet perform the following steps to configure postprocessing 
         xii. If you want the postprocessing log file appended to the email select yes.
         
                 Add_Log =yes
+
+### email config issues.
+
+If you have issues with emails not sending, common issue is that your server requires tsl and your system doesn't support this.
+
+you have 2 options.
+
+1. Use a server that does not require tsl. for example, your local isp probaly has a smtp server that doesnt require tsl when sent from on thier network.
+
+2. Try installing the Net::SSLeay and IO::Socket::SSL perl modules
+
+    via Optware this is as easy as:
+
+        ipkg install perl
+        ipkg install perl-io-socket-ssl
+        ipkg install perl-net-ssleay
+
+    Also, depending on your system you may not have /usr/bin/perl (e.g Optware or QNAP etc) to fix this just create a symlink to your perl module
+
+        ln -sf /opt/bin/perl /usr/bin/perl
