@@ -10,6 +10,6 @@ For SABnzbd, and Torrent clients download
 
 [nzbToMedia](http://bit.ly/161ZTGg)
 
-For all downloaders, including NZBGet
+For all NZBGet
 
 [nzbToMedia for nzbGet](http://bit.ly/ZeXLop)
