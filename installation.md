@@ -8,8 +8,8 @@ cd into the intended scripts directory and install via git
 
 For SABnzbd, and Torrent clients download
 
-[nzbToMedia](https://dl.dropbox.com/u/68130597/nzbToMedia%20-%20win.zip)
+[nzbToMedia](http://bit.ly/161ZTGg)
 
 For all downloaders, including NZBGet
 
-[nzbToMedia + nzbGet](https://dl.dropbox.com/u/68130597/nzbToMedia%20-%20win%20-%20nzbget%20support.zip)
+[nzbToMedia for nzbGet](http://bit.ly/ZeXLop)
