@@ -13,3 +13,5 @@ For SABnzbd, and Torrent clients download
 For all NZBGet
 
 [nzbToMedia for nzbGet](http://bit.ly/ZeXLop)
+
+###[Compiling for Windows from Source](https://github.com/clinton-hall/nzbToMedia/wiki/Compiling-for-Windows)
