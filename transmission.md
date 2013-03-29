@@ -67,12 +67,15 @@ In Transmission add the TorrentToMedia.py script to run on download complete.
 **OSX and Windows**
 
 Go to Preferences->Transfers->Management
+
 Select the script to run on download complete.
+
 	/usr/local/nzbToMedia/TorrentToMedia.py
 
 **Linux and Headless Installations (transmission-daemon)**
 
-On linux systems you will need to edit `settings.json`. This is usually located in '/etc/transmission-daemon/settings.json' but it depends on the installation. Under Ubuntu it can be found at `~/.config/transmission-daemon/settings.json` 
+On linux systems you will need to edit `settings.json`. This is usually located in '/etc/transmission-daemon/settings.json' but it depends on the installation. Under Ubuntu it can be found at `~/.config/transmission-daemon/settings.json`.
+
 _Make sure you edit while the daemon is not running._
 
 **i.** Set the `TorrentToMedia.py` script to run after completion of a torrent
