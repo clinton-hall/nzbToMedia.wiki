@@ -1,70 +1,93 @@
-### Transmission
+# Transmission
 
 If you are using Transmission, perform the following steps to configure postprocessing for "TorrentToMedia":
 
-1. Rename the autoProcessMedia.cfg.sample to autoProcessMedia.cfg and edit the parameters:
+### 1. Rename the autoProcessMedia.cfg.sample to `autoProcessMedia.cfg` and edit the parameters:
 
-	i.   [Torrent] uselink = 1 to allow hard-linking of files
-		quicker and less harddisk used, if download and final location are on the same hard-disk
-		set uselink = 0 to use normal copy options. 
-		Any movement across hard disks / network MUST use "0"
-		
-	ii.  [Torrent] categories: all categories/labels/sub-directories used by your downloader.
-		
-		music,music_videos,pictures,software
-	
-	iii. [Torrent] compressedExtentions: all extensions you want to be identified and extracted
-		
-		.zip,.rar,.7z,.gz,.bz,.tar,.arj
- 	
-	iv.  [Torrent] mediaExtentions: all extensions you want to be identified as videos and processed.
-		
-		.mkv,.avi,.divx,.xvid,.mov,.wmv,.mp4,.mpg,.mpeg,.vob,.iso
-	
-	v.   [Torrent] metaExtentions: all other extensions you want to be processed. other extensions will be ignored.
-		
-		.nfo,.sub,.srt,.jpg,.gif
+### `[Torrent]`
 
-	vi.  [CouchPotato] & [SickBeard] category: you must set the category that is passed from these applications
-		This is the last folder name in the directory path passed as "directory for completed downloads."
-		If using "blackhole-subdirectory", this is the last folder name used in the blackhole.
-		
-		e.g. tv or movies
-		
-	vii. [CouchPotato] & [SickBeard] outputDirectory: you must set the absolute path to extract videos to.
-		this destination, for CouchPotato, must match the CouchPotato Renamer's, "from" directory.
-			
-		/usr/local/extracted/movies
-		/usr/local/extracted/tv
-		
-	viii.[CouchPotato] & [SickBeard]: 
-		Configure the remaining settings as described in [couchpotato](couchpotato) and [sickbeard](sickbeard).
+**i.** First step is to set the torrent client you are using. This tells the script which variables to expect when the script is called.
+
+    clientAgent = transmission
+
+**ii.** To allow hard-linking of files quicker and to take up less harddisk space, if download and final location are on the same hard-disk.
+
+    uselink = 1
+
+If you use network drives or your seeding location is on a different harddrive to you library, set uselink = 0 to use normal copy options. Any movement across hard disks / network MUST use the following:
+
+    uselink = 0
+
+**iii.** Use this to set which categories/labels/subfolders to expect in the download directory
+
+    categories = music,music_videos,pictures,software
+
+**iv.** This needs to be where the folder that all the separate applications (Couchpotato, etc.) watch for new content. Category will be added on the end before the content is moved.
+
+    outputDirectory = /usr/local/downloads/complete
 
 
-2. In Transmission add the TorrentToMedia.py script to run on download complete.
- 
-	i.   On some systems go to Preferences->Transfers->Management
-		Select the script to run on download complete.
-	
-		/usr/local/transmission/nzbToMedia/TorrentToMedia.py
+### `[Extensions]`
 
-	ii.   On other systems you will need to edit settings.json 
-		(usually /etc/transmission-daemon/settings.json). 
-		Edit while the daemon is not running.
+**i.** This next setting tells the script which file extensions you want to identify and extract. The usual settings are pretty safe.
+
+    compressedExtentions: .zip,.rar,.7z,.gz,.bz,.tar,.arj
+
+**ii.**  This setting lists all the media files you want to be processed. The default settings are usually pretty safe.
+
+    mediaExtentions: .mkv,.avi,.divx,.xvid,.mov,.wmv,.mp4,.mpg,.mpeg,.vob,.iso
+
+**iii.** This setting lists all the other file extensions you want to be processed. Any other extensions will be ignored and cleaned up.
+
+    metaExtensions: .nfo,.sub,.srt,.jpg,.gif
+
+
+
+
+### 2. Set CouchPotato Settings
+By default, Transmission does not support blackhole subdirectories. Because of this, you must use the transmission downloader within CouchPotato because this allows you to set the download directory. 
+_These settings are correct as of 5a23be22 (3/27/2013 7:42:25 AM)_
+
+Set the 'Directory' to the location you want your files to seed from (make sure you add the category name on the end)
+
+![CouchPotato Settings](http://i.imgur.com/sxuZdQT.jpg)
+
+### 3. Set Sickbeard Settings
+Because Sickbeard doesn't have any native support for Transmission, you will need to use the blackhole for tv shows.
+
+![CouchPotato Settings](http://i.imgur.com/mlAs9lG.jpg)
+
+### 4. Other settings for [CouchPotato] & [SickBeard]: 
+Configure the remaining settings as described in [CouchPotato](couchpotato) and [Sickbeard](sickbeard).
+
+
+### 5. Configure Transmission settings to execute the TorrentToMedia.py script
+In Transmission add the TorrentToMedia.py script to run on download complete.
+
+**OSX and Windows **
+Go to Preferences->Transfers->Management
+Select the script to run on download complete.
+	/usr/local/nzbToMedia/TorrentToMedia.py
+
+**Linux and Headless Installations (transmission-daemon)**
+On linux systems you will need to edit `settings.json`. This is usually located in '/etc/transmission-daemon/settings.json' but it depends on the installation. Under Ubuntu it can be found at `~/.config/transmission-daemon/settings.json` 
+_Make sure you edit while the daemon is not running._
+
+**i.** Set the `TorrentToMedia.py` script to run after completion of a torrent
 		
-    		"script-torrent-done-enabled": true, 
-    		"script-torrent-done-filename": "/usr/local/transmission/nzbToMedia/TorrentToMedia.py",
+    "script-torrent-done-enabled": true, 
+    "script-torrent-done-filename": "/usr/local/nzbToMedia/TorrentToMedia.py",
 
-3. In Transmission set the following directories (settings.json, or interface).
- 
-	i.   Download Directory = The directory where downloaded files stay while seeding.
-		This is NOT the "FROM" directory in CouchPotato renamer. 
-	
-		"download-dir": "/usr/local/Download",
+**ii.** As mentioned before, Transmission does not support blackhole-subfolders and Sickbeard has no native Transmission support. This means we have to set transmission to watch one directory and download to the sickbeard tv directory.
 
-	ii.   Watch Direcetory = The balckhole directory used by CouchPotato and/or SickBeard
+    "download-dir": /usr/local/torrents/tv 
+
+**iii.** Set the watch directory for transmission to look in for new .torrent files
 				 
-    		"watch-dir": "/usr/local/blackhole',
-    		"watch-dir-enabled": true,
+    "watch-dir": "/usr/local/torrents/blackhole/tv',
+    "watch-dir-enabled": true,
 
-4. Output from TorrentToMedia will be logged where the scripts reside, in a file called "postprocess.log"
+### Notes
+Output from TorrentToMedia will be logged where the scripts reside, in a file called "postprocess.log".
+
+There is a patch that allows for multiple watch-folders and download-dirs in Transmission. Details of this patch can be found here: https://trac.transmissionbt.com/ticket/4231
