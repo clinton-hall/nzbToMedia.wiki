@@ -2,7 +2,8 @@
 
 If you are using Transmission, perform the following steps to configure postprocessing for "TorrentToMedia":
 
-### 1. Rename the autoProcessMedia.cfg.sample to `autoProcessMedia.cfg` and edit the parameters:
+## 1. Copy new config file from sample
+Copy the autoProcessMedia.cfg.sample to a new file called `autoProcessMedia.cfg` and edit the parameters:
 
 ### `[Torrent]`
 
@@ -44,7 +45,7 @@ If you use network drives or your seeding location is on a different harddrive t
 
 
 
-### 2. Set CouchPotato Settings
+## 2. Set CouchPotato Settings
 By default, Transmission does not support blackhole subdirectories. Because of this, you must use the transmission downloader within CouchPotato because this allows you to set the download directory. 
 _These settings are correct as of 5a23be22 (3/27/2013 7:42:25 AM)_
 
@@ -52,16 +53,16 @@ Set the 'Directory' to the location you want your files to seed from (make sure 
 
 ![CouchPotato Settings](http://i.imgur.com/sxuZdQT.jpg)
 
-### 3. Set Sickbeard Settings
+## 3. Set Sickbeard Settings
 Because Sickbeard doesn't have any native support for Transmission, you will need to use the blackhole for tv shows.
 
 ![CouchPotato Settings](http://i.imgur.com/mlAs9lG.jpg)
 
-### 4. Other settings for [CouchPotato] & [SickBeard]: 
+## 4. Other settings for [CouchPotato] & [SickBeard]: 
 Configure the remaining settings as described in [CouchPotato](couchpotato) and [Sickbeard](sickbeard).
 
 
-### 5. Configure Transmission settings to execute the TorrentToMedia.py script
+## 5. Configure Transmission settings to execute the TorrentToMedia.py script
 In Transmission add the TorrentToMedia.py script to run on download complete.
 
 **OSX and Windows**
