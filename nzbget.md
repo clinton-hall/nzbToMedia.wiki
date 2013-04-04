@@ -74,13 +74,15 @@ If you are using NZBGet perform the following steps to configure postprocessing 
 
 4. Then go to "POSTPROCESSING SCRIPT" -> "EMAIL-PARAMETERS" and set:
 
-	i.   Specify if you want emails to be sent for successful downloads.
+	i.   Specify the categories for which you want emails to be sent for successful downloads.
+             For all categories, simply set Email_successful='all'
 		
-		Email_successful=yes
+		Email_successful='tv movies music comics games pictures'
 
-	ii.  Specify if you want emails to be sent for failed downloads.
+	ii.  Specify the categories for which you want emails to be sent for failed downloads.
+             For all categories, simply set Email_failed='all'
 		
-		Email_failed=yes
+		Email_failed='tv movies music comics games pictures'
 
 	iii. Set the full path and file name for sendEmail application (as supplied in this repository).
 		
