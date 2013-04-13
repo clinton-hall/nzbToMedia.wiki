@@ -14,19 +14,13 @@ If you want to compile your own windows .exe's from current dev branch, in order
 
 ### TorrentToMedia.exe
 
-1. All files from autoProcess folder must be moved into the main (nzbToMedia) folder
-
-2. TorrentToMedia.py needs to have the line (6) removed or commented out.
-     
-         sys.path.insert(0, os.path.join(os.path.dirname(sys.argv[0]),'autoProcess/'))  
-
-3. compile using pyinstaller with 
+1. compile using pyinstaller with 
 
         C:\Python27\python.exe C:\pyinstaller-2.0\pyinstaller.py -F -w C:\nzbToMedia\TorrentToMedia.py
 
         -F = single file, -w = suppresses console
 
-4. In order to get full functioning you need to include the following folders/packages  in the same directory as TorrentToMedia.exe
+2. In order to get full functioning you need to include the following folders/packages  in the same directory as TorrentToMedia.exe
 
         autoProcessMedia.cfg.sample (from this repo)
 
@@ -37,19 +31,13 @@ If you want to compile your own windows .exe's from current dev branch, in order
     
 ### nzbToMedia.exe
 
-1. All files from autoProcess folder must be moved into the main (nzbToMedia) folder
-
-2. nzbToMedia.py needs to have line (5) removed or commented out.
-
-        sys.path.insert(0, os.path.join(os.path.dirname(sys.argv[0]),'autoProcess/'))  
-
-3. compile using pyinstaller with 
+1. compile using pyinstaller with 
 
         C:\Python27\python.exe C:\pyinstaller-2.0\pyinstaller.py -F -w C:\nzbToMedia\nzbToMedia.py
 
         -F = single file, -w = suppresses console
 
-4. In order to get full functioning you need to include the following folders/packages in the same directory as nzbToMedia.exe
+2. In order to get full functioning you need to include the following folders/packages in the same directory as nzbToMedia.exe
 
         autoProcessMedia.cfg.sample (from this repo)
 
@@ -96,3 +84,5 @@ the following binaries can downloaded from the links below:
 [ffmpeg.exe](http://ffmpeg.zeranoe.com/builds/)
 
 [sendEmail.exe](http://caspian.dotconf.net/menu/Software/SendEmail/sendEmail-v156.zip)
+
+chp.exe is flagged by some virus scans as "potentially harmful" due to the fact that by design it is intended to run processes that are hidden to the user. I believe this is safe, but you can choose to remove this file and the extraction will still work but 7zip will always pop-up a window while it is extracting.
