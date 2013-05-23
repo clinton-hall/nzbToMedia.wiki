@@ -30,6 +30,7 @@ method = renamer
 
 delete_failed = Set this to "1" if you want this script to delete all files and folders related to a download that has failed. setting this to "0" will not delete any files. note. this is not given as an option for SickBeard since the failed_fork in SickBeard supports this feature.
 
+wait_for = Set this to the number of minutes you want the script to keep checking with CouchPotato for verification of change of status. Default is 2, if you are moving files from one drive to another, or transferring across network shares you may need to increase this value.
 
 ## [SickBeard]
 
