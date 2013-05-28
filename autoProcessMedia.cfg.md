@@ -12,10 +12,6 @@ host = localhost
 
 port = 5050
 
-username = Set this to the user name required to log on to the CouchPotatoServer web GUI. (optional)
-
-password = Set this to the password required to log on to the CouchPotatoServer web GUI. (optional)
-
 ssl = Set this to "1" if you access CouchPotatoServer via ssl (https) otherwise leave this as "0" for http.
 
 web_root = Set this to the web_root value specified in CouchPotatoServer for Apache Reverse Proxy. (optional)
@@ -65,10 +61,6 @@ host = localhost
 
 port = 8181
 
-username = Set this to the user name required to log on to the HeadPhones web GUI. (optional)
-
-password = Set this to the password required to log on to the HeadPhones web GUI. (optional)
-
 ssl = Set this to "1" if you access HeadPhones via ssl (https) otherwise leave this as "0" for http.
 
 web_root = Set this to the web_root value specified in HeadPhones for Apache Reverse Proxy. (optional)
@@ -101,10 +93,6 @@ apikey = Enter the api key used for Gamez.
 host = localhost
 
 port = 8085
-
-username = Set this to the user name required to log on to the Gamez web GUI. (optional)
-
-password = Set this to the password required to log on to the Gamez web GUI. (optional)
 
 ssl = Set this to "1" if you access Gamez via ssl (https) otherwise leave this as "0" for http.
 
