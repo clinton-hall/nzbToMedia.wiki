@@ -45,267 +45,267 @@ If you want to compile your own windows .exe's from current dev branch, in order
 
 3. For NZBGet, you will need a .bat wrapper that will allow you to call this exe, but also allow the parameters to be set in the NZBGet Web UI. (you will note that the first 2 lines actually call the script and return the exit status, while the remainder is just the comments from the start of the nzbToMedia.py script.
 
-nzbToMedia.exe
-exit /b %errorlevel%
+> nzbToMedia.exe
+> exit /b %errorlevel%
 
-##############################################################################
-### NZBGET POST-PROCESSING SCRIPT                                          ###
-
-# Post-Process to CouchPotato, SickBeard, Mylar, Gamez, HeadPhones.
-#
-# This script sends the download to your automated media management servers.
-#
-# NOTE: This script requires Python to be installed on your system.
+> ##############################################################################
+> ### NZBGET POST-PROCESSING SCRIPT                                          ###
+
+> # Post-Process to CouchPotato, SickBeard, Mylar, Gamez, HeadPhones.
+> #
+> # This script sends the download to your automated media management servers.
+> #
+> # NOTE: This script requires Python to be installed on your system.
 
-##############################################################################
-### OPTIONS                                                                ###
+> ##############################################################################
+> ### OPTIONS                                                                ###
 
-## CouchPotato
+> ## CouchPotato
 
-# CouchPotato script category.
-#
-# category that gets called for post-processing with CouchPotatoServer.
-#cpsCategory=movie
+> # CouchPotato script category.
+> #
+> # category that gets called for post-processing with CouchPotatoServer.
+> #cpsCategory=movie
 
-# CouchPotato api key.
-#cpsapikey=
+> # CouchPotato api key.
+> #cpsapikey=
 
-# CouchPotato host.
-#cpshost=localhost
+> # CouchPotato host.
+> #cpshost=localhost
 
-# CouchPotato port.
-#cpsport=5050
+> # CouchPotato port.
+> #cpsport=5050
 
-# CouchPotato username.
-#cpsusername= 
+> # CouchPotato username.
+> #cpsusername= 
 
-# CouchPotato password.
-#cpspassword=
+> # CouchPotato password.
+> #cpspassword=
 
-# CouchPotato uses ssl (0, 1).
-#
-# Set to 1 if using ssl, else set to 0.
-#cpsssl=0
+> # CouchPotato uses ssl (0, 1).
+> #
+> # Set to 1 if using ssl, else set to 0.
+> #cpsssl=0
 
-# CouchPotato URL_Base
-#
-# set this if using a reverse proxy.
-#cpsweb_root=
+> # CouchPotato URL_Base
+> #
+> # set this if using a reverse proxy.
+> #cpsweb_root=
 
-# CouchPotato Postprocess Delay.
-#
-# must be at least 60 seconds.
-#cpsdelay=65
+> # CouchPotato Postprocess Delay.
+> #
+> # must be at least 60 seconds.
+> #cpsdelay=65
 
-# CouchPotato Postprocess Method (renamer, manage).
-#
-# use "renamer" for CPS renamer (default) or "manage" to call a manage update.
-#cpsmethod=renamer
+> # CouchPotato Postprocess Method (renamer, manage).
+> #
+> # use "renamer" for CPS renamer (default) or "manage" to call a manage update.
+> #cpsmethod=renamer
 
-# CouchPotato Delete Failed Downloads (0, 1).
-#
-# set to 1 to delete failed, or 0 to leave files in place.
-#cpsdelete_failed=0
+> # CouchPotato Delete Failed Downloads (0, 1).
+> #
+> # set to 1 to delete failed, or 0 to leave files in place.
+> #cpsdelete_failed=0
 
-# CouchPotatoServer and NZBGet are a different system (0, 1).
-#
-# set to 1 if CouchPotato and NZBGet are on a different system, or 0 if on the same system.
-#remoteCPS = 0
+> # CouchPotatoServer and NZBGet are a different system (0, 1).
+> #
+> # set to 1 if CouchPotato and NZBGet are on a different system, or 0 if on the same system.
+> #remoteCPS = 0
 
-## SickBeard
+> ## SickBeard
 
-# SickBeard script category.
-#
-# category that gets called for post-processing with SickBeard.
-#sbCategory=tv
+> # SickBeard script category.
+> #
+> # category that gets called for post-processing with SickBeard.
+> #sbCategory=tv
 
-# SickBeard host.
-#sbhost=localhost
+> # SickBeard host.
+> #sbhost=localhost
 
-# SickBeard port.
-#sbport=8081
+> # SickBeard port.
+> #sbport=8081
 
-# SickBeard username.
-#sbusername= 
+> # SickBeard username.
+> #sbusername= 
 
-# SickBeard password.
-#sbpassword=
+> # SickBeard password.
+> #sbpassword=
 
-# SickBeard uses ssl (0, 1).
-#
-# Set to 1 if using ssl, else set to 0.
-#sbssl=0
+> # SickBeard uses ssl (0, 1).
+> #
+> # Set to 1 if using ssl, else set to 0.
+> #sbssl=0
 
-# SickBeard web_root
-#
-# set this if using a reverse proxy.
-#sbweb_root=
+> # SickBeard web_root
+> #
+> # set this if using a reverse proxy.
+> #sbweb_root=
 
-# SickBeard watch directory.
-#
-# set this if SickBeard and nzbGet are on different systems.
-#sbwatch_dir=
+> # SickBeard watch directory.
+> #
+> # set this if SickBeard and nzbGet are on different systems.
+> #sbwatch_dir=
 
-# SickBeard uses failed fork (0, 1).
-#
-# set to 1 if using the custom "failed fork". Default sickBeard uses 0.
-#sbfailed_fork=0
+> # SickBeard uses failed fork (0, 1).
+> #
+> # set to 1 if using the custom "failed fork". Default sickBeard uses 0.
+> #sbfailed_fork=0
 
-# SickBeard Delete Failed Downloads (0, 1)
-#
-# set to 1 to delete failed, or 0 to leave files in place.
-#sbdelete_failed=0
+> # SickBeard Delete Failed Downloads (0, 1)
+> #
+> # set to 1 to delete failed, or 0 to leave files in place.
+> #sbdelete_failed=0
 
-## HeadPhones
+> ## HeadPhones
 
-# HeadPhones script category.
-#
-# category that gets called for post-processing with HeadHones.
-#hpCategory=music
+> # HeadPhones script category.
+> #
+> # category that gets called for post-processing with HeadHones.
+> #hpCategory=music
 
-# HeadPhones api key.
-#hpapikey=
+> # HeadPhones api key.
+> #hpapikey=
 
-# HeadPhones host.
-#hphost=localhost
+> # HeadPhones host.
+> #hphost=localhost
 
-# HeadPhones port.
-#hpport=8181
+> # HeadPhones port.
+> #hpport=8181
 
-# HeadPhones username.
-#hpusername= 
+> # HeadPhones username.
+> #hpusername= 
 
-# HeadPhones password.
-#hppassword=
+> # HeadPhones password.
+> #hppassword=
 
-# HeadPhones uses ssl (0, 1).
-#
-# Set to 1 if using ssl, else set to 0.
-#hpssl=0
+> # HeadPhones uses ssl (0, 1).
+> #
+> # Set to 1 if using ssl, else set to 0.
+> #hpssl=0
 
-# HeadPhones web_root
-#
-# set this if using a reverse proxy.
-#hpweb_root=
+> # HeadPhones web_root
+> #
+> # set this if using a reverse proxy.
+> #hpweb_root=
 
-# HeadPhones Postprocess Delay.
-#
-# set as required to ensure correct processing.
-#hpdelay=65
+> # HeadPhones Postprocess Delay.
+> #
+> # set as required to ensure correct processing.
+> #hpdelay=65
 
-## Mylar
+> ## Mylar
 
-# Mylar script category.
-#
-# category that gets called for post-processing with Mylar.
-#myCategory=comics
+> # Mylar script category.
+> #
+> # category that gets called for post-processing with Mylar.
+> #myCategory=comics
 
-# Mylar host.
-#myhost=localhost
+> # Mylar host.
+> #myhost=localhost
 
-# Mylar port.
-#myport=8090
+> # Mylar port.
+> #myport=8090
 
-# Mylar username.
-#myusername= 
+> # Mylar username.
+> #myusername= 
 
-# Mylar password.
-#mypassword=
+> # Mylar password.
+> #mypassword=
 
-# Mylar uses ssl (0, 1).
-#
-# Set to 1 if using ssl, else set to 0.
-#myssl=0
+> # Mylar uses ssl (0, 1).
+> #
+> # Set to 1 if using ssl, else set to 0.
+> #myssl=0
 
-# Mylar web_root
-#
-# set this if using a reverse proxy.
-#myweb_root=
+> # Mylar web_root
+> #
+> # set this if using a reverse proxy.
+> #myweb_root=
 
-## Gamez
+> ## Gamez
 
-# Gamez script category.
-#
-# category that gets called for post-processing with Gamez.
-#gzCategory=games
+> # Gamez script category.
+> #
+> # category that gets called for post-processing with Gamez.
+> #gzCategory=games
 
-# Gamez api key.
-#gzapikey=
+> # Gamez api key.
+> #gzapikey=
 
-# Gamez host.
-#gzhost=localhost
+> # Gamez host.
+> #gzhost=localhost
 
-# Gamez port.
-#gzport=8085
+> # Gamez port.
+> #gzport=8085
 
-# Gamez username.
-#gzusername=
+> # Gamez username.
+> #gzusername=
 
-# Gamez password.
-#gzpassword=
+> # Gamez password.
+> #gzpassword=
 
-# Gamez uses ssl (0, 1).
-#
-# Set to 1 if using ssl, else set to 0.
-#gzssl=0
+> # Gamez uses ssl (0, 1).
+> #
+> # Set to 1 if using ssl, else set to 0.
+> #gzssl=0
 
-# Gamez web_root
-#
-# set this if using a reverse proxy.
-#gzweb_root=
+> # Gamez web_root
+> #
+> # set this if using a reverse proxy.
+> #gzweb_root=
 
-## Extensions
+> ## Extensions
 
-# Media Extensions
-#
-# This is a list of media extensions that may be transcoded if transcoder is enabled below.
-#mediaExtensions=.mkv,.avi,.divx,.xvid,.mov,.wmv,.mp4,.mpg,.mpeg,.vob,.iso
+> # Media Extensions
+> #
+> # This is a list of media extensions that may be transcoded if transcoder is enabled below.
+> #mediaExtensions=.mkv,.avi,.divx,.xvid,.mov,.wmv,.mp4,.mpg,.mpeg,.vob,.iso
 
-## Transcoder
+> ## Transcoder
 
-# Transcode (0, 1).
-#
-# set to 1 to transcode, otherwise set to 0.
-#transcode=0
+> # Transcode (0, 1).
+> #
+> # set to 1 to transcode, otherwise set to 0.
+> #transcode=0
 
-# create a duplicate, or replace the original (0, 1).
-#
-# set to 1 to cretae a new file or 0 to replace the original
-#duplicate=1
+> # create a duplicate, or replace the original (0, 1).
+> #
+> # set to 1 to cretae a new file or 0 to replace the original
+> #duplicate=1
 
-# ignore extensions
-#
-# list of extensions that won't be transcoded. 
-#ignoreExtensions=.avi,.mkv
+> # ignore extensions
+> #
+> # list of extensions that won't be transcoded. 
+> #ignoreExtensions=.avi,.mkv
 
-# ffmpeg output settings.
-#outputVideoExtension=.mp4
-#outputVideoCodec=libx264
-#outputVideoPreset=medium
-#outputVideoFramerate=24
-#outputVideoBitrate=800k
-#outputAudioCodec=libmp3lame
-#outputAudioBitrate=128k
-#outputSubtitleCodec=
+> # ffmpeg output settings.
+> #outputVideoExtension=.mp4
+> #outputVideoCodec=libx264
+> #outputVideoPreset=medium
+> #outputVideoFramerate=24
+> #outputVideoBitrate=800k
+> #outputAudioCodec=libmp3lame
+> #outputAudioBitrate=128k
+> #outputSubtitleCodec=
 
-## WakeOnLan
+> ## WakeOnLan
 
-# use WOL (0, 1).
-#
-# set to 1 to send WOL broadcast to the mac and test the server (e.g. xbmc) on the host and port specified.
-#wolwake=0
+> # use WOL (0, 1).
+> #
+> # set to 1 to send WOL broadcast to the mac and test the server (e.g. xbmc) on the host and port specified.
+> #wolwake=0
 
-# WOL MAC
-#
-# enter the mac address of the system to be woken.
-#wolmac=00:01:2e:2D:64:e1
+> # WOL MAC
+> #
+> # enter the mac address of the system to be woken.
+> #wolmac=00:01:2e:2D:64:e1
 
-# Set the Host and Port of a server to verify system has woken.
-#wolhost=192.168.1.37
-#wolport=80
+> # Set the Host and Port of a server to verify system has woken.
+> #wolhost=192.168.1.37
+> #wolport=80
 
-### NZBGET POST-PROCESSING SCRIPT                                          ###
-##############################################################################
+> ### NZBGET POST-PROCESSING SCRIPT                                          ###
+> ##############################################################################
 
 
 
