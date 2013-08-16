@@ -43,36 +43,270 @@ If you want to compile your own windows .exe's from current dev branch, in order
 
         ffmpeg\bin\ffmpeg.exe (required if you want to transcode only)
 
-### nzbget-postprocess.exe
+3. For NZBGet, you will need a .bat wrapper that will allow you to call this exe, but also allow the parameters to be set in the NZBGet Web UI. (you will note that the first 2 lines actually call the script and return the exit status, while the remainder is just the comments from the start of the nzbToMedia.py script.
 
-1. The following files from autoProcess folder must be moved into the folder with nzbget-postprocess.py (nzbToMedia\nzbget-postprocessing-files\windows-builder)
+nzbToMedia.exe
+exit /b %errorlevel%
 
-         Transcoder.py
+##############################################################################
+### NZBGET POST-PROCESSING SCRIPT                                          ###
 
-         Linktastic\linktastic.py folder (not used, but imported in nzbToMediaUtil.py)
+# Post-Process to CouchPotato, SickBeard, Mylar, Gamez, HeadPhones.
+#
+# This script sends the download to your automated media management servers.
+#
+# NOTE: This script requires Python to be installed on your system.
 
-         nzbToMediaUtil.py
+##############################################################################
+### OPTIONS                                                                ###
 
-         migratecfg.py
+## CouchPotato
 
-         nzbToMediaEnv.py
+# CouchPotato script category.
+#
+# category that gets called for post-processing with CouchPotatoServer.
+#cpsCategory=movie
 
-         nzbToMediaSceneExceptions.py
+# CouchPotato api key.
+#cpsapikey=
 
-         autoProcess* files (all of them)
- 
+# CouchPotato host.
+#cpshost=localhost
 
-3. compile using pyinstaller with 
+# CouchPotato port.
+#cpsport=5050
 
-        C:\Python27\python.exe C:\pyinstaller-2.0\pyinstaller.py -F -w C:\nzbToMedia\nzbget-postprocessing-files\windows-builder\nzbget-postprocess.py
+# CouchPotato username.
+#cpsusername= 
 
-        -F = single file, -w = suppresses console
+# CouchPotato password.
+#cpspassword=
 
-4. In order to get full functioning you need to include the following folders/packages in the same directory as nzbget-postprocess.exe
+# CouchPotato uses ssl (0, 1).
+#
+# Set to 1 if using ssl, else set to 0.
+#cpsssl=0
 
-        sendEmail\sendEmail.exe (required if you want email notification only)
+# CouchPotato URL_Base
+#
+# set this if using a reverse proxy.
+#cpsweb_root=
 
-        ffmpeg\bin\ffmpeg.exe (required if you want to transcode only)
+# CouchPotato Postprocess Delay.
+#
+# must be at least 60 seconds.
+#cpsdelay=65
+
+# CouchPotato Postprocess Method (renamer, manage).
+#
+# use "renamer" for CPS renamer (default) or "manage" to call a manage update.
+#cpsmethod=renamer
+
+# CouchPotato Delete Failed Downloads (0, 1).
+#
+# set to 1 to delete failed, or 0 to leave files in place.
+#cpsdelete_failed=0
+
+# CouchPotatoServer and NZBGet are a different system (0, 1).
+#
+# set to 1 if CouchPotato and NZBGet are on a different system, or 0 if on the same system.
+#remoteCPS = 0
+
+## SickBeard
+
+# SickBeard script category.
+#
+# category that gets called for post-processing with SickBeard.
+#sbCategory=tv
+
+# SickBeard host.
+#sbhost=localhost
+
+# SickBeard port.
+#sbport=8081
+
+# SickBeard username.
+#sbusername= 
+
+# SickBeard password.
+#sbpassword=
+
+# SickBeard uses ssl (0, 1).
+#
+# Set to 1 if using ssl, else set to 0.
+#sbssl=0
+
+# SickBeard web_root
+#
+# set this if using a reverse proxy.
+#sbweb_root=
+
+# SickBeard watch directory.
+#
+# set this if SickBeard and nzbGet are on different systems.
+#sbwatch_dir=
+
+# SickBeard uses failed fork (0, 1).
+#
+# set to 1 if using the custom "failed fork". Default sickBeard uses 0.
+#sbfailed_fork=0
+
+# SickBeard Delete Failed Downloads (0, 1)
+#
+# set to 1 to delete failed, or 0 to leave files in place.
+#sbdelete_failed=0
+
+## HeadPhones
+
+# HeadPhones script category.
+#
+# category that gets called for post-processing with HeadHones.
+#hpCategory=music
+
+# HeadPhones api key.
+#hpapikey=
+
+# HeadPhones host.
+#hphost=localhost
+
+# HeadPhones port.
+#hpport=8181
+
+# HeadPhones username.
+#hpusername= 
+
+# HeadPhones password.
+#hppassword=
+
+# HeadPhones uses ssl (0, 1).
+#
+# Set to 1 if using ssl, else set to 0.
+#hpssl=0
+
+# HeadPhones web_root
+#
+# set this if using a reverse proxy.
+#hpweb_root=
+
+# HeadPhones Postprocess Delay.
+#
+# set as required to ensure correct processing.
+#hpdelay=65
+
+## Mylar
+
+# Mylar script category.
+#
+# category that gets called for post-processing with Mylar.
+#myCategory=comics
+
+# Mylar host.
+#myhost=localhost
+
+# Mylar port.
+#myport=8090
+
+# Mylar username.
+#myusername= 
+
+# Mylar password.
+#mypassword=
+
+# Mylar uses ssl (0, 1).
+#
+# Set to 1 if using ssl, else set to 0.
+#myssl=0
+
+# Mylar web_root
+#
+# set this if using a reverse proxy.
+#myweb_root=
+
+## Gamez
+
+# Gamez script category.
+#
+# category that gets called for post-processing with Gamez.
+#gzCategory=games
+
+# Gamez api key.
+#gzapikey=
+
+# Gamez host.
+#gzhost=localhost
+
+# Gamez port.
+#gzport=8085
+
+# Gamez username.
+#gzusername=
+
+# Gamez password.
+#gzpassword=
+
+# Gamez uses ssl (0, 1).
+#
+# Set to 1 if using ssl, else set to 0.
+#gzssl=0
+
+# Gamez web_root
+#
+# set this if using a reverse proxy.
+#gzweb_root=
+
+## Extensions
+
+# Media Extensions
+#
+# This is a list of media extensions that may be transcoded if transcoder is enabled below.
+#mediaExtensions=.mkv,.avi,.divx,.xvid,.mov,.wmv,.mp4,.mpg,.mpeg,.vob,.iso
+
+## Transcoder
+
+# Transcode (0, 1).
+#
+# set to 1 to transcode, otherwise set to 0.
+#transcode=0
+
+# create a duplicate, or replace the original (0, 1).
+#
+# set to 1 to cretae a new file or 0 to replace the original
+#duplicate=1
+
+# ignore extensions
+#
+# list of extensions that won't be transcoded. 
+#ignoreExtensions=.avi,.mkv
+
+# ffmpeg output settings.
+#outputVideoExtension=.mp4
+#outputVideoCodec=libx264
+#outputVideoPreset=medium
+#outputVideoFramerate=24
+#outputVideoBitrate=800k
+#outputAudioCodec=libmp3lame
+#outputAudioBitrate=128k
+#outputSubtitleCodec=
+
+## WakeOnLan
+
+# use WOL (0, 1).
+#
+# set to 1 to send WOL broadcast to the mac and test the server (e.g. xbmc) on the host and port specified.
+#wolwake=0
+
+# WOL MAC
+#
+# enter the mac address of the system to be woken.
+#wolmac=00:01:2e:2D:64:e1
+
+# Set the Host and Port of a server to verify system has woken.
+#wolhost=192.168.1.37
+#wolport=80
+
+### NZBGET POST-PROCESSING SCRIPT                                          ###
+##############################################################################
+
 
 
 ### Required 3rd party binaries
