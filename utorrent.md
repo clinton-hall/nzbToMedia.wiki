@@ -58,6 +58,8 @@ If you are using µTorrent, perform the following steps to configure postprocess
 	
 		/usr/local/Download/
 
+        with the latest version of utorrent (3.3.2), the 'append torrents label' isn't available, but can be accessed via the webgui.
+
 	ii.   Preferences, directories, "Automatically load .torrents from"
 		= The balckhole directory used by CouchPotato and/or SickBeard
 				 
