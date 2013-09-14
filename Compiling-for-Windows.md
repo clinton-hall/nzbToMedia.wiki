@@ -316,6 +316,4 @@ the following binaries can downloaded from the links below:
 
 [ffmpeg.exe](http://ffmpeg.zeranoe.com/builds/)
 
-[sendEmail.exe](http://caspian.dotconf.net/menu/Software/SendEmail/sendEmail-v156.zip)
-
 chp.exe is flagged by some virus scans as "potentially harmful" due to the fact that by design it is intended to run processes that are hidden to the user. I believe this is safe, but you can choose to remove this file and the extraction will still work but 7zip will always pop-up a window while it is extracting.
