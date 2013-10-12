@@ -87,14 +87,15 @@ _Make sure you edit while the daemon is not running._
     "script-torrent-done-enabled": true, 
     "script-torrent-done-filename": "/usr/local/nzbToMedia/TorrentToMedia.py",
 
-**Or you can make a script called run_scripts.sh , this script than can call all the scripts you want transmission to run after a download is done , example : 
+**Or you can make a script called run_scripts.sh , this script than can call all the scripts you want transmission to run after a download is done 
+example : 
 
-_     #!/bin/sh_
+    #!/bin/sh
+     chmod -R 0777 $TR_TORRENT_DIR_
+     /link_to/unrar_unzip_script.sh_
+     /link_to/nzbToMedia/TorrentToMedia.py
+***
 
-     _chmod -R 0777 $TR_TORRENT_DIR_
-
-     _/link_to/unrar_unzip_script.sh_
-     _/link_to/nzbToMedia/TorrentToMedia.py_
 
 
 **ii.** Set the watch directory for transmission to look in for new .torrent files (if needed)
