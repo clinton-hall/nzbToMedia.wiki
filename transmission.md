@@ -11,21 +11,25 @@ Copy the autoProcessMedia.cfg.sample to a new file called `autoProcessMedia.cfg`
 
     clientAgent = transmission
 
-**ii.** To allow hard-linking of files quicker and to take up less harddisk space, if download and final location are on the same hard-disk.
 
-    uselink = 1
+**ii.** useLink - Set to hard for physical links, sym for symbolic links, move to move, and no to not use links (copy)
 
-If you use network drives or your seeding location is on a different harddrive to you library, set uselink = 0 to use normal copy options. Any movement across hard disks / network MUST use the following:
+    useLink = Choose an option 
 
-    uselink = 0
-
-**iii.** Use this to set which categories/labels/subfolders to expect in the download directory
+**iii.** Other categories/labels defined for your downloader. Does not include CouchPotato, SickBeard, HeadPhones, Mylar categories. (make sure Tranmission downloads to categories (Like TV) otherwise nzbtomedia does not know the category & how to process)
 
     categories = music,music_videos,pictures,software
 
 **iv.** This needs to be where the folder that all the separate applications (Couchpotato, etc.) watch for new content. Category will be added on the end before the content is moved.
 
-    outputDirectory = /usr/local/downloads/complete
+outputDirectory = /abs/path/to/complete/
+
+
+**v.** Transmission 
+TransmissionHost = ip_of_transmission
+TransmissionPort = port_of_transmission
+TransmissionUSR = your username
+TransmissionPWD = your password
 
 
 ### `[Extensions]`
@@ -44,7 +48,6 @@ If you use network drives or your seeding location is on a different harddrive t
 
 
 
-
 ## 2. Set CouchPotato Settings
 By default, Transmission does not support blackhole subdirectories. Because of this, you must use the transmission downloader within CouchPotato because this allows you to set the download directory. 
 _These settings are correct as of 5a23be22 (3/27/2013 7:42:25 AM)_
@@ -54,7 +57,7 @@ Set the 'Directory' to the location you want your files to seed from (make sure 
 ![CouchPotato Settings](http://i.imgur.com/sxuZdQT.jpg)
 
 ## 3. Set Sickbeard Settings
-Because Sickbeard doesn't have any native support for Transmission, you will need to use the blackhole for tv shows.
+Because Sickbeard doesn't have any native support for Transmission, you will need to use the blackhole for tv shows. (The Pirate Bay Branche does have transmission support)
 
 ![CouchPotato Settings](http://i.imgur.com/mlAs9lG.jpg)
 
@@ -84,11 +87,17 @@ _Make sure you edit while the daemon is not running._
     "script-torrent-done-enabled": true, 
     "script-torrent-done-filename": "/usr/local/nzbToMedia/TorrentToMedia.py",
 
-**ii.** As mentioned before, Transmission does not support blackhole-subfolders and Sickbeard has no native Transmission support. This means we have to set transmission to watch one directory and download to the sickbeard tv directory.
+Or you can make a script called run_scripts.sh , this script than can call all the scripts you want transmission to run after a download is done , example : 
 
-    "download-dir": /usr/local/torrents/tv 
+#!/bin/sh
 
-**iii.** Set the watch directory for transmission to look in for new .torrent files
+chmod -R 0777 $TR_TORRENT_DIR
+
+/link_to/unrar_unzip_script.sh
+/link_to/nzbToMedia/TorrentToMedia.py
+
+
+**ii.** Set the watch directory for transmission to look in for new .torrent files (if needed)
 				 
     "watch-dir": "/usr/local/torrents/blackhole/tv',
     "watch-dir-enabled": true,
