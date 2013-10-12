@@ -87,7 +87,7 @@ _Make sure you edit while the daemon is not running._
     "script-torrent-done-enabled": true, 
     "script-torrent-done-filename": "/usr/local/nzbToMedia/TorrentToMedia.py",
 
-Or you can make a script called run_scripts.sh , this script than can call all the scripts you want transmission to run after a download is done , example : 
+**Or you can make a script called run_scripts.sh , this script than can call all the scripts you want transmission to run after a download is done , example : 
 
 #!/bin/sh
 
