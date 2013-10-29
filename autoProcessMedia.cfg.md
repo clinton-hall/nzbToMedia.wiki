@@ -48,7 +48,7 @@ web_root = Set this to the web_root value specified in SickBeard for Apache Reve
 
 watch_dir = Should be the same as outputDirectory. Only needed for manual run, or if SickBeard and the downloader are on different systems. (optional)
 
-failed_fork = Set this to "1" if you are using the failed fork branch. Otherwise set this to "0". (optional)
+fork = default (Set this to "failed" if you are using the failed fork branch, "TPB" if using The Pirate Bay branch, or otherwise set this to "default". (optional)
 
 ##[HeadPhones]
 
@@ -151,3 +151,16 @@ outputVideoBitrate = 800k (Optional... leave blank to use file extension / codec
 outputAudioCodec = libmp3lame (Optional... leave blank to use file extension / codec defaults)
 
 outputAudioBitrate = 128k (Optional... leave blank to use file extension / codec defaults)
+
+##[UserScript]
+user_script_categories = NONE (NONE will disable userscript, ALL will processing userscript for all Categories. UNCAT will process for non-categorie downloads, otherwise specify a comma-separated loist of categories to process)
+
+user_script_mediaExtensions = .mkv,.avi,.divx,.xvid,.mov,.wmv,.mp4,.mpg,.mpeg (use ALL for all extensions, otherwise only those in this list will have the script applied)
+
+user_script_path = /media/test/script/script.sh (full path for the script to be run)
+
+user_script_param = FN (Arguments to be passed to the script. Comma-separated list in order. Options are FN = filename, FP = absolute path and name for each file, DN = absolute path for the directory)
+
+user_script_clean = 1 (removes the output directory id the processed files have been removed).
+
+delay = 120 (the delay before checking and cleaning the outputDirectory.
