@@ -48,7 +48,7 @@ web_root = Set this to the web_root value specified in SickBeard for Apache Reve
 
 watch_dir = Should be the same as outputDirectory. Only needed for manual run, or if SickBeard and the downloader are on different systems. (optional)
 
-fork = default (Set this to "failed" if you are using the failed fork branch, "TPB" if using The Pirate Bay branch, or otherwise set this to "default". (optional)
+fork = default (Set this to the appropriate value for your fork/branch as found here [SickBeard Forks](https://github.com/clinton-hall/nzbToMedia/wiki/sickbeard-branches)). (optional)
 
 ##[HeadPhones]
 
