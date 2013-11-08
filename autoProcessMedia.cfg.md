@@ -161,6 +161,8 @@ user_script_path = /media/test/script/script.sh (full path for the script to be 
 
 user_script_param = FN (Arguments to be passed to the script. Comma-separated list in order. Options are FN = filename, FP = absolute path and name for each file, DN = absolute path for the directory)
 
+user_script_successCodes = 0 (a comma separated list of success codes that are returned by the script)
+
 user_script_clean = 1 (removes the output directory id the processed files have been removed).
 
 delay = 120 (the delay before checking and cleaning the outputDirectory.
