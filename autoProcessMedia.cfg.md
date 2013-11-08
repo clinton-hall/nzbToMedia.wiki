@@ -105,7 +105,7 @@ web_root = Set this to the web_root value specified in Gamez for Apache Reverse 
 clientAgent = Set to whatever torrent client you use.
         Supported values: utorrent, transmission, deluge, other
 
-useLink = Set to 1 (True) or 0 (False) depending on if you want to use hardlinks (uTorrent) 
+useLink = Set to **hard** for physical links, **sym** for symbolic links, **move** to move, and **no** to not use links) 
 
 minSampleSize = Minimum required size to consider a file not an sample file (in MB, eg 200)
 
