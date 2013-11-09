@@ -1,13 +1,16 @@
 These are the various known branches and the "fork" parameter to use.
 
-Fork - branch		failed downloads	extracts and links torrents 	fork parameter to set
+This is only a start to document the large number of authors and branches out there. Please confirm any additional forks you want confirmed and i can add them to the list. Also, if you know the "fork" parameter to be used with any additional branches, either add these, or let me know so I can add,
+
+SickBeard author and branch **fork** parameter to set
 				
-midgetspy/Sick-Beard				
-	master	no	no	default
+### midgetspy/Sick-Beard				
+master  **default**
 				
-mr-orange/Sick-Beard				
-	ThePirateBay	no	yes	TPB
-	Pistachitos	yes	yes	Pistachitos
+### mr-orange/Sick-Beard				
+ThePirateBay **TPB**
+
+Pistachitos  **Pistachitos**
 				
-thorli/Sick-Beard				
-	master	yes	no	failed
+### thorli/Sick-Beard				
+master  **failed**
