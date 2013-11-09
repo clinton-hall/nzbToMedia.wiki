@@ -14,3 +14,6 @@ Pistachitos - **Pistachitos**
 				
 ### thorli/Sick-Beard				
 master - **failed**
+
+###Tolstyak/Sick-Beard
+master - **failed**
