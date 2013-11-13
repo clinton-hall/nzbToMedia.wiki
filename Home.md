@@ -19,11 +19,11 @@ SABnzbd
 
 NZBGet
 
-Deluge (currently only supports copy mode. UseLink=0)
+Deluge
 
-Transmission (allows hard-link mode. UseLink=1)
+Transmission
 
-uTorrent (allows hard-link mode. UseLink=1)
+uTorrent
 
 **The following downloaders have been confirmed to work with these scripts in Windows**
 
