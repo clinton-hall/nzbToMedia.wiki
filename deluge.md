@@ -4,10 +4,10 @@ If you are using Deluge, perform the following steps to configure postprocessing
 
 1. Rename the autoProcessMedia.cfg.sample to autoProcessMedia.cfg and edit the parameters:
 
-	i.   [Torrent} uselink = hard to allow hard-linking of files
+	i.   [Torrent] uselink = hard to allow hard-linking of files
 		quicker and less harddisk used, if download and final location are on the same hard-disk
-		set uselink = none to use normal copy options. 
-		Any movement across hard disks / network MUST use "none"
+		set uselink = no to use normal copy options. 
+		Any movement across hard disks / network MUST use "no"
 		
 	ii.  [Torrent] categories: all categories/labels/sub-directories used by your downloader.
 		
