@@ -166,3 +166,17 @@ user_script_successCodes = 0 (a comma separated list of success codes that are r
 user_script_clean = 1 (removes the output directory id the processed files have been removed).
 
 delay = 120 (the delay before checking and cleaning the outputDirectory.
+
+##[ASCII]
+
+convert = 0 (default won't do anything. Set convert = 1 if you want to convert any "foreign" characters to ASCII before passing to SB/CP etc.
+
+##[passwords]
+Just create a list of passwords to attempt to use for extraction of passworded archives.
+password1 = password
+password2 = secret
+
+These can even be named by the release group/provider etc
+
+YIFI = password
+SPARKS = secret
