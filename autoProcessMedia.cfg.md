@@ -173,10 +173,13 @@ convert = 0 (default won't do anything. Set convert = 1 if you want to convert a
 
 ##[passwords]
 Just create a list of passwords to attempt to use for extraction of passworded archives.
+
 password1 = password
+
 password2 = secret
 
 These can even be named by the release group/provider etc
 
 YIFI = password
+
 SPARKS = secret
