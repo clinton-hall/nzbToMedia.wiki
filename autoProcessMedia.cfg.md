@@ -153,7 +153,9 @@ outputAudioCodec = libmp3lame (Optional... leave blank to use file extension / c
 outputAudioBitrate = 128k (Optional... leave blank to use file extension / codec defaults)
 
 ##[UserScript]
-user_script_categories = NONE (NONE will disable userscript, ALL will processing userscript for all Categories. UNCAT will process for non-categorie downloads, otherwise specify a comma-separated loist of categories to process)
+user_script_categories = NONE (NONE will disable userscript, ALL will processing userscript for all DEFINED* Categories. UNCAT will process for non-categorie downloads, otherwise specify a comma-separated list of categories to process). e.g software,music_videos,UNCAT or ALL,UNCAT
+
+    *defined categories are those in the [Torrent] categories list.
 
 user_script_mediaExtensions = .mkv,.avi,.divx,.xvid,.mov,.wmv,.mp4,.mpg,.mpeg (use ALL for all extensions, otherwise only those in this list will have the script applied)
 
