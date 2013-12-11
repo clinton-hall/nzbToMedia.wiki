@@ -174,14 +174,8 @@ delay = 120 (the delay before checking and cleaning the outputDirectory.
 convert = 0 (default won't do anything. Set convert = 1 if you want to convert any "foreign" characters to ASCII before passing to SB/CP etc.
 
 ##[passwords]
-Just create a list of passwords to attempt to use for extraction of passworded archives.
+Just create a list of passwords to attempt to use for extraction of password protected archives.
 
-password1 = password
+PassWordFile = /full/path/to/passwords.txt
 
-password2 = secret
-
-These can even be named by the release group/provider etc
-
-YIFI = password
-
-SPARKS = secret
+In this file, each password needs to be on a separate line. 
