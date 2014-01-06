@@ -152,6 +152,11 @@ outputAudioCodec = libmp3lame (Optional... leave blank to use file extension / c
 
 outputAudioBitrate = 128k (Optional... leave blank to use file extension / codec defaults)
 
+outputFastStart = 1 (Optional... moves the moov_atom to the beginning of the file, optimized for streaming purposes)
+
+outputQualityPercent = 100 (Optional... quality scale / libfaac*)
+
+
 ##[UserScript]
 user_script_categories = NONE (NONE will disable userscript, ALL will processing userscript for all DEFINED* Categories. UNCAT will process for non-categorie downloads, otherwise specify a comma-separated list of categories to process). e.g software,music_videos,UNCAT or ALL,UNCAT
 
