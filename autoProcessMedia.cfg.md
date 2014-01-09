@@ -1,4 +1,4 @@
-# Rename the .sample file to autoProcessMedia.cfg and edit config parameters as described here.
+Rename the .sample file to autoProcessMedia.cfg and edit config parameters as described here.
 
 ## [CouchPotato]
 
@@ -176,7 +176,7 @@ delay = 120 (the delay before checking and cleaning the outputDirectory.
 
 ##[ASCII]
 
-convert = 0 (default won't do anything. Set convert = 1 if you want to convert any "foreign" characters to ASCII before passing to SB/CP etc.
+convert = 0 (default won't do anything. Set convert = 1 if you want to convert any "foreign" characters to ASCII before passing to SB/CP etc. This option is not currently available on Windows.
 
 ##[passwords]
 Just create a list of passwords to attempt to use for extraction of password protected archives.
