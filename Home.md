@@ -63,6 +63,9 @@ uTorrent (only Torrent provider that allows hard-link mode in Windows. UseLink=1
 
 [Gamez](https://github.com/clinton-hall/nzbToMedia/wiki/Gamez) for Game automation
 
+
+If you are running multiple instances of any of these tools, look [here](https://github.com/clinton-hall/nzbToMedia/wiki/Multiple-Servers)
+
 # Required Software and Dependencies
 
 ### Torrent extraction in Windows
