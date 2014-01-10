@@ -184,3 +184,15 @@ Just create a list of passwords to attempt to use for extraction of password pro
 PassWordFile = /full/path/to/passwords.txt
 
 In this file, each password needs to be on a separate line. 
+
+##[formatter_generic]
+
+By default the log file is populates with the system time. If you want to also log the DATE and TIME you can change
+
+    datefmt = %H:%M:%S
+
+to
+
+    datefmt = %Y-%m-%d %H:%M:%S
+
+
