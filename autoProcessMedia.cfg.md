@@ -26,7 +26,7 @@ method = renamer
 
 delete_failed = Set this to "1" if you want this script to delete all files and folders related to a download that has failed. setting this to "0" will not delete any files. note. this is not given as an option for SickBeard since the failed_fork in SickBeard supports this feature.
 
-wait_for = Set this to the number of minutes you want the script to keep checking with CouchPotato for verification of change of status. Default is 2, if you are moving files from one drive to another, or transferring across network shares you may need to increase this value.
+wait_for = Set this to the number of minutes you want the script to keep checking with CouchPotato for verification of change of status. Default is 5, if you are moving files from one drive to another, or transferring across network shares you may need to increase this value. The renamer.scan call will also use this time as the timeout if it doesn't get a response from CouchPotato. So increase this if you get timeout errors.
 
 ## [SickBeard]
 
@@ -45,6 +45,10 @@ password = Set this to the password required to log on to the SickBeard web GUI.
 ssl = Set this to "1" if you access SickBeard via ssl (https) otherwise leave this as "0" for http.
 
 web_root = Set this to the web_root value specified in SickBeard for Apache Reverse Proxy. (optional)
+
+delay = 0 set the number of seconds to wait before calling post-processor in SickBeard.
+
+wait_for = 5 Change this value to the number of minutes to wait for processing to complete. It will timeout after this time if SickBeard doesn't return a status by url. This needs to be increased significantly if processing across network shares or across hard-disks.
 
 watch_dir = Should be the same as outputDirectory. Only needed for manual run, or if SickBeard and the downloader are on different systems. (optional)
 
