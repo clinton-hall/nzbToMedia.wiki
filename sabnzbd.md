@@ -9,6 +9,8 @@
 
 	ii.  Configure the category which you want to use for SickBeard (eg. "tv" as set in the SickBeard's provider settings) then select "nzbToSickBeard.py" as the script that shall be executed after the job was finished by SABnzbd. "Folder/Path" should be set to the location where you want your movies extracted to (Usually just set this as tv to move files to a tv sub-directory in the download completed directory)
 
+    For Windows, set the script for both categories as nzbToMedia.exe (do not use the nzbToMedia.bat as this is for NZBGet only.)
+
 3. Config -> Switches -> Post-Process Only Verified Jobs (off)
    Deselect in order to allow for snatching of the next best release from CouchPotatoServer when a download fails.
 
