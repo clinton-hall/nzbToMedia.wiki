@@ -25,16 +25,16 @@ If you are using Deluge, perform the following steps to configure postprocessing
 		
 		.nfo,.sub,.srt,.jpg,.gif
 
-	vi.  [CouchPotato] & [SickBeard] category: you must set the category that is passed from these applications
+	vi.  [CouchPotato] cpsCategory & [SickBeard] sbCategory: you must set the category that is passed from these applications
 		If using "blackhole-subdirectory", this is the last folder name used in the blackhole.
 		
 		e.g. tv or movies
 		
-	vii. [CouchPotato] & [SickBeard] outputDirectory: you must set the absoluet path to extract videos to.
-		this destination, for CouchPotato, must match the CouchPotato Renamer's, "from" directory.
+	vii. [Torrent] outputDirectory: you must set the absolute path to extract videos to.
+		this destination should be different to your download complete folder. It is a temporary location for the copied/linked files. If files are downloaded to .../download/complete/ Then set the outputDirectory to .../download/process/ or something similar.
 		
 	viii.[CouchPotato] & [SickBeard]: 
-		Configure the remaining settings as describes in nzbToCouchPotato and nzbToSickBeard above.
+		Configure the remaining settings as describes in [nzbToCouchPotato](https://github.com/clinton-hall/nzbToMedia/wiki/couchpotato) and [nzbToSickBeard](https://github.com/clinton-hall/nzbToMedia/wiki/sickbeard).
 
 
 2. In Deluge, enable the plugin in the Plugins menu in Preferences. 
