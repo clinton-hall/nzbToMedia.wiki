@@ -107,7 +107,7 @@ web_root = Set this to the web_root value specified in Gamez for Apache Reverse 
 ## [Torrent]
 
 clientAgent = Set to whatever torrent client you use.
-        Supported values: utorrent, transmission, deluge, other
+        Supported values: utorrent, transmission, deluge, rtorrent, other
 
 useLink = Set to **hard** for physical links, **sym** for symbolic links, **move** to move, and **no** to not use links) 
 
