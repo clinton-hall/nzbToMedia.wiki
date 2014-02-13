@@ -25,6 +25,8 @@ Transmission
 
 uTorrent
 
+rTorrent
+
 **The following downloaders have been confirmed to work with these scripts in Windows**
 
 SABnzbd
@@ -48,6 +50,8 @@ uTorrent (only Torrent provider that allows hard-link mode in Windows. UseLink=1
 [µTorrent](https://github.com/clinton-hall/nzbToMedia/wiki/utorrent)
 
 [Transmission](https://github.com/clinton-hall/nzbToMedia/wiki/transmission)
+
+[rTorrent](https://github.com/clinton-hall/nzbToMedia/wiki/rtorrent)
 
 # Media Tools
 
