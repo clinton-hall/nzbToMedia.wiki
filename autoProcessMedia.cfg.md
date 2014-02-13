@@ -118,6 +118,8 @@ outputDirectory = Default output directory (categories will be appended as sub d
 categories = Complete list of categories/labels used in your downloader.
         music_videos,pictures,software
 
+noFlatten =  Complete list of categories that you don't want flattened. i.e you want the directory structure preserved. Particularly useful for userscript. This will accept "UNCAT" for any downloads without a category assigned, but does not accept "ALL".
+
 uTorrentWEBui = http://localhost:8090/gui/
 
 uTorrentUSR = your username
@@ -171,6 +173,10 @@ user_script_mediaExtensions = .mkv,.avi,.divx,.xvid,.mov,.wmv,.mp4,.mpg,.mpeg (u
 user_script_path = /media/test/script/script.sh (full path for the script to be run)
 
 user_script_param = FN (Arguments to be passed to the script. Comma-separated list in order. Options are FN = filename, FP = absolute path and name for each file, DN = absolute path for the directory)
+
+user_script_runOnce = 0. If set to 1 this will only let the userscript run once (presumably on the entire directory and you will only be passing DN and not FN, FP etc).
+
+This will only let the userscript run once (presumably you will only be passing DN and not FN etc).
 
 user_script_successCodes = 0 (a comma separated list of success codes that are returned by the script)
 
