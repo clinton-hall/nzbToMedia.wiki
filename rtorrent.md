@@ -38,7 +38,7 @@ If you are using rTorrent, perform the following steps to configure postprocessi
 		Configure the remaining settings as describes in nzbToCouchPotato and nzbToSickBeard on the autoProcessMedia.cfg page.
 		
 
-2. In rTorrent (rtorrent 0.9.2). just need to add a line to .rtorrent.rc to execute on download finished.
+2. In rTorrent (tested on rtorrent 0.9.2). just need to add a line to .rtorrent.rc to execute on download finished.
  
 	here is the execution script for .rtorrent.rc (confirm python path, replace /path/to TorrentToMedia.py):
 
