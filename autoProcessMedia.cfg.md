@@ -54,6 +54,8 @@ watch_dir = Should be the same as outputDirectory. Only needed for manual run, o
 
 fork = default (Set this to the appropriate value for your fork/branch as found here [SickBeard Forks](https://github.com/clinton-hall/nzbToMedia/wiki/sickbeard-branches)). (optional)
 
+nzbExtractionBy = Downloader. Set this to Destination if you want to pass rar files direct to SickBeard and not use NZBGet or SABnzbd extraction. This only works with a SB fork that supports extraction.
+
 ##[HeadPhones]
 
 hpCategory = this should match the category passed to the downloader by HeadPhones
