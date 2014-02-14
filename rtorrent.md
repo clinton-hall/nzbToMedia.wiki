@@ -40,9 +40,9 @@ If you are using rTorrent, perform the following steps to configure postprocessi
 
 2. In rTorrent (rtorrent 0.9.2). just need to add a line to .rtorrent.rc to execute on download finished.
  
-	here is the execution script for .rtorrent.rc (replace /path/to):
+	here is the execution script for .rtorrent.rc (confirm python path, replace /path/to TorrentToMedia.py):
 
-        system.method.set_key = event.download.finished,TorrentToMedia,"execute={/path/to/nzbToMedia/TorrentToMedia.py,\"$d.get_base_path=\",\"$d.get_name=\",\"$d.get_custom1=\",\"$d.get_hash=\"}"
+        system.method.set_key = event.download.finished,TorrentToMedia,"execute={/usr/bin/python,/path/to/nzbToMedia/TorrentToMedia.py,\"$d.get_base_path=\",\"$d.get_name=\",\"$d.get_custom1=\",\"$d.get_hash=\"}"
 
 
 3. Output from TorrentToMedia will be logged where the scripts reside, in a file called "postprocess.log"
