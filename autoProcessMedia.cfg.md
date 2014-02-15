@@ -174,7 +174,7 @@ user_script_mediaExtensions = .mkv,.avi,.divx,.xvid,.mov,.wmv,.mp4,.mpg,.mpeg (u
 
 user_script_path = /media/test/script/script.sh (full path for the script to be run)
 
-user_script_param = FN (Arguments to be passed to the script. Comma-separated list in order. Options are FN = filename, FP = absolute path and name for each file, DN = absolute path for the directory)
+user_script_param = FN (Arguments to be passed to the script. Comma-separated list in order. Options are FN = filename, FP = absolute path and name for each file, DN = absolute path for the directory), TN = Torrent/download Name.
 
 user_script_runOnce = 0. If set to 1 this will only let the userscript run once (presumably on the entire directory and you will only be passing DN and not FN, FP etc).
 
