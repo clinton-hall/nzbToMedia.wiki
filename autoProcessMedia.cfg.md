@@ -59,6 +59,9 @@ nzbExtractionBy = Downloader. Set this to Destination if you want to pass rar fi
 Torrent_ForceLink =1 This will link/copy/move all files, un-flattened, for TPB/Pistachitos fork of SickBeard and then pass to SickBeard for extraction/processing. Set 0 to disable.
 Suggested to use this with SickBeard set to Move files, and TorrentToMedia useLink = hard. Only works with Pistachitos and TPB forks.
 
+process_method. set this to move, copy, hardlink, symlink as appropriate if you want to over-ride SB defaults. Leave blank to use SB default.
+
+
 ##[HeadPhones]
 
 hpCategory = this should match the category passed to the downloader by HeadPhones
