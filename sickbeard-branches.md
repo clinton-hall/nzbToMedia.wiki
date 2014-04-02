@@ -1,20 +1,20 @@
 These are the various known branches and the "fork" parameter to use, note these settings depend on the version of nzbToMedia you are currently using so please be sure to check before posting issues!
-
-*** nzbToMedia v9.3 DEV branch ***
+<p>
+*** nzbToMedia v9.3 DEV branch ***<br>
 Attempts to auto-detect the correct SickBeard fork for you. RECOMMENED SETTING<br>
 fork=auto
-
-The standard version of SickBeard that doesn't support failed handling.
+<p>
+The standard version of SickBeard that doesn't support failed handling.<br>
 fork=default
-
-Supports failed handling.
+<p>
+Supports failed handling.<br>
 fork=failed
-
-Supports failed handling and allows SickBeard to handle all unrar and linking etc.
+<p>
+Supports failed handling and allows SickBeard to handle all unrar and linking etc.<br>
 fork=failed-torrent
-
-*** nzbToMedia v9.2 MASTER branch ***
-### midgetspy/Sick-Beard				
+<p>
+*** nzbToMedia v9.2 MASTER branch ***<br>
+### midgetspy/Sick-Beard<br>		
 fork=default
 				
 ### mr-orange/Sick-Beard				
