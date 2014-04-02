@@ -1,32 +1,31 @@
-These are the various known branches and the "fork" parameter to use.
+These are the various known branches and the "fork" parameter to use, note these settings depend on the version of nzbToMedia you are currently using so please be sure to check before posting issues!
 
-setting fork = auto will attempt to determine the SickBeard parameters etc. This is the recommended value to use.
+*** nzbToMedia v9.3 DEV branch ***
+Attempts to auto-detect the correct SickBeard fork for you. #RECOMMENED SETTING#
+fork=auto
 
-You can alternatively set one of the following "classes" of SickBeard fork
+The standard version of SickBeard that doesn't support failed handling.
+fork=default
 
-default, failed, failed-torrent
+Supports failed handling.
+fork=failed
 
-default is what is says... the standard version of SickBeard that doesn't support failed handling.
-failed supports failed handling.
-failed-torrent supports failed handling and allows SickBeard to handle all unrar and linking etc. 
+Supports failed handling and allows SickBeard to handle all unrar and linking etc.
+fork=failed-torrent
 
-
-### The below information is obsolete. You should set fork = auto and let the script figure out what SickBeard version you have.
-
-This is only a start to document the large number of authors and branches out there. Please let me know any additional forks you want confirmed and I can add them to the list. Also, if you know the "fork" parameter to be used with any additional branches, either add these, or let me know so I can add,
-
-SickBeard author and branch - **fork** parameter to set
-				
+*** nzbToMedia v9.2 MASTER branch ***
 ### midgetspy/Sick-Beard				
-master - **default**
+fork=default
 				
 ### mr-orange/Sick-Beard				
-ThePirateBay - **TPB**
+ThePirateBay Branch:
+fork=TPB
 
-Pistachitos - **Pistachitos**
+Pistachitos Branch:
+fork=Pistachitos
 				
 ### thorli/Sick-Beard				
-master - **failed**
+fork=failed
 
-###Tolstyak/Sick-Beard
-master - **failed**
+### Tolstyak/Sick-Beard
+fork=failed
