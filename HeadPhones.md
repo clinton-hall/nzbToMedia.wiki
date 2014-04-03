@@ -12,9 +12,9 @@ The following must be configured in Headphones:
 
    ii. Click GENERATE to get your API Key (you need to copy this into your autoProcessMedia.cfg file)
 
-   INTERVAL
+   Interval
 
-   i. Download Scan Interval (MUST BE 0)
+   i. Download Scan Interval (Must be set to 0)
 
 # Configuring the Download Client
 2. Settings -> Download settings
