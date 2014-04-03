@@ -31,6 +31,8 @@ The following must be configured in Headphones:
 
     iv. Keep Files for Seeding = user choice. (option)
 
+    v. Music Download Directory (Torrents Only) = Full path where TOrrent client downloads your music. e.g.         /Users/name/Downloads/music
+
     Usenet (i.e. NZBGet)
 
     i. Use Black Hole = Check to enable NZBGet
