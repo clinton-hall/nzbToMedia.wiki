@@ -1,6 +1,9 @@
 # HeadPhones Postprocessing for music is supported.
 
-Currently Headphones only supports SABnzbd. NZBGet and Torrent users must use the Black Hole method.
+Currently Headphones only supports SABnzbd. NZBGet and Torrent users must use the either Transmission or Black Hole method.
+
+If your using our dev-headphones branch then you MUST install and use the Headphones fork from echel0n's repo atleast till main repo merges echel0n's changes into his, you can download it from the following URL: [https://github.com/echel0n/headphones](https://github.com/echel0n/headphones)
+
 The following must be configured in Headphones:
 
 # Configuring the Web Interface
