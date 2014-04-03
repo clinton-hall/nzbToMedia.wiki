@@ -3,8 +3,21 @@
 Currently Headphones only supports SABnzbd. NZBGet and Torrent users must use the Black Hole method.
 The following must be configured in Headphones:
 
+# Configuring the Web Interface
+1. Settings -> Web Interface
+
+   API
+
+   i. Enable API (checked)
+
+   ii. Click GENERATE to get your API Key (you need to copy this into your autoProcessMedia.cfg file)
+
+   INTERVAL
+
+   i. Download Scan Interval (MUST BE 0)
+
 # Configuring the Download Client
-1. Settings -> Download settings
+2. Settings -> Download settings
 
     SABnzbd
 
@@ -43,7 +56,7 @@ The following must be configured in Headphones:
     iii. Usenet Retention = Retention days (Used for both SABnzbd and NZBGet)
 
 
-2. Settings -> Quality & Post Processing -> Post-Processing
+3. Settings -> Quality & Post Processing -> Post-Processing
 
     i. Move downloads to Destination Folder = must be ticked
 
