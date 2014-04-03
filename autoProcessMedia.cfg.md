@@ -56,10 +56,9 @@ fork = [SickBeard Forks](https://github.com/clinton-hall/nzbToMedia/wiki/sickbea
 
 nzbExtractionBy = Downloader. Set this to Destination if you want to pass rar files direct to SickBeard and not use NZBGet or SABnzbd extraction. This only works with a SB fork that supports extraction.
 
-Torrent_ForceLink =1 This will link/copy/move all files, un-flattened, for TPB/Pistachitos fork of SickBeard and then pass to SickBeard for extraction/processing. Set 0 to disable.
-Suggested to use this with SickBeard set to Move files, and TorrentToMedia useLink = hard. Only works with Pistachitos and TPB forks.
+Torrent_NoLink = 0 If set to 1, this will bypass all linking and extracting in TorrentToMedia. This only works with the Pistachitos and TPB forks and allows you to specify if you want SickBeard to do the linking and extraction. It also bypasses the process_method and uses the SickBeard defined method.
 
-process_method. set this to move, copy, hardlink, symlink as appropriate if you want to over-ride SB defaults. Leave blank to use SB default.
+process_method. set this to move, copy, hardlink, symlink as appropriate if you want to over-ride SB defaults (for NZB downloads and Torrents when Torrent_NoLink = 0). Leave blank to always use SB default.
 
 
 ##[HeadPhones]
@@ -212,5 +211,4 @@ By default the log file is populates with the system time. If you want to also l
 to
 
     datefmt = %Y-%m-%d %H:%M:%S
-
 
