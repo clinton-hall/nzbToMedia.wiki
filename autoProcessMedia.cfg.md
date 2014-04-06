@@ -26,13 +26,15 @@ delay = `65`
 
 method = `renamer`
 
-* method "renamer" is the default which will cause CouchPotatoserver to move and rename downloaded files as specified in the CouchPotatoServer renamer settings. This will also add the movie to the manage list and initiate any configured notifications. In this case your nzb client must extract the files to the "from" folder as specified in your CouchPotatoServer renamer settings. Renamer must be enabled but automatic scan can be disabled by setting "Run Every" to "0".
+* method `renamer` is the default which will cause CouchPotatoserver to move and rename downloaded files as specified in the CouchPotatoServer renamer settings. This will also add the movie to the manage list and initiate any configured notifications. In this case your nzb client must extract the files to the "from" folder as specified in your CouchPotatoServer renamer settings. Renamer must be enabled but automatic scan can be disabled by setting "Run Every" to "0".
 
-* method "manage" will make CouchPotatoServer update the list of managed movies if manager is enabled but renamer is not enabled. In this case your nzb client must extract the files directly to your final movies folder (as configured in CouchPotatoServer manage settings) and Manage must be enabled.
+* method `manage` will make CouchPotatoServer update the list of managed movies if manager is enabled but renamer is not enabled. In this case your nzb client must extract the files directly to your final movies folder (as configured in CouchPotatoServer manage settings) and Manage must be enabled.
 
-delete_failed = Set this to "1" if you want this script to delete all files and folders related to a download that has failed. setting this to "0" will not delete any files. note. this is not given as an option for SickBeard since the failed_fork in SickBeard supports this feature.
+Set this to `1` if you want this script to delete all files and folders related to a download that has failed. setting this to `0` will not delete any files. note. this is not given as an option for SickBeard since the failed_fork in SickBeard supports this feature.<br>
+delete_failed = `0`
 
-wait_for = Set this to the number of minutes you want the script to keep checking with CouchPotato for verification of change of status. Default is 5, if you are moving files from one drive to another, or transferring across network shares you may need to increase this value. The renamer.scan call will also use this time as the timeout if it doesn't get a response from CouchPotato. So increase this if you get timeout errors.
+Set this to the number of minutes you want the script to keep checking with CouchPotato for verification of change of status. Default is 5, if you are moving files from one drive to another, or transferring across network shares you may need to increase this value. The renamer.scan call will also use this time as the timeout if it doesn't get a response from CouchPotato. So increase this if you get timeout errors.<br>
+wait_for = `5`
 
 ## [SickBeard]
 
