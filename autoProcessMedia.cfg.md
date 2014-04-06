@@ -1,22 +1,30 @@
 Rename the .sample file to autoProcessMedia.cfg and edit config parameters as described here.
 
 ## [CouchPotato]
+v9.3:<br>
+This should match the category passed to the downloader by CouchPotatoServer, all other options go below this category section.<br>
+`[[movie]]`
 
-[[movie]] = this should match the category passed to the downloader by CouchPotatoServer
+v9.2:<br>
+This should match the category passed to the downloader by CouchPotatoServer<br>
+cpsCategory = `movie`
 
-apikey = Enter the api key used for CouchPotatoServer. Found in CouchPotatoServer->settings->general (addvanced setting)
+Enter the api key used for CouchPotatoServer. Found in CouchPotatoServer->settings->general (addvanced setting)<br>
+apikey = `1234567890ABCDEF`
 
-host = localhost
+host = `localhost`
 
-port = 5050
+port = `5050`
 
-ssl = Set this to "1" if you access CouchPotatoServer via ssl (https) otherwise leave this as "0" for http.
+Set this to `1` if you access CouchPotatoServer via ssl (https) otherwise leave this as `0` for http.<br>
+ssl = `0`
 
-web_root = Set this to the web_root value specified in CouchPotatoServer for Apache Reverse Proxy. (optional)
+Set this to the web_root value specified in CouchPotatoServer for Apache Reverse Proxy. (optional)<br>
+web_root = `""`
 
-delay = 65
+delay = `65`
 
-method = renamer
+method = `renamer`
 
 * method "renamer" is the default which will cause CouchPotatoserver to move and rename downloaded files as specified in the CouchPotatoServer renamer settings. This will also add the movie to the manage list and initiate any configured notifications. In this case your nzb client must extract the files to the "from" folder as specified in your CouchPotatoServer renamer settings. Renamer must be enabled but automatic scan can be disabled by setting "Run Every" to "0".
 
@@ -209,4 +217,3 @@ By default the log file is populates with the system time. If you want to also l
 to
 
     datefmt = %Y-%m-%d %H:%M:%S
-
