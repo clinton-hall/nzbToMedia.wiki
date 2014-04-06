@@ -2,9 +2,7 @@ Rename the .sample file to autoProcessMedia.cfg and edit config parameters as de
 
 ## [CouchPotato]
 
-cpsCategory = this should match the category passed to the downloader by CouchPotatoServer
-
-        movie
+[[movie]] = this should match the category passed to the downloader by CouchPotatoServer
 
 apikey = Enter the api key used for CouchPotatoServer. Found in CouchPotatoServer->settings->general (addvanced setting)
 
