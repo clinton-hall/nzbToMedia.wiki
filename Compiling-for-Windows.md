@@ -24,7 +24,7 @@ If you want to compile your own windows .exe's from current dev branch, in order
 
         autoProcessMedia.cfg.sample (from this repo)
 
-        extractor (folder from this repo)
+        nzbtomedia\extractor (folder from this repo)
 
         ffmpeg\bin\ffmpeg.exe (required if you want to transcode only)
 
