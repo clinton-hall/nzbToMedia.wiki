@@ -317,3 +317,34 @@ the following binaries can downloaded from the links below:
 [ffmpeg.exe](http://ffmpeg.zeranoe.com/builds/)
 
 chp.exe is flagged by some virus scans as "potentially harmful" due to the fact that by design it is intended to run processes that are hidden to the user. I believe this is safe, but you can choose to remove this file and the extraction will still work but 7zip will always pop-up a window while it is extracting.
+
+## debug work for compiling current dev branch
+
+add files C:\nzbToMedia-dev\libs\guessit\ISO-639-2_utf-8.txt and ISO-3166-1_utf8.txt to libs directory in nzbToMedia
+
+edit C:\nzbToMedia-dev\libs\guessit\fileutils.py and change the last def to
+
+    def load_file_in_same_dir(ref_file, filename):
+        """Load a given file. Works even when the file is contained inside a zip."""
+        path = os.path.join(os.path.dirname(sys.argv[0]), 'libs')
+        return u(io.open(os.path.join(path,filename), encoding='utf-8').read())
+
+and add
+
+    import sys
+
+at the start of the script, before compiling.
+
+edit C:\nzbToMedia-dev\nzbToMedia.py and C:\nzbToMedia-dev\TorrentToMedia.py
+and change the last 2 lines to
+ 
+    if __name__ == "__main__":
+        sys.exit(main(sys.argv))
+
+edit C:\nzbToMedia-dev\nzbtomedia\__init__.py and change line 9 to
+
+    PROGRAM_DIR = os.path.dirname(sys.argv[0])
+
+All should now run... 
+
+
