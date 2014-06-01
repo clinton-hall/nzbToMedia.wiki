@@ -1,13 +1,8 @@
 Rename the .sample file to autoProcessMedia.cfg and edit config parameters as described here.
 
 ## [CouchPotato]
-v9.3:<br>
 This should match the category passed to the downloader by CouchPotatoServer, all other options go below this category section.<br>
 `[[movie]]`
-
-v9.2:<br>
-This should match the category passed to the downloader by CouchPotatoServer<br>
-cpsCategory = `movie`
 
 Enter the api key used for CouchPotatoServer. Found in CouchPotatoServer->settings->general (addvanced setting)<br>
 apikey = `1234567890ABCDEF`
@@ -38,9 +33,8 @@ wait_for = `5`
 
 ## [SickBeard]
 
-sbCategory = this should match the category passed to the downloader by SickBeard
-
-        tv
+This should match the category passed to the downloader by SickBeard, all other options go below this category section.<br>
+`[[tv]]`
 
 host=localhost
 
@@ -60,7 +54,7 @@ wait_for = 5 Change this value to the number of minutes to wait for processing t
 
 watch_dir = Should be the same as outputDirectory. Only needed for manual run, or if SickBeard and the downloader are on different systems. (optional)
 
-fork = [SickBeard Forks](https://github.com/clinton-hall/nzbToMedia/wiki/sickbeard-branches). (optional)
+fork = auto... For manual fork entry see [SickBeard Forks](https://github.com/clinton-hall/nzbToMedia/wiki/sickbeard-branches). (optional)
 
 nzbExtractionBy = Downloader. Set this to Destination if you want to pass rar files direct to SickBeard and not use NZBGet or SABnzbd extraction. This only works with a SB fork that supports extraction.
 
@@ -71,8 +65,8 @@ process_method. set this to move, copy, hardlink, symlink as appropriate if you 
 
 ##[HeadPhones]
 
-hpCategory = this should match the category passed to the downloader by HeadPhones
-        music
+This should match the category passed to the downloader by CouchPotatoServer, all other options go below this category section.<br>
+`[[music]]`
 
 apikey = Enter the api key used for HeadPhones.
 
@@ -104,8 +98,8 @@ web_root = Set this to the web_root value specified in Mylar for Apache Reverse 
 
 ##[Gamez]
 
-gzCategory = this should match the category passed to the downloader by Gamez
-        games
+This should match the category passed to the downloader by CouchPotatoServer, all other options go below this category section.<br>
+`[[games]]`
 
 apikey = Enter the api key used for Gamez.
 
