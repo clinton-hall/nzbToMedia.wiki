@@ -6,34 +6,31 @@ The anime fork will send category "anime" to the downloader, while the standard 
 
 in autoProcessMedia.cfg we set
 
-    [SickBeard]
-    sbCategory = tv,anime
-
 then we create 2 new sections, each specifying all of the SickBeard settings for that particular server.
 
-    [tv]
-    host = localhost
-    port = 8081
-    username =
-    password =
-    web_root = 
-    ssl = 0
-    delay = 0
-    watch_dir =
-    failed_fork = 0
-    delete_failed = 0
-
-    [anime]
-    host = localhost
-    port = 8082
-    username =
-    password =
-    web_root = 
-    ssl = 0
-    delay = 0
-    watch_dir =
-    failed_fork = 0
-    delete_failed = 0
+    [SickBeard]
+      [[tv]]
+        host = localhost
+        port = 8081
+        username =
+        password =
+        web_root = 
+        ssl = 0
+        delay = 0
+        watch_dir =
+        fork = auto
+        delete_failed = 0
+      [[anime]]
+        host = localhost
+        port = 8082
+        username =
+        password =
+        web_root = 
+        ssl = 0
+        delay = 0
+        watch_dir =
+        fork = auto
+        delete_failed = 0
 
 This same concept can be applied to CouchPotato etc.
 
