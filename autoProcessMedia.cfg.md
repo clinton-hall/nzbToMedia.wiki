@@ -36,29 +36,29 @@ wait_for = `5`
 This should match the category passed to the downloader by SickBeard, all other options go below this category section.<br>
 `[[tv]]`
 
-host=localhost
+host=`localhost`
 
-port=8081
+port=`8081`
 
 username = Set this to the user name required to log on to the SickBeard web GUI. (optional)
 
 password = Set this to the password required to log on to the SickBeard web GUI. (optional)
 
-ssl = Set this to "1" if you access SickBeard via ssl (https) otherwise leave this as "0" for http.
+ssl = Set this to `1` if you access SickBeard via ssl (https) otherwise leave this as `0` for http.
 
 web_root = Set this to the web_root value specified in SickBeard for Apache Reverse Proxy. (optional)
 
-delay = 0 set the number of seconds to wait before calling post-processor in SickBeard.
+delay = `0` set the number of seconds to wait before calling post-processor in SickBeard.
 
-wait_for = 5 Change this value to the number of minutes to wait for processing to complete. It will timeout after this time if SickBeard doesn't return a status by url. This needs to be increased significantly if processing across network shares or across hard-disks.
+wait_for = `5` Change this value to the number of minutes to wait for processing to complete. It will timeout after this time if SickBeard doesn't return a status by url. This needs to be increased significantly if processing across network shares or across hard-disks.
 
 watch_dir = Should be the same as outputDirectory. Only needed for manual run, or if SickBeard and the downloader are on different systems. (optional)
 
-fork = "auto"... For manual fork entry see [SickBeard Forks](https://github.com/clinton-hall/nzbToMedia/wiki/sickbeard-branches). (optional)
+fork = `auto`... For manual fork entry see [SickBeard Forks](https://github.com/clinton-hall/nzbToMedia/wiki/sickbeard-branches). (optional)
 
-nzbExtractionBy = Downloader. Set this to Destination if you want to pass rar files direct to SickBeard and not use NZBGet or SABnzbd extraction. This only works with a SB fork that supports extraction.
+nzbExtractionBy = `Downloader`. Set this to `Destination` if you want to pass rar files direct to SickBeard and not use NZBGet or SABnzbd extraction. This only works with a SB fork that supports extraction.
 
-Torrent_NoLink = 0 If set to 1, this will bypass all linking and extracting in TorrentToMedia. This only works with the Pistachitos and TPB forks and allows you to specify if you want SickBeard to do the linking and extraction. It also bypasses the process_method and uses the SickBeard defined method.
+Torrent_NoLink = `0` If set to `1`, this will bypass all linking and extracting in TorrentToMedia. This only works with the Pistachitos and TPB forks and allows you to specify if you want SickBeard to do the linking and extraction. It also bypasses the process_method and uses the SickBeard defined method.
 
 process_method. set this to move, copy, hardlink, symlink as appropriate if you want to over-ride SB defaults (for NZB downloads and Torrents when Torrent_NoLink = 0). Leave blank to always use SB default.
 
