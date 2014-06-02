@@ -1,27 +1,38 @@
 Copy the autoProcessMedia.cfg.spec file to autoProcessMedia.cfg and edit config parameters as described here.
 
 ##[General]
-    # Enable/Disable update notifications
-    version_notify = 1
-    # Enable/Disable automatic updates
-    auto_update = 0
-    # Set to where your git executable is located
-    git_path =
-    # GitHUB user for repo
-    git_user = enter yout git user if you have your own account. (optional)
-    # GitHUB branch for repo
-    git_branch = set this to `master`, `dev`, or `nightly`. If left blank, `master` is used as default.
-    force_clean = 0
-    # Enable/Disable logging debug messages to nzbtomedia.log
-    log_debug = 0
-    # Enable/Disable logging database messages to nzbtomedia.log
-    log_db = 0
-    # Set to where your ffmpeg/ffprobe executables are located
-    ffmpeg_path =
-    # Enable/Disable media file checking using ffprobe.
-    check_media = 1
-    # Enable/Disable a safety check to ensure we don't process all downloads in the default_downloadDirectories by mistake.
-    safe_mode = `1` (enabled) recommended. `0` disables this check.
+
+# Enable/Disable update notifications
+version_notify = 1
+
+# Enable/Disable automatic updates
+auto_update = 0
+
+# Set to where your git executable is located
+git_path =
+
+# GitHUB user for repo
+git_user = enter yout git user if you have your own account. (optional)
+
+# GitHUB branch for repo
+git_branch = set this to `master`, `dev`, or `nightly`. If left blank, `master` is used as default.
+
+force_clean = 0
+
+# Enable/Disable logging debug messages to nzbtomedia.log
+log_debug = 0
+
+# Enable/Disable logging database messages to nzbtomedia.log
+log_db = 0
+
+# Set to where your ffmpeg/ffprobe executables are located
+ffmpeg_path =
+
+# Enable/Disable media file checking using ffprobe.
+check_media = 1
+
+# Enable/Disable a safety check to ensure we don't process all downloads in the default_downloadDirectories by mistake.
+safe_mode = `1` (enabled) recommended. `0` disables this check.
 
 ## [CouchPotato]
 This should match the category passed to the downloader by CouchPotatoServer, all other options go below this category section.<br>
@@ -134,6 +145,25 @@ ssl = Set this to "1" if you access Gamez via ssl (https) otherwise leave this a
 
 web_root = Set this to the web_root value specified in Gamez for Apache Reverse Proxy. (optional)
 
+
+##[Network]
+    
+# Enter Mount points as LocalPath,RemotePath and separate each pair with '|'
+# e.g. MountPoints = /volume1/Public/,E:\|/volume2/share/,\\NAS\
+mount_points = 
+
+##[Nzb]
+    
+###### clientAgent - Supported clients: sabnzbd, nzbget
+clientAgent = sabnzbd
+
+###### SabNZBD (You must edit this if your using nzbToMedia.py with SabNZBD)
+sabnzbd_host = localhost
+sabnzbd_port = 8080
+sabnzbd_apikey =
+
+###### Enter the default path to your default download directory (non-category downloads). this directory is protected by safe_mode.
+default_downloadDirectory =
 
 
 ## [Torrent]
