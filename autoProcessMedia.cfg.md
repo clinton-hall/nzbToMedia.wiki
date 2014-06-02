@@ -24,6 +24,51 @@ check_media =  media file checking using ffprobe. (This will identify, makr as f
 
 safe_mode = Enable/Disable (`1`/`0`) a safety check to ensure we don't process all downloads in the default_downloadDirectories by mistake.
 
+
+##[Network]
+    
+mount_points = Enter Mount points as LocalPath,RemotePath and separate each pair with '|'
+e.g. `MountPoints = /volume1/Public/,E:\|/volume2/share/,\\NAS\`
+ 
+
+##[Nzb]
+    
+clientAgent = Supported clients: `sabnzbd`, `nzbget`
+
+SabNZBD (You must edit this if your using nzbToMedia.py with SabNZBD)
+sabnzbd_host = localhost
+sabnzbd_port = 8080
+sabnzbd_apikey =
+
+default_downloadDirectory = Enter the default path to your default download directory (non-category downloads). this directory is protected by safe_mode.
+
+
+
+## [Torrent]
+
+clientAgent = Set to whatever torrent client you use.
+        Supported values: utorrent, transmission, deluge, rtorrent, other
+
+useLink = Set to `hard` for physical links, `sym` for symbolic links, `move` to move, and `no` to not use links (copy) 
+
+minSampleSize = Minimum required size to consider a file not an sample file (in MB, eg `200`)
+
+outputDirectory = Default output directory (categories will be appended as sub directory to outputDirectory)
+
+categories = Complete list of categories/labels used in your downloader. `music_videos,pictures,software`
+
+noFlatten =  Complete list of categories that you don't want flattened. i.e you want the directory structure preserved. Particularly useful for userscript. This will accept `UNCAT` for any downloads without a category assigned, but does not accept `ALL`.
+
+uTorrentWEBui = `http://localhost:8090/gui/`
+
+uTorrentUSR = your username
+
+uTorrentPWD = your password
+
+deleteOriginal = Enable/Disable (`1`/`0`) deletion of the original files and Torrent from the torrent client. 
+
+
+
 ## [CouchPotato]
 This should match the category passed to the downloader by CouchPotatoServer, all other options go below this category section.<br>
 `[[movie]]`
@@ -146,47 +191,7 @@ ssl = Set this to "1" if you access Gamez via ssl (https) otherwise leave this a
 web_root = Set this to the web_root value specified in Gamez for Apache Reverse Proxy. (optional)
 
 
-##[Network]
-    
-mount_points = Enter Mount points as LocalPath,RemotePath and separate each pair with '|'
-e.g. `MountPoints = /volume1/Public/,E:\|/volume2/share/,\\NAS\`
- 
 
-##[Nzb]
-    
-clientAgent = Supported clients: `sabnzbd`, `nzbget`
-
-SabNZBD (You must edit this if your using nzbToMedia.py with SabNZBD)
-sabnzbd_host = localhost
-sabnzbd_port = 8080
-sabnzbd_apikey =
-
-default_downloadDirectory = Enter the default path to your default download directory (non-category downloads). this directory is protected by safe_mode.
-
-
-
-## [Torrent]
-
-clientAgent = Set to whatever torrent client you use.
-        Supported values: utorrent, transmission, deluge, rtorrent, other
-
-useLink = Set to `hard` for physical links, `sym` for symbolic links, `move` to move, and `no` to not use links (copy) 
-
-minSampleSize = Minimum required size to consider a file not an sample file (in MB, eg `200`)
-
-outputDirectory = Default output directory (categories will be appended as sub directory to outputDirectory)
-
-categories = Complete list of categories/labels used in your downloader. `music_videos,pictures,software`
-
-noFlatten =  Complete list of categories that you don't want flattened. i.e you want the directory structure preserved. Particularly useful for userscript. This will accept `UNCAT` for any downloads without a category assigned, but does not accept `ALL`.
-
-uTorrentWEBui = `http://localhost:8090/gui/`
-
-uTorrentUSR = your username
-
-uTorrentPWD = your password
-
-deleteOriginal = Enable/Disable (`1`/`0`) deletion of the original files and Torrent from the torrent client. 
 
 ##[Extensions]
 compressedExtentions = `.zip,.rar,.7z,.gz,.bz,.tar,.arj`
