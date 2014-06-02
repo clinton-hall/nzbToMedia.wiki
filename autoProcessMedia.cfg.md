@@ -2,41 +2,33 @@ Copy the autoProcessMedia.cfg.spec file to autoProcessMedia.cfg and edit config 
 
 ##[General]
 
-# Enable/Disable update notifications
-version_notify = 1
+version_notify = Enable/Disable (`1`/`0`) update notifications
 
-# Enable/Disable automatic updates
-auto_update = 0
+auto_update = Enable/Disable (`1`/`0`) automatic updates
 
-# Set to where your git executable is located
-git_path =
+git_path = Set path to where your git executable is located
 
-# GitHUB user for repo
-git_user = enter yout git user if you have your own account. (optional)
+git_user = enter your git user if you have your own account. (optional)
 
-# GitHUB branch for repo
 git_branch = set this to `master`, `dev`, or `nightly`. If left blank, `master` is used as default.
 
-force_clean = 0
+force_clean = Enable/Disable (`1`/`0`) forceful cleaning of leftover files following postprocess success.
 
-# Enable/Disable logging debug messages to nzbtomedia.log
-log_debug = 0
+log_debug = Enable/Disable (`1`/`0`) logging debug messages to nzbtomedia.log
 
-# Enable/Disable logging database messages to nzbtomedia.log
-log_db = 0
+log_db = Enable/Disable (`1`/`0`) logging database messages to nzbtomedia.log
 
-# Set to where your ffmpeg/ffprobe executables are located
-ffmpeg_path =
+ffmpeg_path = Set to where your ffmpeg/ffprobe executables are located
 
-# Enable/Disable media file checking using ffprobe.
-check_media = 1
+check_media =  media file checking using ffprobe. (This will identify, makr as failed, and then delete any "corrupt" videos/fakes)
 
-# Enable/Disable a safety check to ensure we don't process all downloads in the default_downloadDirectories by mistake.
-safe_mode = `1` (enabled) recommended. `0` disables this check.
+safe_mode = Enable/Disable (`1`/`0`) a safety check to ensure we don't process all downloads in the default_downloadDirectories by mistake.
 
 ## [CouchPotato]
 This should match the category passed to the downloader by CouchPotatoServer, all other options go below this category section.<br>
 `[[movie]]`
+
+enabled = Enable/Disable (`1`/`0`). Enable the appropriate category for CouchPotato.
 
 Enter the api key used for CouchPotatoServer. Found in CouchPotatoServer->settings->general (addvanced setting)<br>
 apikey = `1234567890ABCDEF`
@@ -70,6 +62,8 @@ wait_for = `5`
 This should match the category passed to the downloader by SickBeard, all other options go below this category section.<br>
 `[[tv]]`
 
+enabled = Enable/Disable (`1`/`0`). Enable the appropriate category for SickBeard.
+
 host=`localhost`
 
 port=`8081`
@@ -99,8 +93,10 @@ process_method. set this to move, copy, hardlink, symlink as appropriate if you 
 
 ##[HeadPhones]
 
-This should match the category passed to the downloader by CouchPotatoServer, all other options go below this category section.<br>
+This should match the category passed to the downloader by HeadPhones, all other options go below this category section.<br>
 `[[music]]`
+
+enabled = Enable/Disable (`1`/`0`). Enable the appropriate category for HeadPhones.
 
 apikey = Enter the api key used for HeadPhones.
 
@@ -114,8 +110,10 @@ web_root = Set this to the web_root value specified in HeadPhones for Apache Rev
 
 ##[Mylar]
 
-mlCategory = this should match the category passed to the downloader by Mylar
-        comics
+This should match the category passed to the downloader by Mylar, all other options go below this category section.<br>
+`[[comics]]`
+
+enabled = Enable/Disable (`1`/`0`). Enable the appropriate category for Mylar.
 
 host = localhost
 
@@ -132,8 +130,10 @@ web_root = Set this to the web_root value specified in Mylar for Apache Reverse 
 
 ##[Gamez]
 
-This should match the category passed to the downloader by CouchPotatoServer, all other options go below this category section.<br>
+This should match the category passed to the downloader by Gamez, all other options go below this category section.<br>
 `[[games]]`
+
+enabled = Enable/Disable (`1`/`0`). Enable the appropriate category for Gamez.
 
 apikey = Enter the api key used for Gamez.
 
@@ -148,22 +148,21 @@ web_root = Set this to the web_root value specified in Gamez for Apache Reverse 
 
 ##[Network]
     
-# Enter Mount points as LocalPath,RemotePath and separate each pair with '|'
-# e.g. MountPoints = /volume1/Public/,E:\|/volume2/share/,\\NAS\
-mount_points = 
+mount_points = Enter Mount points as LocalPath,RemotePath and separate each pair with '|'
+e.g. `MountPoints = /volume1/Public/,E:\|/volume2/share/,\\NAS\`
+ 
 
 ##[Nzb]
     
-###### clientAgent - Supported clients: sabnzbd, nzbget
-clientAgent = sabnzbd
+clientAgent = Supported clients: `sabnzbd`, `nzbget`
 
-###### SabNZBD (You must edit this if your using nzbToMedia.py with SabNZBD)
+SabNZBD (You must edit this if your using nzbToMedia.py with SabNZBD)
 sabnzbd_host = localhost
 sabnzbd_port = 8080
 sabnzbd_apikey =
 
-###### Enter the default path to your default download directory (non-category downloads). this directory is protected by safe_mode.
-default_downloadDirectory =
+default_downloadDirectory = Enter the default path to your default download directory (non-category downloads). this directory is protected by safe_mode.
+
 
 
 ## [Torrent]
