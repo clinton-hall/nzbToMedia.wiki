@@ -1,4 +1,27 @@
-Rename the .sample file to autoProcessMedia.cfg and edit config parameters as described here.
+Copy the autoProcessMedia.cfg.spec file to autoProcessMedia.cfg and edit config parameters as described here.
+
+##[General]
+    # Enable/Disable update notifications
+    version_notify = 1
+    # Enable/Disable automatic updates
+    auto_update = 0
+    # Set to where your git executable is located
+    git_path =
+    # GitHUB user for repo
+    git_user = enter yout git user if you have your own account. (optional)
+    # GitHUB branch for repo
+    git_branch = set this to `master`, `dev`, or `nightly`. If left blank, `master` is used as default.
+    force_clean = 0
+    # Enable/Disable logging debug messages to nzbtomedia.log
+    log_debug = 0
+    # Enable/Disable logging database messages to nzbtomedia.log
+    log_db = 0
+    # Set to where your ffmpeg/ffprobe executables are located
+    ffmpeg_path =
+    # Enable/Disable media file checking using ffprobe.
+    check_media = 1
+    # Enable/Disable a safety check to ensure we don't process all downloads in the default_downloadDirectories by mistake.
+    safe_mode = `1` (enabled) recommended. `0` disables this check.
 
 ## [CouchPotato]
 This should match the category passed to the downloader by CouchPotatoServer, all other options go below this category section.<br>
