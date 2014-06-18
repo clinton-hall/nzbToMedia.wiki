@@ -13,6 +13,11 @@ Choose which scripts you want for default and for each category. eg Category TV 
 
         DeleteSamples.py, nzbToSickBeard.py, Email.py (if wanted), Logger.py (if wanted).
 
+In order for correct failed download handling with SickBeard and CouchPotato
+
+    NZBGet, Settings, PAR CHECK/REPAIR, HealthCheck = Delete 
+    NZBGet, Settings, DOWNLOAD QUEUE, DeleteCleanupDisk = No
+
 ### Windows
 
 You should try installing python and then run the source version of these scripts following the directions above.
