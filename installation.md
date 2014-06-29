@@ -11,8 +11,8 @@ cd into the intended scripts directory and install via git
 Since many systems now include python3 as default, these scripts call /usr/bin/env python2
 You system should have python2 existing in the path as a sym-link to python2.7 binary. If not, you will need to create a sym-link to this.
 
-1. Find out where your python2.7 is `which python2.7`. let us use the location /usr/bin/python2.7 for this example.
-2. Create a sym-link `python2` in the path (probably the same directory as your python2.7 and python executables. For this example, /usr/bin/
+1. Find out where your python2.7 is `which python2.7`.
+2. Create a sym-link `python2` in the path (probably the same directory as your python2.7 and python executables.)
 `ln -sf /usr/bin/python2.7 /usr/bin/python2`
 
 ### Windows (from source)
