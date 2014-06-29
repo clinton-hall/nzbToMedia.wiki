@@ -39,9 +39,9 @@ e.g. `MountPoints = /volume1/Public/,E:\|/volume2/share/,\\NAS\`
 clientAgent = Supported clients: `sabnzbd`, `nzbget`
 
 SabNZBD (You must edit this if you're using nzbToMedia.py with SabNZBD)
-sabnzbd_host = localhost
-sabnzbd_port = 8080
-sabnzbd_apikey =
+sabnzbd_host = `localhost`
+sabnzbd_port = `8080`
+sabnzbd_apikey = Your SABnzbd api key.
 
 default_downloadDirectory = Enter the default path to your default download directory (non-category downloads). this directory is protected by safe_mode.
 
@@ -136,7 +136,7 @@ nzbExtractionBy = `Downloader`. Set this to `Destination` if you want to pass ra
 
 Torrent_NoLink = `0` If set to `1`, this will bypass all linking and extracting in TorrentToMedia. This only works with the Pistachitos and TPB forks and allows you to specify if you want SickBeard to do the linking and extraction. It also bypasses the process_method and uses the SickBeard defined method.
 
-process_method. set this to move, copy, hardlink, symlink as appropriate if you want to over-ride SB defaults (for NZB downloads and Torrents when Torrent_NoLink = 0). Leave blank to always use SB default.
+process_method. set this to `move`, `copy`, `hardlink`, `symlink` as appropriate if you want to over-ride SB defaults (for NZB downloads and Torrents when Torrent_NoLink = 0). Leave blank to always use SB default.
 
 
 ##[HeadPhones]
@@ -148,11 +148,11 @@ enabled = Enable/Disable (`1`/`0`). Enable the appropriate category for HeadPhon
 
 apikey = Enter the api key used for HeadPhones.
 
-host = localhost
+host = `localhost`
 
-port = 8181
+port = `8181`
 
-ssl = Set this to "1" if you access HeadPhones via ssl (https) otherwise leave this as "0" for http.
+ssl = Set this to `1` if you access HeadPhones via ssl (https) otherwise leave this as `0` for http.
 
 web_root = Set this to the web_root value specified in HeadPhones for Apache Reverse Proxy. (optional)
 
@@ -163,15 +163,15 @@ This should match the category passed to the downloader by Mylar, all other opti
 
 enabled = Enable/Disable (`1`/`0`). Enable the appropriate category for Mylar.
 
-host = localhost
+host = `localhost`
 
-port = 8090
+port = `8090`
 
 username = Set this to the user name required to log on to the Mylar web GUI. (optional)
 
 password = Set this to the password required to log on to the Mylar web GUI. (optional)
 
-ssl = Set this to "1" if you access Mylar via ssl (https) otherwise leave this as "0" for http.
+ssl = Set this to `1` if you access Mylar via ssl (https) otherwise leave this as `0` for http.
 
 web_root = Set this to the web_root value specified in Mylar for Apache Reverse Proxy. (optional)
 
@@ -185,14 +185,13 @@ enabled = Enable/Disable (`1`/`0`). Enable the appropriate category for Gamez.
 
 apikey = Enter the api key used for Gamez.
 
-host = localhost
+host = `localhost`
 
-port = 8085
+port = `8085`
 
-ssl = Set this to "1" if you access Gamez via ssl (https) otherwise leave this as "0" for http.
+ssl = Set this to `1` if you access Gamez via ssl (https) otherwise leave this as `0` for http.
 
 web_root = Set this to the web_root value specified in Gamez for Apache Reverse Proxy. (optional)
-
 
 
 
@@ -201,6 +200,8 @@ compressedExtentions = `.zip,.rar,.7z,.gz,.bz,.tar,.arj`
 
 mediaExtentions = `.mkv,.avi,.divx,.xvid,.mov,.wmv,.mp4,.mpg,.mpeg,.vob,.iso`
 **Note. This is required if using Transcoder**
+
+audioExtensions = `.mp3, .aac, .ogg, .ape, .m4a, .asf, .wma, .flac`
 
 metaExtentions = `.nfo,.sub,.srt,.jpg,.gif`
 
@@ -279,44 +280,55 @@ outputAudioOtherBitrate = The audio bitrate to use. `128000`
 outputSubtitleCodec = The Subtitle codec to use for embedded subs. `mov_text`
 
 
+##[WakeOnLan]
+    
+wake = Enable/Disable (`1`,`0`) Waking of another system before processing.
+
+host = IP address of system to wake. `192.168.1.37`
+    
+port = Port to use for WOL command `80`
+
+mac = MAC address of the system to be woken `00:01:2e:2D:64:e1`
+
 ##[UserScript]
-user_script_categories = NONE (NONE will disable userscript, ALL will processing userscript for all DEFINED* Categories. UNCAT will process for non-categorie downloads, otherwise specify a comma-separated list of categories to process). e.g software,music_videos,UNCAT or ALL,UNCAT
+
+This should match the category to have the userscript run, all other options go below this category section.<br>
+`[[ALL]]`
+`ALL` will process userscript for all *DEFINED** Categories. `UNCAT` will process for non-category downloads.
 
     *defined categories are those in the [Torrent] categories list.
 
-user_script_mediaExtensions = .mkv,.avi,.divx,.xvid,.mov,.wmv,.mp4,.mpg,.mpeg (use ALL for all extensions, otherwise only those in this list will have the script applied)
+enabled = Enable/Disable (`1`,`0`) this subsection category
 
-user_script_path = /media/test/script/script.sh (full path for the script to be run)
+Torrent_NoLink = Enable/Disable (`1`,`0`) linking of Torrents for this category.
 
-user_script_param = FN (Arguments to be passed to the script. Comma-separated list in order. Options are FN = filename, FP = absolute path and name for each file, DN = absolute path for the directory, TN = Torrent/download Name, TL = Torrent Label/Category.)
+extract = Enable/Disable (`1`,`0`) extraction of archives for this category.
 
-user_script_runOnce = 0. If set to 1 this will only let the userScript run once (presumably on the entire directory and you will only be passing DN and not FN, FP etc).
+user_script_mediaExtensions = `.mkv,.avi,.divx,.xvid,.mov,.wmv,.mp4,.mpg,.mpeg` (use `ALL` for all extensions, otherwise only those in this list will have the script applied)
 
-This will only let the userscript run once (presumably you will only be passing DN and not FN etc).
+user_script_path = `/media/test/script/script.sh` (full path for the script to be run)
 
-user_script_successCodes = 0 (a comma separated list of success codes that are returned by the script)
+user_script_param = Arguments to be passed to the script. Comma-separated list in order. Options are `FN` = filename, `FP` = absolute path and name for each file, `DN` = absolute path for the directory, `TN` = Torrent/download Name, `TL` = Torrent Label/Category. e.g. `DN,TN`
 
-user_script_clean = 1 (removes the output directory id the processed files have been removed).
+user_script_runOnce = `0`. If set to `1` this will only let the userScript run once (presumably on the entire directory and you will only be passing DN and not FN, FP etc).
 
-delay = 120 (the delay before checking and cleaning the outputDirectory.
+user_script_successCodes = `0` (a comma separated list of success codes that are returned by the script)
+
+user_script_clean = `1` removes the output directory id the processed files have been removed, `0` will leave any leftover files in place.
+
+delay = the delay before checking and cleaning the outputDirectory. `120`
+
+unique_path = Enable/Disable (`1`/`0`) putting each download into a unique directory (based on torrent name)
+
+watch_dir =Set to path where download client places completed downloads locally for this category. Used for Manual TorrentToMedia.py execution.
 
 ##[ASCII]
 
-convert = 0 (default won't do anything. Set convert = 1 if you want to convert any "foreign" characters to ASCII before passing to SB/CP etc. This option is not currently available on Windows.
+convert = `0` (default won't do anything). `1` will to convert any "foreign" characters to ASCII (utf-8) before passing to SB/CP etc.
 
 ##[passwords]
 Just create a list of passwords to attempt to use for extraction of password protected archives.
 
-PassWordFile = /full/path/to/passwords.txt
+PassWordFile = `/full/path/to/passwords.txt`
 
 In this file, each password needs to be on a separate line. 
-
-##[formatter_generic]
-
-By default the log file is populates with the system time. If you want to also log the DATE and TIME you can change
-
-    datefmt = %H:%M:%S
-
-to
-
-    datefmt = %Y-%m-%d %H:%M:%S
