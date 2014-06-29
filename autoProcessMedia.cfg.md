@@ -91,6 +91,8 @@ ssl = `0`
 Set this to the web_root value specified in CouchPotatoServer for Apache Reverse Proxy. (optional)<br>
 web_root = `""`
 
+Torrent_NoLink = Enable/Disable (`1`/`0`) linking of torrents for this category.
+
 delay = `65`
 
 method = `renamer`
@@ -99,11 +101,20 @@ method = `renamer`
 
 * method `manage` will make CouchPotatoServer update the list of managed movies if manager is enabled but renamer is not enabled. In this case your nzb client must extract the files directly to your final movies folder (as configured in CouchPotatoServer manage settings) and Manage must be enabled.
 
-Set this to `1` if you want this script to delete all files and folders related to a download that has failed. setting this to `0` will not delete any files. note. this is not given as an option for SickBeard since the failed_fork in SickBeard supports this feature.<br>
-delete_failed = `0`
+delete_failed = Set this to `1` if you want this script to delete all files and folders related to a download that has failed. setting this to `0` will not delete any files. note. this is not given as an option for SickBeard since the failed_fork in SickBeard supports this feature.<br>
 
-Set this to the number of minutes you want the script to keep checking with CouchPotato for verification of change of status. Default is 5, if you are moving files from one drive to another, or transferring across network shares you may need to increase this value. The renamer.scan call will also use this time as the timeout if it doesn't get a response from CouchPotato. So increase this if you get timeout errors.<br>
-wait_for = `5`
+wait_for = Set this to the number of minutes you want the script to keep checking with CouchPotato for verification of change of status. Default is `5`, if you are moving files from one drive to another, or transferring across network shares you may need to increase this value. The renamer.scan call will also use this time as the timeout if it doesn't get a response from CouchPotato. So increase this if you get timeout errors.<br>
+
+extract = Enable/Disable (`1`,`0`) extraction of archives for this category.
+
+minSize = Set this to minimum required size to consider a media file valid (in MB). `0`
+
+delete_ignored = Enable/Disable (`1`/`0`) deletion of ignored files (samples and invalid media files)
+
+remote_path = Enable (`1`) if Couchpotato is on a remote server for this category. `0` is Disabled.
+
+watch_dir = Set to path where download client places completed downloads locally for this category. Used for manual execution of these scripts.
+
 
 ## [SickBeard]
 
