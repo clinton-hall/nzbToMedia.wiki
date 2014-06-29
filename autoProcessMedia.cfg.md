@@ -240,11 +240,11 @@ extractSubs = Enable/Disable (`1`/`0`) extraction of subs from the video file. T
 
 externalSubDir = set the directory where subs should be saved (if not the same directory as the video).
 
-outputDefault = Loads the default configs for the selected device. *The remaining options below are ignored.*
+outputDefault = Loads the default configs for the selected device. **The remaining options below are ignored.**
 profiles allowed: `iPad`, `iPad-1080p`, `iPad-720p`, `Apple-TV2`, `iPod`, `iPhone`, `PS3`, `Roku-1080p`, `Roku-720p`, `Roku-480p`
 
-*If you want to use your own profile, leave this blank and set the remaining options below*
-*Any Blank setting will use defaults for the filetype.
+**If you want to use your own profile, leave this blank and set the remaining options below**
+**Any Blank setting will use defaults for the filetype.**
 
 outputVideoExtension = The file type you want to transcode to. `.mp4`
 
