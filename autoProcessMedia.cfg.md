@@ -50,7 +50,7 @@ default_downloadDirectory = Enter the default path to your default download dire
 ## [Torrent]
 
 clientAgent = Set to whatever torrent client you use.
-        Supported values: utorrent, transmission, deluge, rtorrent, other
+        Supported values: `utorrent`, `transmission`, `deluge`, `rtorrent`, `other`
 
 useLink = Set to `hard` for physical links, `sym` for symbolic links, `move` to move, and `no` to not use links (copy) 
 
@@ -60,7 +60,7 @@ outputDirectory = Default output directory (categories will be appended as sub d
 
 categories = Complete list of categories/labels used in your downloader. `music_videos,pictures,software`
 
-noFlatten =  Complete list of categories that you don't want flattened. i.e you want the directory structure preserved. Particularly useful for userscript. This will accept `UNCAT` for any downloads without a category assigned, but does not accept `ALL`.
+noFlatten =  Complete list of categories that you don't want flattened. i.e you want the directory structure preserved. Particularly useful for userscript. This will accept `UNCAT` for any downloads without a category assigned, but **does not accept `ALL`**. e.g. `music,UNCAT`
 
 uTorrentWEBui = `http://localhost:8090/gui/`
 
