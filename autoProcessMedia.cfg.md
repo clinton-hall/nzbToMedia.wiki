@@ -18,6 +18,9 @@ log_debug = Enable/Disable (`1`/`0`) logging debug messages to nzbtomedia.log
 
 log_db = Enable/Disable (`1`/`0`) logging database messages to nzbtomedia.log
 
+log_env = Enable/Disable (`1`/`0`) logging environment variables to nzbtomedia.log 
+(helpful to track down errors calling external tools.)
+
 ffmpeg_path = Set to where your ffmpeg/ffprobe executables are located
 
 check_media =  media file checking using ffprobe. (This will identify, makr as failed, and then delete any "corrupt" videos/fakes)
@@ -35,7 +38,7 @@ e.g. `MountPoints = /volume1/Public/,E:\|/volume2/share/,\\NAS\`
     
 clientAgent = Supported clients: `sabnzbd`, `nzbget`
 
-SabNZBD (You must edit this if your using nzbToMedia.py with SabNZBD)
+SabNZBD (You must edit this if you're using nzbToMedia.py with SabNZBD)
 sabnzbd_host = localhost
 sabnzbd_port = 8080
 sabnzbd_apikey =
@@ -202,30 +205,78 @@ mediaExtentions = `.mkv,.avi,.divx,.xvid,.mov,.wmv,.mp4,.mpg,.mpeg,.vob,.iso`
 metaExtentions = `.nfo,.sub,.srt,.jpg,.gif`
 
 ##[Transcoder]
-transcode = Set to 1 (True) or 0 (False) depending on if you want to delete transcode video files
 
-duplicate = Set to 1 (True) to create a transcoded file and keep the original, or 0 (False) to replace the original file wiht the new transcoded one.
+getsubs = Enable/Disable (`1`/`0`) download of subtitles.
 
-ignoreExtensions = a list of extensions that will NOT be transcoded
-        .avi,.mkv 
+subLanguages = list of languages in the order you want them in your subtitles. `eng,spa,fra`
 
-outputVideoExtension = the files extension for the type of file you want the video transcoded to
-        .mp4
+transcode = Enable/Disable (`1`/`0`) transcoding of video files.
 
-###for these optional parameters, see the ffmpeg site.
-outputVideoCodec =  libx264 (Optional... leave blank to use file extension defaults)
+duplicate = `1` will create a new file. `0` will replace the original file.
 
-outputVideoFramerate = 24 (Optional... leave blank to use file extension / codec defaults)
+niceness = Priority to assign to ffmpeg process. Highest priority is `-20`, lowest priority is `19`. Only works on Linux.
 
-outputVideoBitrate = 800k (Optional... leave blank to use file extension / codec defaults)
+ignoreExtensions = List of extensions that will not be transcoded. `avi,.mkv,.mp4`
 
-outputAudioCodec = libmp3lame (Optional... leave blank to use file extension / codec defaults)
+outputFastStart = Enable/Disable (`1`/`0`) the use of -movflags + faststart.
 
-outputAudioBitrate = 128k (Optional... leave blank to use file extension / codec defaults)
+outputQualityPercent = used as -q:a value. `0` will disable this from being used.
 
-outputFastStart = 1 (Optional... moves the moov_atom to the beginning of the file, optimized for streaming purposes)
+outputVideoPath = Set path you want transcoded videos moved to. Leave blank to disable.
 
-outputQualityPercent = 100 (Optional... quality scale / libfaac*)
+processOutput = `1` will send the outputVideoPath to SickBeard/CouchPotato. `0` will send original files.
+
+audioLanguage = set the 3 letter language code you want as your primary audio track. `eng`
+
+allAudioLanguages = Enable/Disable (`1`/`0`) all other audio tracks/languages. (uses AudioCodec3)
+
+allSubLanguages = Enable/Disable (`1`/`0`) all existing sub languages. (additional to the subLanguages list).
+
+embedSubs = Enable/Disable (`1`/`0`) embedding of external sub/srt subs into your video if this is supported.
+
+burnInSubtitle = Enable/Disable (`1`/`0`) the burning of the default sub language into your video (needed for players that don't support subs)
+
+extractSubs = Enable/Disable (`1`/`0`) extraction of subs from the video file. These  are saved as external srt files.
+
+externalSubDir = set the directory where subs should be saved (if not the same directory as the video).
+
+outputDefault = Loads the default configs for the selected device. *The remaining options below are ignored.*
+profiles allowed: `iPad`, `iPad-1080p`, `iPad-720p`, `Apple-TV2`, `iPod`, `iPhone`, `PS3`, `Roku-1080p`, `Roku-720p`, `Roku-480p`
+
+*If you want to use your own profile, leave this blank and set the remaining options below*
+*Any Blank setting will use defaults for the filetype.
+
+outputVideoExtension = The file type you want to transcode to. `.mp4`
+
+outputVideoCodec = The video codec you want to transcode to. `libx264`
+
+VideoCodecAllow = Video codecs that can be used by your device (and file extension). These tracks will just be copied if they exist in the original video. `libx264,h264,h.264,AVC,avc,mpeg4,msmpeg4,MPEG-4`
+
+outputVideoPreset = The "quality" to use. `low`, `medium`, `high`
+
+outputVideoFramerate = The video frame rate to use. `24`
+
+outputVideoBitrate = The video bitrate to use. `800000` or `800k`
+
+outputAudioCodec = The output audio codec to use for the primary audio track. `ac3`
+
+AudioCodecAllow = Audio codecs that can be used by your device (and file extension). These tracks will just be copied if they exist in the original video. `libfaac,aac,ac3,mp3`
+
+outputAudioBitrate = The audio bitrate to use. `160000` or `160k`
+
+outputAudioTrack2Codec = The output audio codec to use for the second audio track ( leave blank for None) `libfaac`. (Useful to make a file that can have DTS for playback on one system, but still include aac for playback on a tablet etc)
+
+AudioCodec2Allow = Audio codecs that can be used for the secondary track `libfaac,aac`
+
+outputAudioTrack2Bitrate = The audio bitrate to use. `128000`
+
+outputAudioOtherCodec = he output audio codec to use for all other audio tracks ( leave blank for None) `libmp3lame`
+    
+AudioOtherCodecAllow = Audio codecs that can be used for other tracks. `libmp3lame,mp3`
+
+outputAudioOtherBitrate = The audio bitrate to use. `128000`
+
+outputSubtitleCodec = The Subtitle codec to use for embedded subs. `mov_text`
 
 
 ##[UserScript]
