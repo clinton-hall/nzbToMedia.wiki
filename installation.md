@@ -21,7 +21,7 @@ You system should have python2 existing in the path as a sym-link to python2.7 b
 2. unzip
 3. tar
 4. 7zr (p7zip)
-5. ffmpeg
+5. [ffmpeg](https://github.com/clinton-hall/nzbToMedia/wiki/Transcoder)
 
 **Ensure these are installed (or sym-linked) in the PATH as used in your downloader.**
 
