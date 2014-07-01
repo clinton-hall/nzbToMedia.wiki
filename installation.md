@@ -2,7 +2,6 @@
 
 1. Install python 2.7 (if not already installed)
 2. cd into the intended scripts directory and install via git
-
   -`git clone https://github.com/clinton-hall/nzbToMedia.git`
 
 ###### Sym-Link Python binaries.
