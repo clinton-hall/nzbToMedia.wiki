@@ -72,7 +72,7 @@ uTorrent (only Torrent provider that allows hard-link mode in Windows. UseLink=1
 
 If you are running multiple instances of any of these tools, look [here](https://github.com/clinton-hall/nzbToMedia/wiki/Multiple-Servers)
 
-# Required Software and Dependencies
+## Required Software and Dependencies
 
 ### Torrent extraction in Windows
 
@@ -90,7 +90,7 @@ required packages/commands
 
 [ffmpeg installation](https://github.com/clinton-hall/nzbToMedia/wiki/Transcoder)
 
-# Example Directory Structure
+## Example Directory Structure
 
 [Windows](https://github.com/clinton-hall/nzbToMedia/wiki/windows)
 
