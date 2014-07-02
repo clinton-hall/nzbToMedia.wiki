@@ -1,6 +1,7 @@
 ## NZBGet V11.0+
 
-Copy the entire nzbToMedia folder into the NZBGet ppScripts folder.
+Set the ScriptDir in NZBGet settings to your nzbToMedia folder or clone nzbToMedia into the default ScriptDir.
+
 All postprocessing scripts are now available to NZBGet and can be configured from the webUI (no need to edit autoProcessMedia.cfg). Just apply the appropriate settings and save all changes before starting a download.
 
 For details on what settings to use look here [autoProcessMedia.cfg](https://github.com/clinton-hall/nzbToMedia/wiki/autoProcessMedia.cfg)
@@ -17,6 +18,23 @@ In order for correct failed download handling with SickBeard and CouchPotato
 
     NZBGet, Settings, PAR CHECK/REPAIR, HealthCheck = Delete 
     NZBGet, Settings, DOWNLOAD QUEUE, DeleteCleanupDisk = No
+
+### Synology (SynoCommunity NZBGet package)
+
+These steps are necessary to allow nzbToMedia to update itself using git.
+
+SSH into your Synology.
+Edit the autoProcessMedia.cfg file located in the nzbToMedia folder:
+
+`vi /pat/to/nzbToMedia/autoProcessMedia.cfg`
+
+Under [General] Set the git_path variable to the git binary from the git package:
+
+`git_path = /usr/local/git/bin/git`
+
+Make sure the nzbget user is owner of the ppscript folder 'nzbToMedia':
+
+`chown -R nzbget:nzbget /path/to/nzbToMedia`
 
 ### Windows
 
