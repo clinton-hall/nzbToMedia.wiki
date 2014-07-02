@@ -34,7 +34,7 @@ Under [General] Set the git_path variable to the git binary from the git package
 
 Make sure the nzbget user is owner of the ppscript folder 'nzbToMedia':
 
-`chown -R nzbget:nzbget /path/to/nzbToMedia`
+`chown -R nzbget:users /path/to/nzbToMedia`
 
 ### Windows
 
