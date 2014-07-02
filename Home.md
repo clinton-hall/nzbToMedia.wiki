@@ -64,8 +64,6 @@ Deluge (Win 8 must run in "desktop mode" not "application mode".)
 
 [HeadPhones](https://github.com/clinton-hall/nzbToMedia/wiki/HeadPhones) for Music automation
 
-[LazyLibrarian](https://github.com/clinton-hall/nzbToMedia/wiki/LazyLibrarian) for eBook automation
-
 [Mylar](https://github.com/clinton-hall/nzbToMedia/wiki/Mylar) for Comic Book automation
 
 [Gamez](https://github.com/clinton-hall/nzbToMedia/wiki/Gamez) for Game automation
