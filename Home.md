@@ -57,6 +57,8 @@ uTorrent (only Torrent provider that allows hard-link mode in Windows. UseLink=1
 
 [SickBeard](https://github.com/clinton-hall/nzbToMedia/wiki/sickbeard) for TV automation
 
+[NZBDrone](https://github.com/clinton-hall/nzbToMedia/wiki/NZBDrone) for TV automation
+
 [CouchPotatoServer](https://github.com/clinton-hall/nzbToMedia/wiki/couchpotato) for Movie automation
 
 [HeadPhones](https://github.com/clinton-hall/nzbToMedia/wiki/HeadPhones) for Music automation
