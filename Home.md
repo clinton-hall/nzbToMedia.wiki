@@ -75,11 +75,13 @@ If you are running multiple instances of any of these tools, look [here](https:/
 
 ## Required Software and Dependencies
 
-### Torrent extraction in Windows
+#### Torrent extraction in Windows
 
-All tools have been provided in nzbToMedia.
+All tools have been provided in nzbToMedia.exe version.
 
-### Torrent extraction in Linux
+Running from source you need to install 7zip.
+
+#### Torrent extraction in Linux
 
 required packages/commands
 
@@ -87,7 +89,7 @@ required packages/commands
 
 "7zr" is available from the p7zip package. Available on optware.
 
-### Transcoding
+#### Transcoding and Video Corruption Checks
 
 [ffmpeg installation](https://github.com/clinton-hall/nzbToMedia/wiki/Transcoder)
 
