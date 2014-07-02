@@ -1,4 +1,4 @@
-# LazyLibrarian Postprocessing for eBooks is supported.
+#### LazyLibrarian Postprocessing for eBooks is currently not supported.
 
 More details to come.
 
