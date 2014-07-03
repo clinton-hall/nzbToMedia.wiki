@@ -37,7 +37,7 @@ Make sure the nzbget user is owner of the ppscript folder 'nzbToMedia':
 
 You should install python and then run the source version of these scripts following the directions above.
 
-**The details below relate to the (no obsolete) compiled .exe versions that I am not planning to maintain any longer.**
+**The details below relate to the (now obsolete) compiled .exe versions that I am not planning to maintain any longer.**
 
 If you want to use the compiled versions from here [Compiled Scripts](https://github.com/clinton-hall/nzbToMedia/wiki/installation)
 
