@@ -41,6 +41,10 @@ You system should have python2 existing in the path as a sym-link to python2.7 b
 
 ### Windows compiled executable binaries (.exe)
 
+**Due to the complexities of compiling these scripts, I am not able to compile current versions without investing a lot more time into this. Installing python and running these scripts is not too difficult and therefore I am recommending that people use the source version of these scripts.**
+
+**Sorry for any inconvenience here. I am leaving the links below, but no further development of Windows Builds is anticipated.**
+
 Download from here [nzbToMedia-v9.2](http://bit.ly/PnuStM)
 
 Download from here [nzbToMedia-v9.3dev](http://bit.ly/1kBgtVO)
