@@ -1,6 +1,10 @@
 # Compiling for Windows
 
-This page is primarily being used as a note to myself so i can more efficiently compile these on major updates without having to re-discover all those little issues ;)
+**Currently I am unable to compile these scripts due to changes in the code making this compilation too difficult for me :(**
+
+*Installing python for Windows is not difficult and I would recommend using the source version of these scripts.*
+
+This page is primarily being used as a note to myself so I can more efficiently compile these on major updates without having to re-discover all those little issues ;)
 
 If you want to compile your own windows .exe's from current dev branch, in order to roll out onto other computers, do the following:
 
