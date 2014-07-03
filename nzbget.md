@@ -1,4 +1,4 @@
-## NZBGet V11.0+
+## NZBGet
 
 1. Set the ScriptDir in NZBGet, settings, PATHS, ScriptDir to your nzbToMedia folder or clone nzbToMedia into the default ScriptDir.
 2. All postprocessing scripts are now available to NZBGet and can be configured from the webUI NZBGet, settings (no need to edit autoProcessMedia.cfg). Just apply the appropriate settings and save all changes before starting a download.
@@ -35,7 +35,9 @@ Make sure the nzbget user is owner of the ppscript folder 'nzbToMedia':
 
 ### Windows
 
-You should try installing python and then run the source version of these scripts following the directions above.
+You should install python and then run the source version of these scripts following the directions above.
+
+**The details below relate to the (no obsolete) compiled .exe versions that I am not planning to maintain any longer.**
 
 If you want to use the compiled versions from here [Compiled Scripts](https://github.com/clinton-hall/nzbToMedia/wiki/installation)
 
