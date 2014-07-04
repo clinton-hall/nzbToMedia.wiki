@@ -315,6 +315,8 @@ Torrent_NoLink = Enable/Disable (`1`,`0`) linking of Torrents for this category.
 
 extract = Enable/Disable (`1`,`0`) extraction of archives for this category.
 
+remote_path = Enable/Disable (`1`,`0`) sending commands to a remote server for this category.
+
 user_script_mediaExtensions = `.mkv,.avi,.divx,.xvid,.mov,.wmv,.mp4,.mpg,.mpeg` (use `ALL` for all extensions, otherwise only those in this list will have the script applied)
 
 user_script_path = `/media/test/script/script.sh` (full path for the script to be run)
