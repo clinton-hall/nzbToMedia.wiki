@@ -39,7 +39,7 @@ Deluge
 
 Transmission
 
-uTorrent
+µTorrent
 
 rTorrent
 
@@ -49,7 +49,7 @@ SABnzbd
 
 NZBGet
 
-uTorrent
+µTorrent
 
 Deluge (Win 8 must run in "desktop mode" not "application mode".)
 
