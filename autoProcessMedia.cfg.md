@@ -38,10 +38,13 @@ e.g. `MountPoints = /volume1/Public/,E:\|/volume2/share/,\\NAS\`
     
 clientAgent = Supported clients: `sabnzbd`, `nzbget`
 
-SabNZBD (You must edit this if you're using nzbToMedia.py with SabNZBD)
-sabnzbd_host = `localhost`
-sabnzbd_port = `8080`
-sabnzbd_apikey = Your SABnzbd api key.
+If using SABnzbd
+
+  - sabnzbd_host = The address for SABnzbd access `localhost`
+
+  - sabnzbd_port = The port which you use to access SABnzbd Web UI `8080`
+
+  - sabnzbd_apikey = Your SABnzbd api key (see SABnzbd, Config, General, API key)
 
 default_downloadDirectory = Enter the default path to your default download directory (non-category downloads). this directory is protected by safe_mode.
 
@@ -54,19 +57,41 @@ clientAgent = Set to whatever torrent client you use.
 
 useLink = Set to `hard` for physical links, `sym` for symbolic links, `move` to move, and `no` to not use links (copy) 
 
-minSampleSize = Minimum required size to consider a file not an sample file (in MB, eg `200`)
-
 outputDirectory = Default output directory (categories will be appended as sub directory to outputDirectory)
+
+default_downloadDirectory = Enter the default path to your default download directory (non-category downloads). this directory is protected by safe_mode. 
 
 categories = Complete list of categories/labels used in your downloader. `music_videos,pictures,software`
 
 noFlatten =  Complete list of categories that you don't want flattened. i.e you want the directory structure preserved. Particularly useful for userscript. This will accept `UNCAT` for any downloads without a category assigned, but **does not accept `ALL`**. e.g. `music,UNCAT`
 
-uTorrentWEBui = `http://localhost:8090/gui/`
+If using µtorrent:
 
-uTorrentUSR = your username
+  - uTorrentWEBui = `http://localhost:8090/gui/`
 
-uTorrentPWD = your password
+  - uTorrentUSR = your username for µTorrent's web UI
+
+  - uTorrentPWD = your password µTorrent's web UI
+
+If using Transmission (see Transmission's settings.json)
+
+  - TransmissionHost = The address for Transmission access `localhost`
+
+  - TransmissionPort = Transmission's rpc port `8084`
+
+  - TransmissionUSR = your username for Transmission rpc access
+
+  - TransmissionPWD = your password for Transmission rpc access
+
+If using Deluge:
+
+  - DelugeHost = The address for Deluge access `localhost`
+
+  - DelugePort = The port for Deluge access `58846`
+
+  - DelugeUSR = your username for Deluge access
+
+  - DelugePWD = your password for Deluge access
 
 deleteOriginal = Enable/Disable (`1`/`0`) deletion of the original files and Torrent from the torrent client. 
 
