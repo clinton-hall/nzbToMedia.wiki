@@ -38,6 +38,14 @@ You system should have python2 existing in the path as a sym-link to python2.7 b
     - cd into intended scripts directory and issue `git clone https://github.com/clinton-hall/nzbToMedia.git`
 4. Download and install [7zip](http://www.7-zip.org/download.html)
 5. Download and install [ffmpeg](http://ffmpeg.zeranoe.com/builds/) 
+6. Add C:\Python27 to your path
+  - windows/start
+  - right-click computer (my Computer)
+  - Advanced system settings
+  - Environment Variables
+  - in System variables, select Path, edit
+  - at the end of "Variable value" files, add `;C:\Python27`
+
 
 ### Windows compiled executable binaries (.exe)
 
