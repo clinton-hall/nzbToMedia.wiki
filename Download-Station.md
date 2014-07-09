@@ -24,8 +24,7 @@ Note Disk Station is using transmission under the hood.
 
 **iv.** This needs to be where the folder that all the separate applications (Couchpotato, etc.) watch for new content. Category will be added on the end before the content is moved.
 
-outputDirectory = /abs/path/to/complete/
-
+    outputDirectory = /abs/path/to/complete/
 
 **v.** Transmission 
 * TransmissionHost = localhost
