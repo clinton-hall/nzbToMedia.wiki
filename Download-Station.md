@@ -53,15 +53,21 @@ Note Disk Station is using transmission under the hood.
 ### 3. Stop Download Station from removing the settings file when it's stopped
 Download Station will remove the transmission settings each time it is stopped (manually or in package center). 
 
-Edit the start-stop-status script that is used for Download Station:
+**i.** Edit the start-stop-status script that is used for Download Station:
+
 `vi /var/packages/DownloadStation/scripts/start-stop-status`
-Find the line where the settings.json file is removed and comment it out so that it looks like this:
+
+**ii.** Find the line where the settings.json file is removed and comment it out so that it looks like this:
+
 `#  rm ${PACKAGE_DIR}/etc/download/settings.json`
 
 ### 4. Create a bash script to tell the system where Python is located and execute TorrentToMedia
-Choose a location to store the script (e.g. next to your nzbToMedia directory):
+**i.** Choose a location to store the script (e.g. next to your nzbToMedia directory):
+
 `vi execTorrentToMedia.sh`
-Paste the following lines and change the path to your nzbToMedia directory:
+
+**ii.** Paste the following lines and change the path to your nzbToMedia directory:
+
 ```
 #bin!/bin/sh
 
