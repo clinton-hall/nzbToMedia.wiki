@@ -6,68 +6,42 @@ If you find any problems with the information presented, have a clearer method o
 
 # Installation
 
-[Installation instructions](https://github.com/clinton-hall/nzbToMedia/wiki/installation)
-
-[Edit autoProcessMedia.cfg](https://github.com/clinton-hall/nzbToMedia/wiki/autoProcessMedia.cfg)
-
+* [Installation instructions](https://github.com/clinton-hall/nzbToMedia/wiki/installation)
+* [Edit autoProcessMedia.cfg](https://github.com/clinton-hall/nzbToMedia/wiki/autoProcessMedia.cfg)
 
 # Downloaders
 
 ### usenet
 
-[SABznbd](https://github.com/clinton-hall/nzbToMedia/wiki/sabnzbd)
-
-[NZBGet](https://github.com/clinton-hall/nzbToMedia/wiki/nzbget)
+* [SABznbd](https://github.com/clinton-hall/nzbToMedia/wiki/sabnzbd)
+* [NZBGet](https://github.com/clinton-hall/nzbToMedia/wiki/nzbget)
 
 ### torrent
 
-[Deluge](https://github.com/clinton-hall/nzbToMedia/wiki/deluge)
-
-[µTorrent](https://github.com/clinton-hall/nzbToMedia/wiki/utorrent)
-
-[Transmission](https://github.com/clinton-hall/nzbToMedia/wiki/transmission)
-
-[rTorrent](https://github.com/clinton-hall/nzbToMedia/wiki/rtorrent)
+* [Deluge](https://github.com/clinton-hall/nzbToMedia/wiki/deluge)
+* [µTorrent](https://github.com/clinton-hall/nzbToMedia/wiki/utorrent)
+* [Transmission](https://github.com/clinton-hall/nzbToMedia/wiki/transmission)
+* [rTorrent](https://github.com/clinton-hall/nzbToMedia/wiki/rtorrent)
+* [Download Station (Synology)](https://github.com/clinton-hall/nzbToMedia/wiki/Download-Station)
 
 **The following downloaders have been confirmed to work with these scripts in Linux**
 
-SABnzbd
-
-NZBGet
-
-Deluge
-
-Transmission
-
-µTorrent
-
-rTorrent
+SABnzbd, NZBGet, Deluge, Transmission, µTorrent, rTorrent, Download Station
 
 **The following downloaders have been confirmed to work with these scripts in Windows**
 
-SABnzbd
+SABnzbd, NZBGet, µTorrent, Deluge 
 
-NZBGet
-
-µTorrent
-
-Deluge (Win 8 must run in "desktop mode" not "application mode".)
-
+Note for Deluge: Win 8 must run in "desktop mode" not "application mode".
 
 # Media Tools
 
-[SickBeard](https://github.com/clinton-hall/nzbToMedia/wiki/sickbeard) for TV automation
-
-[NZBDrone](https://github.com/clinton-hall/nzbToMedia/wiki/NZBDrone) for TV automation
-
-[CouchPotatoServer](https://github.com/clinton-hall/nzbToMedia/wiki/couchpotato) for Movie automation
-
-[HeadPhones](https://github.com/clinton-hall/nzbToMedia/wiki/HeadPhones) for Music automation
-
-[Mylar](https://github.com/clinton-hall/nzbToMedia/wiki/Mylar) for Comic Book automation
-
-[Gamez](https://github.com/clinton-hall/nzbToMedia/wiki/Gamez) for Game automation
-
+* [SickBeard](https://github.com/clinton-hall/nzbToMedia/wiki/sickbeard) for TV automation
+* [NZBDrone](https://github.com/clinton-hall/nzbToMedia/wiki/NZBDrone) for TV automation
+* [CouchPotatoServer](https://github.com/clinton-hall/nzbToMedia/wiki/couchpotato) for Movie automation
+* [HeadPhones](https://github.com/clinton-hall/nzbToMedia/wiki/HeadPhones) for Music automation
+* [Mylar](https://github.com/clinton-hall/nzbToMedia/wiki/Mylar) for Comic Book automation
+* [Gamez](https://github.com/clinton-hall/nzbToMedia/wiki/Gamez) for Game automation
 
 If you are running multiple instances of any of these tools, look [here](https://github.com/clinton-hall/nzbToMedia/wiki/Multiple-Servers)
 
@@ -75,24 +49,19 @@ If you are running multiple instances of any of these tools, look [here](https:/
 
 #### Torrent extraction in Windows
 
-All tools have been provided in nzbToMedia.exe version.
-
-Running from source you need to install 7zip.
+* All tools have been provided in nzbToMedia.exe version.
+* Running from source you need to install 7zip.
 
 #### Torrent extraction in Linux
 
-required packages/commands
-
-"unrar", "unzip", "tar", "7zr"
-
-"7zr" is available from the p7zip package. Available on optware.
+* "unrar", "unzip", "tar", "7zr"
+* "7zr" is available from the p7zip package. Available on optware.
 
 #### Transcoding and Video Corruption Checks
 
-[ffmpeg installation](https://github.com/clinton-hall/nzbToMedia/wiki/Transcoder)
+* [ffmpeg installation](https://github.com/clinton-hall/nzbToMedia/wiki/Transcoder)
 
 ## Example Directory Structure
 
-[Windows](https://github.com/clinton-hall/nzbToMedia/wiki/windows)
-
-[Linux](https://github.com/clinton-hall/nzbToMedia/wiki/linux)
+*  [Windows](https://github.com/clinton-hall/nzbToMedia/wiki/windows)
+*  [Linux](https://github.com/clinton-hall/nzbToMedia/wiki/linux)
