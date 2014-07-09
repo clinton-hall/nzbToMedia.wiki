@@ -1,0 +1,87 @@
+# Download Station
+
+If you are using Download Station on your Synology, perform the following steps to configure postprocessing for "TorrentToMedia":
+
+### 1. Configure autoProcessMedia.cfg
+Copy new config file from sample (skip this step if you already have autoProcessMedia.cfg)
+Copy the autoProcessMedia.cfg.sample to a new file called `autoProcessMedia.cfg` and edit the parameters:
+
+### `[Torrent]`
+
+**i.** First step is to set the torrent client you are using. This tells the script which variables to expect when the script is called. 
+
+    clientAgent = transmission
+
+Note Disk Station is using transmission under the hood.
+
+**ii.** useLink - Set to hard for physical links, sym for symbolic links, move to move, and no to not use links (copy). For example:
+
+    useLink = move 
+
+**iii.** Other categories/labels defined for your downloader. Does not include CouchPotato, SickBeard, HeadPhones, Mylar categories. (make sure Tranmission downloads to categories (Like TV) otherwise nzbtomedia does not know the category & how to process)
+
+    categories = music,music_videos,pictures,software
+
+**iv.** This needs to be where the folder that all the separate applications (Couchpotato, etc.) watch for new content. Category will be added on the end before the content is moved.
+
+outputDirectory = /abs/path/to/complete/
+
+
+**v.** Transmission 
+TransmissionHost = localhost
+TransmissionPort = 5000
+TransmissionUSR = your DSM username
+TransmissionPWD = your DSM password
+
+
+### `[Extensions]`
+
+**i.** This next setting tells the script which file extensions you want to identify and extract. The usual settings are pretty safe.
+
+    compressedExtentions: .zip,.rar,.7z,.gz,.bz,.tar,.arj
+
+**ii.**  This setting lists all the media files you want to be processed. The default settings are usually pretty safe.
+
+    mediaExtentions: .mkv,.avi,.divx,.xvid,.mov,.wmv,.mp4,.mpg,.mpeg,.vob,.iso
+
+**iii.** This setting lists all the other file extensions you want to be processed. Any other extensions will be ignored and cleaned up.
+
+    metaExtensions: .nfo,.sub,.srt,.jpg,.gif
+
+### 2. Check if the transmission settings file that Download Station is using is present
+`ls /usr/syno/etc/packages/DownloadStation/download` here you should see `settings.json`. If you don't see this file you should start a torrent download with Download Station and then the file will be created.
+
+### 3. Stop Download Station from removing the settings file when it's stopped
+Download Station will remove the transmission settings each time it is stopped (manually or in package center). 
+
+Edit the start-stop-status script that is used for Download Station:
+`vi /var/packages/DownloadStation/scripts/start-stop-status`
+Find the line where the settings.json file is removed and comment it out so that it looks like this:
+`#  rm ${PACKAGE_DIR}/etc/download/settings.json`
+
+### 4. Create a bash script to tell the system where Python is located and execute TorrentToMedia
+Choose a location to store the script (e.g. next to your nzbToMedia directory):
+`vi execTorrentToMedia.sh`
+Paste the following lines and change the path to your nzbToMedia directory:
+```
+#bin!/bin/sh
+
+PATH=/usr/local/python/bin:$PATH
+python /path/to/nzbToMedia/TorrentToMedia.py
+```
+
+Make it executable: `chmod +x execTorrentToMedia.sh`
+
+### 5. Stop Download Station via package center
+
+### 6. Configure the settings.json to execute the execTorrentToMedia.sh script
+
+Edit settings.json: `vi /usr/syno/etc/packages/DownloadStation/download/settings.json`
+		
+    "script-torrent-done-enabled": true, 
+    "script-torrent-done-filename": "/path/to/execTorrentToMedia.sh",
+
+### 7. Start Download Station via package center
+
+### Notes
+Output from TorrentToMedia will be logged in a file called "nzbToMedia/logs/nzbtomedia.log".
