@@ -28,10 +28,10 @@ outputDirectory = /abs/path/to/complete/
 
 
 **v.** Transmission 
-TransmissionHost = localhost
-TransmissionPort = 5000
-TransmissionUSR = your DSM username
-TransmissionPWD = your DSM password
+* TransmissionHost = localhost
+* TransmissionPort = 5000
+* TransmissionUSR = your DSM username
+* TransmissionPWD = your DSM password
 
 
 ### `[Extensions]`
