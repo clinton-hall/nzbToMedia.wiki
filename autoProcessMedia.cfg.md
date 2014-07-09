@@ -128,7 +128,7 @@ method = `renamer`
 
 delete_failed = Set this to `1` if you want this script to delete all files and folders related to a download that has failed. setting this to `0` will not delete any files. note. this is not given as an option for SickBeard since the failed_fork in SickBeard supports this feature.<br>
 
-wait_for = Set this to the number of minutes you want the script to keep checking with CouchPotato for verification of change of status. Default is `5`, if you are moving files from one drive to another, or transferring across network shares you may need to increase this value. The renamer.scan call will also use this time as the timeout if it doesn't get a response from CouchPotato. So increase this if you get timeout errors.<br>
+wait_for = Set this to the number of minutes you want the script to keep checking with CouchPotato for verification of change of status. Default is `2`, if you are moving files from one drive to another, or transferring across network shares you may need to increase this value. The renamer.scan call will also use this time as the timeout if it doesn't get a response from CouchPotato. So increase this if you get timeout errors.<br>
 
 extract = Enable/Disable (`1`,`0`) extraction of archives for this category.
 
@@ -162,7 +162,7 @@ web_root = Set this to the web_root value specified in SickBeard for Apache Reve
 
 delay = `0` set the number of seconds to wait before calling post-processor in SickBeard.
 
-wait_for = `5` Change this value to the number of minutes to wait for processing to complete. It will timeout after this time if SickBeard doesn't return a status by url. This needs to be increased significantly if processing across network shares or across hard-disks.
+wait_for = `2` Change this value to the number of minutes to wait for processing to complete. It will timeout after this time if SickBeard doesn't return a status by url. This needs to be increased significantly if processing across network shares or across hard-disks.
 
 watch_dir = Should be the same as outputDirectory. Only needed for manual run, or if SickBeard and the downloader are on different systems. (optional)
 
@@ -232,14 +232,14 @@ web_root = Set this to the web_root value specified in Gamez for Apache Reverse 
 
 
 ##[Extensions]
-compressedExtentions = `.zip,.rar,.7z,.gz,.bz,.tar,.arj`
+compressedExtensions = `.zip, .rar, .7z, .gz, .bz, .tar, .arj, .1, .01, .001`
 
-mediaExtentions = `.mkv,.avi,.divx,.xvid,.mov,.wmv,.mp4,.mpg,.mpeg,.vob,.iso`
+mediaExtensions = `.mkv, .avi, .divx, .xvid, .mov, .wmv, .mp4, .mpg, .mpeg, .vob, .iso, .m4v`
 **Note. This is required if using Transcoder**
 
 audioExtensions = `.mp3, .aac, .ogg, .ape, .m4a, .asf, .wma, .flac`
 
-metaExtentions = `.nfo,.sub,.srt,.jpg,.gif`
+metaExtensions = `.nfo,.sub,.srt,.jpg,.gif`
 
 ##[Transcoder]
 
