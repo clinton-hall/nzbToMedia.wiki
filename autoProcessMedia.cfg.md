@@ -174,6 +174,8 @@ Torrent_NoLink = `0` If set to `1`, this will bypass all linking and extracting 
 
 process_method. set this to `move`, `copy`, `hardlink`, `symlink` as appropriate if you want to over-ride SB defaults (for NZB downloads and Torrents when Torrent_NoLink = 0). Leave blank to always use SB default.
 
+force = set `1` to force the processing of already processed content when running a **manual** scan. (SickRage only)
+
 
 ##[HeadPhones]
 
@@ -293,6 +295,8 @@ outputVideoPreset = The "quality" to use. `low`, `medium`, `high`
 
 outputVideoFramerate = The video frame rate to use. `24`
 
+outputAudioChannels = The number of channels to use for the primary audio track. `2` for *stereo*, `6` for *5.1*
+
 outputVideoBitrate = The video bitrate to use. `800000` or `800k`
 
 outputAudioCodec = The output audio codec to use for the primary audio track. `ac3`
@@ -305,11 +309,15 @@ outputAudioTrack2Codec = The output audio codec to use for the second audio trac
 
 AudioCodec2Allow = Audio codecs that can be used for the secondary track `libfaac,aac`
 
+outputAudioTrack2Channels = The number of channels to use for the secondary track. `2` for *stereo*, `6` for *5.1*
+
 outputAudioTrack2Bitrate = The audio bitrate to use. `128000`
 
 outputAudioOtherCodec = he output audio codec to use for all other audio tracks ( leave blank for None) `libmp3lame`
     
 AudioOtherCodecAllow = Audio codecs that can be used for other tracks. `libmp3lame,mp3`
+
+outputAudioOtherChannels = The number of channels to use for other tracks. `2` for *stereo*, `6` for *5.1*
 
 outputAudioOtherBitrate = The audio bitrate to use. `128000`
 
