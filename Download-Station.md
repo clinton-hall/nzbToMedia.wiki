@@ -28,9 +28,9 @@ Note Disk Station is using transmission under the hood.
 
 **v.** Transmission 
 * TransmissionHost = localhost
-* TransmissionPort = 5000
-* TransmissionUSR = your DSM username
-* TransmissionPWD = your DSM password
+* TransmissionPort = 9093
+* TransmissionUSR = 
+* TransmissionPWD = 
 
 
 ### `[Extensions]`
