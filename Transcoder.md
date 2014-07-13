@@ -1,7 +1,10 @@
 # Installation
 
 ### Windows:
-[ffmpeg build](http://ffmpeg.zeranoe.com/builds/win32/static/ffmpeg-latest-win32-static.7z) is included in the windows build of this script.
+
+Download and install [ffmpeg](http://ffmpeg.zeranoe.com/builds/) 
+
+Add the path to ffmpeg folder to autoProcessMedia.cfg
 
 ### Linux:
 
@@ -26,5 +29,4 @@ then issue the following commands to build ffmpeg
     make
     make install
 
-Add the path to ffmpeg command to autoProcessMedia.cfg
-
+Add the path to ffmpeg directory to autoProcessMedia.cfg
