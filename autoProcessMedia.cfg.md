@@ -27,6 +27,15 @@ check_media =  media file checking using ffprobe. (This will identify, makr as f
 
 safe_mode = Enable/Disable (`1`/`0`) a safety check to ensure we don't process all downloads in the default_downloadDirectories by mistake.
 
+##[Posix]
+
+Process priority setting for External commands (Extractor and Transcoder) on Posix (Unix/Linux/OSX) systems.
+ 
+niceness = `10` Set the Niceness value for the nice command. These range from -20 (most favorable to the process) to 19 (least favorable to the process).
+
+ionice_class = `2` Set the ionice scheduling class. 0 for none, 1 for real time, 2 for best-effort, 3 for idle.
+
+ionice_classdata = `4` Set the ionice scheduling class data. This defines the class data, if the class accepts an argument. For real time and best-effort, 0-7 is valid data.
 
 ##[Network]
     
@@ -253,8 +262,6 @@ transcode = Enable/Disable (`1`/`0`) transcoding of video files.
 
 duplicate = `1` will create a new file. `0` will replace the original file.
 
-niceness = Priority to assign to ffmpeg process. Highest priority is `-20`, lowest priority is `19`. Only works on Linux.
-
 ignoreExtensions = List of extensions that will not be transcoded. `avi,.mkv,.mp4`
 
 outputFastStart = Enable/Disable (`1`/`0`) the use of -movflags + faststart.
@@ -370,7 +377,7 @@ watch_dir =Set to path where download client places completed downloads locally 
 
 ##[ASCII]
 
-convert = `0` (default won't do anything). `1` will to convert any "foreign" characters to ASCII (utf-8) before passing to SB/CP etc.
+convert = `0` (default won't do anything). `1` will to convert any "foreign" characters to ASCII (utf-8) before passing to SB/CP etc. Additionally, if using SABnzbd, enable `Special > sanitize_safe` and `Switches > Naming > Replace Illegal Characters in Folder Names`.
 
 ##[passwords]
 Just create a list of passwords to attempt to use for extraction of password protected archives.
