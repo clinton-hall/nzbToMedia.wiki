@@ -36,11 +36,11 @@ TransmissionPWD = your password
 
 **i.** This next setting tells the script which file extensions you want to identify and extract. The usual settings are pretty safe.
 
-    compressedExtentions: .zip,.rar,.7z,.gz,.bz,.tar,.arj
+    compressedExtensions: .zip,.rar,.7z,.gz,.bz,.tar,.arj
 
 **ii.**  This setting lists all the media files you want to be processed. The default settings are usually pretty safe.
 
-    mediaExtentions: .mkv,.avi,.divx,.xvid,.mov,.wmv,.mp4,.mpg,.mpeg,.vob,.iso
+    mediaExtensions: .mkv,.avi,.divx,.xvid,.mov,.wmv,.mp4,.mpg,.mpeg,.vob,.iso
 
 **iii.** This setting lists all the other file extensions you want to be processed. Any other extensions will be ignored and cleaned up.
 
@@ -104,6 +104,6 @@ example :
     "watch-dir-enabled": true,
 
 ### Notes
-Output from TorrentToMedia will be logged where the scripts reside, in a file called "postprocess.log".
+Output from TorrentToMedia will be logged where the scripts reside, in a folder called logs and a file called "nzbtomedia.log".
 
 There is a patch that allows for multiple watch-folders and download-dirs in Transmission. Details of this patch can be found here: https://trac.transmissionbt.com/ticket/4231
