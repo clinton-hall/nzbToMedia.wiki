@@ -108,7 +108,8 @@ deleteOriginal = Enable/Disable (`1`/`0`) deletion of the original files and Tor
 
 ## [CouchPotato]
 This should match the category passed to the downloader by CouchPotatoServer, all other options go below this category section.<br>
-`[[movie]]`
+*Note. This can be `[[couchpotato]]` but NOT `[[CouchPotato]]`. The same applies for all sections `[SickBeard]`, `[HeadPhones]` etc.*
+`[[movie]]` 
 
 enabled = Enable/Disable (`1`/`0`). Enable the appropriate category for CouchPotato.
 
