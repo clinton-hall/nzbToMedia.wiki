@@ -30,3 +30,9 @@ then issue the following commands to build ffmpeg
     make install
 
 Add the path to ffmpeg directory to autoProcessMedia.cfg
+
+#### lib-av (avconv)
+
+Support is also available for lib-av as this appears to be the standard supplied with Ubuntu 14+
+
+So, install lib-av and enter the path to the avconv and avprobe binaries in autoProcessMedia.cfg as the `ffmpeg_path`
