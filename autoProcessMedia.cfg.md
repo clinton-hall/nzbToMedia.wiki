@@ -21,7 +21,7 @@ log_db = Enable/Disable (`1`/`0`) logging database messages to nzbtomedia.log
 log_env = Enable/Disable (`1`/`0`) logging environment variables to nzbtomedia.log 
 (helpful to track down errors calling external tools.)
 
-ffmpeg_path = Set to where your ffmpeg/ffprobe executables are located (or the path to your avconv/avprobe executables if you have lib-av installed)
+ffmpeg_path = Set to the **parent directory** where your ffmpeg/ffprobe executables are located (or the path to your avconv/avprobe executables if you have lib-av installed)
 
 check_media =  media file checking using ffprobe. (This will identify, makr as failed, and then delete any "corrupt" videos/fakes)
 
