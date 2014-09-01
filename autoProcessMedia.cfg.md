@@ -289,7 +289,7 @@ externalSubDir = set the directory where subs should be saved (if not the same d
 
 hwAccel = Enable/Disable (`1`/`0`) hardware acceleration (this requires a recent ffmpeg)
 
-generalOptions = Enter your additional ffmpeg options here with commas to separate each option/value (i.e replace spaces with commas).
+generalOptions = Enter your additional ffmpeg options here (those that would usually appear **before** `-i`) with commas to separate each option/value (i.e replace spaces with commas).
   - to allow ffmpeg to trancode audio where there may not be continuous frame sync (-async 1) enter `-async,1`
   - to allow ffmpeg to generate parity frames for sync on variable framerate videos ( -fflags +genpts) enter `-fflags,+genpts`
   - for both enter `-async,1,-fflags,+genpts`
