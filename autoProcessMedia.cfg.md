@@ -18,8 +18,11 @@ log_debug = Enable/Disable (`1`/`0`) logging debug messages to nzbtomedia.log
 
 log_db = Enable/Disable (`1`/`0`) logging database messages to nzbtomedia.log
 
-log_env = Enable/Disable (`1`/`0`) logging environment variables to nzbtomedia.log 
+log_env = Enable/Disable (`1`/`0`) logging environment variables to nzbtomedia.log (debug) 
 (helpful to track down errors calling external tools.)
+
+log_git = Enable/Disable (`1`/`0`) logging git output to nzbtomedia.log (debug)
+(helpful to track down update failures.)
 
 ffmpeg_path = Set to the **parent directory** where your ffmpeg/ffprobe executables are located (or the path to your avconv/avprobe executables if you have lib-av installed)
 
