@@ -50,8 +50,7 @@ If you are running multiple instances of any of these tools, look [here](https:/
 
 #### Torrent extraction in Windows
 
-* All tools have been provided in nzbToMedia.exe version.
-* Running from source you need to install 7zip.
+* [7zip](http://www.7-zip.org/download.html).
 
 #### Torrent extraction in Linux
 
