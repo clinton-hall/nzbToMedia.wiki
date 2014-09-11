@@ -2,9 +2,10 @@
 
 ### Windows:
 
-Download and install [ffmpeg](http://ffmpeg.zeranoe.com/builds/) 
-
-Add the path to ffmpeg folder to autoProcessMedia.cfg
+1. Download and install [ffmpeg](http://ffmpeg.zeranoe.com/builds/)
+2. Add the path to ffmpeg folder to autoProcessMedia.cfg 
+3. Download and install [Pismo File Mount Audit Package](http://www.pismotechnic.com/download/pfmap-171-win.exe)
+  - This is only required if you want to transcode `*.iso` images to playable video files e.g `.mkv`,`.mp4`,`.avi`
 
 ### Linux:
 
