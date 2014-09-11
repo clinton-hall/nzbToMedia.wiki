@@ -37,8 +37,10 @@ You system should have python2 existing in the path as a sym-link to python2.7 b
     - Install [git](http://git-scm.com/) 
     - cd into intended scripts directory and issue `git clone https://github.com/clinton-hall/nzbToMedia.git`
 4. Download and install [7zip](http://www.7-zip.org/download.html)
-5. Download and install [ffmpeg](http://ffmpeg.zeranoe.com/builds/) 
-6. Add C:\Python27 to your path
+5. Download and install [ffmpeg](http://ffmpeg.zeranoe.com/builds/)
+6. Download and install [Pismo File Mount Audit Package](http://www.pismotechnic.com/download/pfmap-171-win.exe)
+  - This is only required if you want to transcode `*.iso` images to playable video files e.g `.mkv`,`.mp4`,`.avi`
+7. Add C:\Python27 to your path
   - windows/start
   - right-click computer (my Computer)
   - Advanced system settings
