@@ -37,3 +37,32 @@ Add the path to ffmpeg directory to autoProcessMedia.cfg
 Support is also available for lib-av as this appears to be the standard supplied with Ubuntu 14+
 
 So, install lib-av and enter the path to the avconv and avprobe binaries in autoProcessMedia.cfg as the `ffmpeg_path`
+
+# Tips *(Please add yours here)*
+
+### Transcoding .iso or VIDEO_TS folders.
+
+Use the following settings to rip direct to .mkv format.
+```
+[Transcoder]
+    getSubs = 0
+    subLanguages =
+    transcode = 1
+    duplicate = 0
+    ignoreExtensions = .mkv, .avi, .divx, .xvid, .mov, .wmv, .mp4, .mpg, .mpeg, .m4v
+    outputFastStart = 0
+    outputQualityPercent = 0
+    outputVideoPath = 
+    processOutput = 1
+    # Set your preferred language below.
+    audioLanguage = eng
+    allAudioLanguages = 1
+    allSubLanguages = 1
+    embedSubs = 0
+    burnInSubtitle = 0
+    extractSubs = 0
+    externalSubDir = 
+    hwAccel = 0
+    generalOptions = -fflags, +genpts
+    outputDefault = mkv
+``` 
