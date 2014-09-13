@@ -12,12 +12,13 @@ The process for this is:
 
 1. When scanning the directory for media files to transcode, unless `.iso` is specified in the ignore extensions, the .iso file is mounted (natively in linux) and using [Pismo File Mount Audit Package](http://www.pismotechnic.com/download/pfmap-171-win.exe) on windows.
 2. When scanning the directory (or the mounted image/VIDEO_TS) for media files, unless `.vob` is specified in the ignore extensions, the files are parsed using regex to identify VTS_nn_m.vob.
-3. The VTS_nn_m.vob files are concatenated for a all VTS_nn tracks to create a new temporary file `movie.cdnn.vob` in the transcode output directory. 
-  - e.g VTS_01_1.vob + VTS_01_2.vob + ... + VTS_01_9.vob are all combined to make 1 big movie.cd1.vob and VTS_02_1.vob + VTS_02_2.vob + ... + VTS_02_7.vob are all combined to make movie.cd2.vob.
+3. The VTS_nn_m.vob file names are passed into a single "concat:" string for each nn to be passed to ffmpeg. 
+  - VTS_01_1.vob + VTS_01_2.vob + ... + VTS_01_9.vob are all combined to be transcoded to releaseName.cd1.vob
+  - VTS_02_1.vob + VTS_02_2.vob + ... + VTS_02_9.vob are all combined to be transcoded to releaseName.cd2.vob 
   - In theory this supports nn up to 99 and no limit on m as far as I am aware. So this should get every track from the DVD image. VTS_nn_0.vob are ignored as these are menus. 
-4. For .iso files, the .iso is now unmounted.
-5. The original file(s) (.iso or all .vobs) is(are) now removed from the file list (so the original files are not transcoded) and the new movie.cdn.vob files are added to the list to be transcoded.
-6. Transcoding is done as per your preferences.
+4. The original file(s) (.iso or all .vobs) is(are) now removed from the file list (so the original files are not transcoded) and the new movie.cdn.vob files are added to the list to be transcoded.
+5. Transcoding is done as per your preferences.
+6. For .iso files, the .iso is now unmounted.
 
 Use the following settings to transcode only .iso and VIDEO_TS direct to .mkv format.
 ```
