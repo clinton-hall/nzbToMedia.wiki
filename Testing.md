@@ -10,18 +10,21 @@ Currently this is implemented in nightly branch. I have done some limited testin
 
 The process for this is:
 
-1. When scanning the directory for media files to transcode, unless `.iso` is specified in the ignore extensions, the .iso file is mounted (natively in linux) and using [Pismo File Mount Audit Package](http://www.pismotechnic.com/download/pfmap-171-win.exe) on windows.
-2. When scanning the directory (or the mounted image/VIDEO_TS) for media files, unless `.vob` is specified in the ignore extensions, the files are parsed using regex to identify VTS_nn_m.vob.
-3. The VTS_nn_m.vob file names are passed into a single "concat:" string for each nn to be passed to ffmpeg. 
+1. When scanning the directory for media files to transcode, unless `.iso` and `.bin` etc are specified in the ignore extensions, the .iso/.bin file is parsed by 7zip (pre-bundled for windows with this repo) to get a list of files.
+2. When scanning the directory (or file list for image/VIDEO_TS) for media files, unless `.vob` is specified in the ignore extensions, the files are parsed using regex to identify VTS_nn_m.vob.
+3. For VIDEO_TS folders the VTS_nn_m.vob file names are passed into a single "concat:" string for each nn to be passed to ffmpeg. For Images, the VTS_nn_m.vob file names are passed into a list for each nn to be passed to 7zip. 
   - VTS_01_1.vob + VTS_01_2.vob + ... + VTS_01_9.vob are all combined to be transcoded to releaseName.cd1.vob
   - VTS_02_1.vob + VTS_02_2.vob + ... + VTS_02_9.vob are all combined to be transcoded to releaseName.cd2.vob 
-  - In theory this supports nn up to 99 and no limit on m as far as I am aware. So this should get every track from the DVD image. VTS_nn_0.vob are ignored as these are menus. 
+  - In theory this supports nn up to 99 and no limit on m as far as I am aware. So this should get every track from the DVD image. VTS_nn_0.vob are ignored as these are menus.
 4. The original file(s) (.iso or all .vobs) is(are) now removed from the file list (so the original files are not transcoded) and the new movie.cdn.vob files are added to the list to be transcoded.
 5. Transcoding is done as per your preferences.
-6. For .iso files, the .iso is now unmounted.
+  - For image files, the files are extracted to stdout using 7zip and parsed into stdin for ffmpeg.
 
-Use the following settings to transcode only .iso and VIDEO_TS direct to .mkv format.
+Use the following settings to transcode only .iso/.bin and VIDEO_TS direct to .mkv format.
 ```
+[Extensions]
+    mediaExtensions = .mkv, .avi, .divx, .xvid, .mov, .wmv, .mp4, .mpg, .mpeg, .m4v, .vob, .iso, .bin
+
 [Transcoder]
     getSubs = 0
     subLanguages =
