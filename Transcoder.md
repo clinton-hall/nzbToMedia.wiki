@@ -4,8 +4,6 @@
 
 1. Download and install [ffmpeg](http://ffmpeg.zeranoe.com/builds/)
 2. Add the path to ffmpeg folder to autoProcessMedia.cfg 
-3. Download and install [Pismo File Mount Audit Package](http://www.pismotechnic.com/download/pfmap-171-win.exe)
-  - This is only required if you want to transcode `*.iso` images to playable video files e.g `.mkv`,`.mp4`,`.avi`
 
 ### Linux:
 
@@ -32,6 +30,8 @@ then issue the following commands to build ffmpeg
 
 Add the path to ffmpeg directory to autoProcessMedia.cfg
 
+**If you want to transcode `.iso` or `.bin` (.bin/.cue) images, you will need to ensure you have 7zip (p7zip) installed.**
+
 #### lib-av (avconv)
 
 Support is also available for lib-av as this appears to be the standard supplied with Ubuntu 14+
@@ -40,10 +40,13 @@ So, install lib-av and enter the path to the avconv and avprobe binaries in auto
 
 # Tips *(Please add yours here)*
 
-### Transcoding .iso or VIDEO_TS folders.
+### Transcoding .iso/.bin or VIDEO_TS folders.
 
 Use the following settings to rip direct to .mkv format.
 ```
+[Extensions]
+    mediaExtensions = .mkv, .avi, .divx, .xvid, .mov, .wmv, .mp4, .mpg, .mpeg, .m4v, .vob, .iso, .bin
+
 [Transcoder]
     getSubs = 0
     subLanguages =
