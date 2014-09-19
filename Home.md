@@ -52,16 +52,17 @@ If you are running multiple instances of any of these tools, look [here](https:/
 
 #### Torrent extraction in Windows
 
-* [7zip](http://www.7-zip.org/download.html).
+* [7zip](http://www.7-zip.org/download.html) is supplied as standard with this repository.
 
 #### Torrent extraction in Linux
 
 * "unrar", "unzip", "tar", "7zr"
-* "7zr" is available from the p7zip package. Available on optware.
+* "7zr" is available from the p7zip package. Available on Optware or in your default Package Manager.
 
 #### Transcoding and Video Corruption Checks
 
 * [ffmpeg installation](https://github.com/clinton-hall/nzbToMedia/wiki/Transcoder)
+* 7zr (7zip/p7zip) is required for transcoding/ripping DVD image files.
 
 ## Example Directory Structure
 
