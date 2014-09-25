@@ -17,10 +17,10 @@ The following must be configured in NZBDrone:
 	
 ###### Settings -> Download Client
 
-  1. Completed Download Handling = `No`
-  2. Drone Factory = Set this to an empty folder.
-    - Do not set this to the /download/Complete/tv directory or the outputDirectory 
-  3. Drone Factory Interval = `0`
+  1. Completed Download Handling = `Yes`
+  2. Drone Factory Options
+     - Drone Factory = set this to a directory **NOT** the same as /download/Complete/tv directory or the outputDirectory **OR**
+     - Set Drone Factory Interval = `0`
 
 ###### Settings -> Media Management
 
