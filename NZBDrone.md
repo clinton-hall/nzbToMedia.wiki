@@ -19,8 +19,9 @@ The following must be configured in NZBDrone:
 
   1. Completed Download Handling = `Yes`
   2. Drone Factory Options
-     - Drone Factory = set this to a directory **NOT** the same as /download/Complete/tv directory or the outputDirectory **OR**
-     - Set Drone Factory Interval = `0`
+     - Drone Factory = This should be left **blank** Or otherwise set this to a directory **NOT** the same as /download/Complete/tv directory or the outputDirectory.
+
+      > If NZBDrone's Completed Download Handling detects a download that resides inside the Drone Factory (disregarding the interval) it will refuse to import, expecting the Drone Factory to do it. The preferred methof of processing is to use  the Completed Download Handling.
 
 ###### Settings -> Media Management
 
