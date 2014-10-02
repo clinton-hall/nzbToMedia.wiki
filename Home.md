@@ -26,6 +26,7 @@ If you find any problems with the information presented, have a clearer method o
 * [Transmission](https://github.com/clinton-hall/nzbToMedia/wiki/transmission)
 * [rTorrent](https://github.com/clinton-hall/nzbToMedia/wiki/rtorrent)
 * [Download Station (Synology)](https://github.com/clinton-hall/nzbToMedia/wiki/Download-Station)
+* [vuze](https://github.com/clinton-hall/nzbToMedia/wiki/vuze)
 
 **The following downloaders have been confirmed to work with these scripts in Linux**
 
@@ -33,7 +34,7 @@ SABnzbd, NZBGet, Deluge, Transmission, µTorrent, rTorrent, Download Station
 
 **The following downloaders have been confirmed to work with these scripts in Windows**
 
-SABnzbd, NZBGet, µTorrent, Deluge 
+SABnzbd, NZBGet, µTorrent, Deluge, vuze
 
 Note for Deluge: Win 8 must run in "desktop mode" not "application mode".
 
