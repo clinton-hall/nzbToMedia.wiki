@@ -4,6 +4,8 @@ If you want to help test stuff then look here for details and please post bug re
 
 If you find some helpful hints that you would like to share, please feel free to add some comments to this page, or to an appropriate section of this wiki. This is public so you should be able to create pages and add details as appropriate.
 
+### [vuze](https://github.com/clinton-hall/nzbToMedia/wiki/vuze) download client (Currently in **nightly** only)
+
 ### Transcoding of .iso/VIDEO_TS images (Currently in **nightly** only)
 
 Currently this is implemented in nightly branch. I have done some limited testing on Windows.
