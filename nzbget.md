@@ -7,9 +7,9 @@
     `DeleteSamples, ResetDateTime, nzbTo*, Email, Logger`
 4. Choose which scripts you want for default and for each category in NZBGet, settings, CATEGORIES, Categoryx.PostScript. eg 
   - `Category1Name` = `TV`
-  - `Category1PostScript` = `DeleteSamples.py, ResetDasteTime.py, nzbToSickBeard.py, Email.py, Logger.py` 
+  - `Category1PostScript` = `DeleteSamples.py, ResetDateTime.py, nzbToSickBeard.py, Email.py, Logger.py` 
   - `Category2Name` = `movies`
-  - `Category2PostScript` = `DeleteSamples.py, ResetDasteTime.py, nzbToCouchPotato.py, Email.py, Logger.py`
+  - `Category2PostScript` = `DeleteSamples.py, ResetDateTime.py, nzbToCouchPotato.py, Email.py, Logger.py`
 
   *Email and Logger can be removed if you don't want these enabled*
 5. In order for correct failed download handling with SickBeard and CouchPotato
