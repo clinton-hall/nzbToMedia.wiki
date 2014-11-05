@@ -312,6 +312,10 @@ VideoCodecAllow = Video codecs that can be used by your device (and file extensi
 
 outputVideoPreset = The "quality" to use. `low`, `medium`, `high`
 
+outputVideoCRF = The video Constant Rate Factor used to define the bitrate/quality `19`-`21`
+
+outputVideoLevel = The [H.264 Level](http://en.wikipedia.org/wiki/H.264/MPEG-4_AVC#Levels) to use. `3.1`
+
 outputVideoFramerate = The video frame rate to use. `24`
 
 outputAudioChannels = The number of channels to use for the primary audio track. `2` for *stereo*, `6` for *5.1*
