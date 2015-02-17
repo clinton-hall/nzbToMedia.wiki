@@ -34,6 +34,6 @@ The following must be changed in case of transmission
 ###### autoProcessingMedia.cfg
 
    1.   ndCategory = 
-      [[.tv]]
+      `[[.tv]]`
       - This will make TorrentToMedia recognize `.tv` as the TV directory.
       - If another category for transmission is used, enter `."category"`.
