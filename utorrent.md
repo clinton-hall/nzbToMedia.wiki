@@ -69,6 +69,6 @@ If you are using µTorrent, perform the following steps to configure postprocess
 
 5. Output from TorrentToMedia will be logged where the scripts reside, in a file called "postprocess.log"
 
-6. This is mandatory if your going to use hardlinks with uTorrent, go to preferences > Advanced > Web UI
+6. This is mandatory if you're going to use hardlinks with uTorrent, go to preferences > Advanced > Web UI
 
     i. Set a username, password and also set an "alternative listening port" to 8090 (this should correspond with what you filled in at the top of this guide, in 1. vi)
