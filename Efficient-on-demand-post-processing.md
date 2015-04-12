@@ -17,4 +17,4 @@ On-demand is superior, for several reasons:
 
 nzbToMedia is an on-demand post-processing script and was created out of a demand for more efficient post-processing on low-performance hardware. Many features have been added so higher performance hardware can benefit too.
 
-Many issues that users have with folder scanning can be fixed by switching to on-demand. A whole class of support requests can be eliminated by using nzbToMedia.
+Many issues that users have with folder scanning can be fixed by switching to on-demand. A whole class of support issues can be eliminated by using nzbToMedia.
