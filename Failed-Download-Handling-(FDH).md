@@ -109,8 +109,9 @@ Some indexers have support for FDH on the server-side. The FDH code is running o
 
 When a NZB is pushed/uploaded from an indexer to your downloader, or pulled/downloaded to your downloader, this is done over HTTP. HTTP can supply metadata alongside a transfer in the form of headers. A custom header called X-Failure is sent by the indexer's server with each NZB file transfer.
 
-Indexer > NZB file > Downloader
-Indexer > X-Failure header > Downloader
+`Indexer > NZB file > Downloader`
+
+`Indexer > X-Failure header > Downloader`
 
 The X-Failure HTTP header contains a unique URL, for example:
 `https://some-indexer-here/fail/12345678`
