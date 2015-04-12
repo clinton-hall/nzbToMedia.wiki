@@ -19,7 +19,7 @@ Failed Download Handling (FDH) in PVR automation apps solves this problem. It va
 - Repeat until a good download is done
 - If there are no alternatives, keep searching periodically for new results
 
-If you don't use PVR apps or your apps don't support FDH, an alternative way to utilize FDH is to have the indexer do it via the [X-Failure header](#Indexer failed download handling).
+If you don't use PVR apps or your apps don't support FDH, an alternative way to utilize FDH is to have the indexer do it via the [X-Failure header](#indexer-failed-download-handling).
 
 # Interface methods
 When a downloader encounters a failed download and updates its job status to 'failed', there needs to be a communication channel to interface between the downloader and PVR app in order to perform the steps outlined above. There are two methods:
@@ -97,7 +97,7 @@ Couch Potato supports History scanning for FDH as standard, but this can be disa
 
 `empty_postproc` = `Enable`
 
-`new_nzb_on_failure` = `Disable`. To avoid clashing with [Indexer FDH](#Indexer failed download handling).
+`new_nzb_on_failure` = `Disable`. To avoid clashing with [Indexer FDH](#indexer-failed-download-handling).
 
 Also see: https://github.com/clinton-hall/nzbToMedia/wiki/sabnzbd
 
