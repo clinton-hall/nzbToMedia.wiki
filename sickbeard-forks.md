@@ -1,3 +1,5 @@
+See [here](https://github.com/clinton-hall/nzbToMedia/wiki/Failed-Download-Handling-%28FDH%29#known-sick-beard-forks) for the Sick Beard forks information table 
+
 These are the various known forks and the "fork" parameter to use.
 
 Attempts to auto-detect the correct SickBeard fork for you. RECOMMENDED SETTING<br>
