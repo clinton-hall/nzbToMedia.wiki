@@ -72,7 +72,7 @@ As Sonarr is a standalone project with a dedicated [website](https://sonarr.tv/)
 
 From a pure FDH standpoint, midgetspy/Sick Beard has been unusable for years, prompting an exodus to Sonarr. But contrary to popular belief, good FDH alternatives have always been available via  the various Sick Beard forks which continue to have excellent FDH to this day.
 
-Sonarr [supports history scanning](https://github.com/Sonarr/Sonarr/wiki/Failed-Download-Handling) but not on-demand fail notify. For standard post-processing it uses folder scanning but this [can be disabled](https://github.com/Sonarr/Sonarr/wiki/Custom-Post-download-Scripts) to allow nzbToMedia to be used as a post-processing script in the downloader for some additional (non-FDH) functions.
+Sonarr [supports history scanning](https://github.com/Sonarr/Sonarr/wiki/Failed-Download-Handling) but not on-demand fail notify. For standard post-processing it uses the less efficient folder scanning but this [can be disabled](https://github.com/Sonarr/Sonarr/wiki/Custom-Post-download-Scripts) to allow nzbToMedia to be used as a post-processing script in the downloader for [on-demand processing](https://github.com/clinton-hall/nzbToMedia/wiki/Efficient-on-demand-post-processing) and for the other (non-FDH) nzbToMedia features.
 
 # Couch Potato
 The standard version, [RuudBurger/CouchPotatoServer](https://github.com/RuudBurger/CouchPotatoServer), supports FDH and is in active development. Therefore there is no need for forks so this is the recommended version to use.
