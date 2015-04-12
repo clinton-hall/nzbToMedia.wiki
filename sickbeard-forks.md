@@ -1,4 +1,4 @@
-See [here](https://github.com/clinton-hall/nzbToMedia/wiki/Failed-Download-Handling-%28FDH%29#known-sick-beard-forks) for the Sick Beard forks information table 
+See [here](https://github.com/clinton-hall/nzbToMedia/wiki/Failed-Download-Handling-%28FDH%29#sick-beard-and-its-forks) for more information about Sick Beard forks.
 
 These are the various known forks and the "fork" parameter to use.
 
