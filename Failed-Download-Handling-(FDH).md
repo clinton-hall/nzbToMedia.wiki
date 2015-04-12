@@ -1,10 +1,10 @@
-* [Introduction](#Introduction)
-* [Interface methods](#Interface methods)
-* [Sick Beard and its forks](#Sick Beard and its forks)
-* [Sonarr](#Sonarr)
-* [Couch Potato](#Couch Potato)
-* [Downloader configuration](#Downloader configuration)
-* [Indexer failed download handling](#Indexer failed download handling)
+* [Introduction](#introduction)
+* [Interface methods](#interface-methods)
+* [Sick Beard and its forks](#sick-beard-and-its-forks)
+* [Sonarr](#sonarr)
+* [Couch Potato](#couch-potato)
+* [Downloader configuration](#downloader-configuration)
+* [Indexer failed download handling](#indexer-failed-download-handling)
 
 # Introduction
 The proliferation of fakes, incompletes, corrupt files, codec scams, upload glitches and DMCA takedowns can break the automation process and require manual intervention.
