@@ -9,7 +9,7 @@ On-demand is superior, for several reasons:
 - The PVR app is notified only once, exactly when the download is ready for post-processing
 - The PVR app does not have to wait for the next poll interval before it starts processing
 - Continuous polling is not as efficient and is more stressful on low performance hardware
-- Continuously polling a folder for new files can prevent the drive from going to sleep
+- Continuously polling a folder for changes can prevent the drive from going to sleep
 - Continuous polling may encounter file access/permissions issues
 - Continuous polling may miss a folder change, causing the PVR app to wait forever
 - An on-demand post-processing script is able to utilize additional functionality such as ffprobe media checking to test for bad video files.
