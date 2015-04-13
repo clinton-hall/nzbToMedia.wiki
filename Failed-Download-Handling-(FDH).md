@@ -7,7 +7,7 @@
 * [Indexer failed download handling](#indexer-failed-download-handling)
 
 # Introduction
-The proliferation of fakes, incompletes, corrupt files, codec scams, upload glitches and DMCA takedowns can break the automation process and require manual intervention.
+The proliferation of fakes, incompletes, corrupt files, codec scams, propagation issues, upload glitches and DMCA takedowns can break the automation process and require manual intervention.
 
 Failed Download Handling (FDH) in PVR automation apps solves this problem. It varies in implementation but typically functions as follows:
 
