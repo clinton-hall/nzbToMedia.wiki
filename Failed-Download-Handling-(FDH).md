@@ -58,7 +58,7 @@ nzbToMedia autoProcessMedia.cfg settings for Sick Beard forks [here](https://git
 
 | Version | FDH | Details | In active dev? |
 | ------------- | :-------------: | ------------- | :-------------: |
-| [midgetspy/Sick-Beard](https://github.com/midgetspy/Sick-Beard)  | No  | Standard version | Yes |
+| [midgetspy/Sick-Beard](https://github.com/midgetspy/Sick-Beard)  | No  | Standard version | Barely |
 | [Tolstyak/Sick-Beard](https://github.com/hugepants/Sick-Beard)  | Yes | Similar to standard version | No |
 | [mr-orange/Sick-Beard: ThePirateBay Branch:](https://github.com/coach0742/Sick-Beard)  | Yes | Torrent support, updated UI | No |
 | [mr-orange/Sick-Beard: Pistachitos Branch](https://github.com/Pistachitos/Sick-Beard)  | ?  | ? | Yes |
