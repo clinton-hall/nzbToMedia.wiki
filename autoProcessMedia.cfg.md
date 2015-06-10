@@ -26,7 +26,7 @@ log_git = Enable/Disable (`1`/`0`) logging git output to nzbtomedia.log (debug)
 
 ffmpeg_path = Set to the **parent directory** where your ffmpeg/ffprobe executables are located (or the path to your avconv/avprobe executables if you have lib-av installed)
 
-check_media =  media file checking using ffprobe. (This will identify, makr as failed, and then delete any "corrupt" videos/fakes)
+check_media =  media file checking using ffprobe. (This will identify, mark as failed, and then delete any "corrupt" videos/fakes)
 
 safe_mode = Enable/Disable (`1`/`0`) a safety check to ensure we don't process all downloads in the default_downloadDirectories by mistake.
 
