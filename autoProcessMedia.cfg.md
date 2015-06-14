@@ -129,7 +129,7 @@ ssl = `0`
 Set this to the web_root value specified in CouchPotatoServer for Apache Reverse Proxy. (optional)<br>
 web_root = `""`
 
-Torrent_NoLink = Enable/Disable (`1`/`0`) linking of torrents for this category.
+Torrent_NoLink = Enable/Disable (`0`/`1`) linking of torrents for this category. If set to `1` all copying/linking is disabled.
 
 delay = `65`
 
@@ -367,7 +367,7 @@ This should match the category to have the userscript run, all other options go 
 
 enabled = Enable/Disable (`1`,`0`) this subsection category
 
-Torrent_NoLink = Enable/Disable (`1`,`0`) linking of Torrents for this category.
+Torrent_NoLink = Enable/Disable (`0`/`1`) linking of torrents for this category. If set to `1` all copying/linking is disabled.
 
 extract = Enable/Disable (`1`,`0`) extraction of archives for this category.
 
