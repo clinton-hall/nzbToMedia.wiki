@@ -49,6 +49,8 @@ Note for Deluge: Win 8 must run in "desktop mode" not "application mode".
 
 If you are running multiple instances of any of these tools, look [here](https://github.com/clinton-hall/nzbToMedia/wiki/Multiple-Servers)
 
+* [Plex Library Update](https://github.com/clinton-hall/nzbToMedia/wiki/Plex)
+
 ## Required Software and Dependencies
 
 #### Torrent extraction in Windows
