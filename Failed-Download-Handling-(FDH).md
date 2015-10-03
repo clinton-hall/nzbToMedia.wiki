@@ -40,7 +40,7 @@ Tolstyak was the first to develop FDH for Sick Beard in March 2012. Several PRs 
 
 Tolstyak's FDH code was added to [mr-orange/Sick-Beard](https://github.com/coach0742/Sick-Beard) and continued in [SickRage](https://github.com/SiCKRAGETV/SickRage "SickRage Github") (based on Mr Orange).
 
-Of all the Sick Beard+FDH forks, SickRage is the only one in active development. However, the discontinued "Mr Orange TPB" and "Tolstyak" forks are valid working alternatives.
+Of all the Sick Beard+FDH forks, SickRage and SickGear are the only forks in active development. However, the discontinued "Mr Orange TPB" and "Tolstyak" forks are valid working alternatives.
 
 For Sick Beard forks with FDH, enable:
 `Settings > Search settings > Episode Search > Enable Failed Download Handling`
@@ -58,12 +58,13 @@ nzbToMedia autoProcessMedia.cfg settings for Sick Beard forks [here](https://git
 
 | Version | FDH | Details | In active dev? |
 | ------------- | :-------------: | ------------- | :-------------: |
-| [midgetspy/Sick-Beard](https://github.com/midgetspy/Sick-Beard)  | No  | Standard version | Barely |
+| [midgetspy/Sick-Beard](https://github.com/midgetspy/Sick-Beard)  | No  | Standard version | No |
 | [Tolstyak/Sick-Beard](https://github.com/hugepants/Sick-Beard)  | Yes | Similar to standard version | No |
 | [mr-orange/Sick-Beard: ThePirateBay Branch:](https://github.com/coach0742/Sick-Beard)  | Yes | Torrent support, updated UI | No |
 | [mr-orange/Sick-Beard: Pistachitos Branch](https://github.com/Pistachitos/Sick-Beard)  | ?  | ? | Yes |
 | [thorli/Sick-Beard](https://github.com/thorli/Sick-Beard)  | ? | ? | No |
-| [SiCKRAGETV/SickRage](https://github.com/SiCKRAGETV/SickRage)  | Yes | Based on Mr Orange with more added features| Yes |
+| [SickRage](https://github.com/SiCKRAGETV/SickRage)  | Yes | Based on Mr Orange with more added features| Yes |
+| [SickGear](https://github.com/SickGear/SickGear)  | Yes | ? | Yes |
 
 # Sonarr
 [Sonarr](https://github.com/Sonarr/Sonarr) added its own implementation of FDH in October 2013. It is in active development, gaining popularity, and is widely praised.
