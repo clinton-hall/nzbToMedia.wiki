@@ -1,5 +1,7 @@
 To Enable Plex Library Updates on postprocess completion:
 
+(Do not do this if you have set SickBeard/CouchPotato to send Plex update requests)
+
 in autoProcessMedia.cfg
 
 ```
