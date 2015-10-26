@@ -25,9 +25,9 @@ If you are using Deluge, perform the following steps to configure postprocessing
   - [CouchPotato] | [SickBeard] | [NzdDrone] | [HeadPhones] | [Gamez] | [Mylar]: 
 		Configure the remaining settings as describes in the wiki pages for each media tool.
 
-2. In Deluge, enable the plugin in the Plugins menu in Preferences.
-  - For the webUI; reopen the Preferences menu for the Execute plugin to be available.
-	Note: After enabling this plugin Deluge may require restarted for it to work properly.
+2. In Deluge, enable the Execute plugin from the Plugins menu in Preferences.
+  - From the webUI; reopen the Preferences menu for the Execute plugin to be available.
+	Note: After enabling this plugin Deluge may require a restart for it to work properly.
   - The next step is to create a Deluge user for clients/UIs to access the daemon remotely by editing the authentication file `auth` located in your config directory.
 The auth file should contain lines with only `<username>:<password>:<level>` replacing <username> and <password> with your choice and <level> with the desired authentication level (`10`).
 You can use your favourite text editor to achieve this or can be done with a one-line echo command e.g.:
