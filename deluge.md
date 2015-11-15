@@ -35,4 +35,4 @@ You can use your favourite text editor to achieve this or can be done with a one
   - The events Torrent Complete should be selected and the full path to the script entered.
 		`/usr/local/deluge/nzbToMedia/TorrentToMedia.py`	
 
-3. Output from TorrentToMedia will be logged the scripts reside, in a file called `logs/nzbToMedia.log`
+3. Output from TorrentToMedia will be logged where the scripts reside, in a file called `logs/nzbToMedia.log`
