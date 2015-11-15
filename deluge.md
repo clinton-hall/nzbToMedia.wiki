@@ -11,17 +11,17 @@ If you are using Deluge, perform the following steps to configure postprocessing
 		**Any movement across hard disks / network MUST use `no`**		
   - [Torrent] categories: all categories/labels/sub-directories used by your downloader.
     `music,music_videos,pictures,software`
-  - [Torrent] compressedExtentions: all extensions you want to be identified and extracted
-    `.zip,.rar,.7z,.gz,.bz,.tar,.arj`
-  - [Torrent] mediaExtentions: all extensions you want to be identified as videos and processed.
-    `.mkv,.avi,.divx,.xvid,.mov,.wmv,.mp4,.mpg,.mpeg,.vob,.iso`
-  - [Torrent] metaExtentions: all other extensions you want to be processed. other extensions will be ignored.
-    `.nfo,.sub,.srt,.jpg,.gif`
   - [Torrent] outputDirectory: you must set the absolute path to extract videos to. This destination should be different to your download complete folder. It is a temporary location for the copied/linked files. If files are downloaded to /media/download/complete/ Then set the outputDirectory to `/media/download/process/` or something similar.
   - [Torrent] DelugeHost = The address for Deluge access `localhost`
   - [Torrent] DelugePort = The port for Deluge access `58846`
   - [Torrent] DelugeUSR = your username for Deluge access (set in the auth file as per step 2 below).
   - [Torrent] DelugePWD = your password for Deluge access (set in the auth file as per step 2 below).
+  - [Extensions] compressedExtentions: all extensions you want to be identified and extracted
+    `.zip,.rar,.7z,.gz,.bz,.tar,.arj`
+  - [Extensions] mediaExtentions: all extensions you want to be identified as videos and processed.
+    `.mkv,.avi,.divx,.xvid,.mov,.wmv,.mp4,.mpg,.mpeg,.vob,.iso`
+  - [Extensions] metaExtentions: all other extensions you want to be processed. other extensions will be ignored.
+    `.nfo,.sub,.srt,.jpg,.gif`
   - [CouchPotato] | [SickBeard] | [NzdDrone] | [HeadPhones] | [Gamez] | [Mylar]: 
 		Configure the remaining settings as describes in the wiki pages for each media tool.
 
