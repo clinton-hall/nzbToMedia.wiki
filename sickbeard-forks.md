@@ -23,7 +23,7 @@ fork=`sickrage`
 ### [midgetspy/Sick-Beard](https://github.com/midgetspy/Sick-Beard)
 fork=`default`
 
-### [SiCKRAGETV/SickRage](https://github.com/SiCKRAGETV/SickRage)
+### [SickRage/SickRage](https://github.com/SickRage/SickRage)
 fork=`sickrage`
 
 ### mr-orange/Sick-Beard	
