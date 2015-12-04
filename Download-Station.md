@@ -77,16 +77,47 @@ python /path/to/nzbToMedia/TorrentToMedia.py
 
 Make it executable: `chmod +x execTorrentToMedia.sh`
 
-### 5. Stop Download Station via package center
+### 5. Allow Download Station (on DSM 5.1 and above) to execute scripts when a torrent completes. 
 
-### 6. Configure the settings.json to execute the execTorrentToMedia.sh script
+**i.**  Edit the Download Station AppArmor profile.
+
+`vi /etc/apparmor.d/pkg_DownloadStation`
+
+**ii.**  Add any execTorrentToMedia.sh dependant path(s) to the AppArmor profile so dependants can be executed. e.g. nzbToMedia scripts, git, python, ffmpeg. 
+
+```
+#transmissiond
+
+        /volume*/@appstore/sickrage/var/SickRage/contrib/nzbToMedia/{,**}                      rix,          
+        /volume*/@appstore/{,**}                rix,                                                       
+        /usr/local/bin/{,**}                    rix,                                                         
+        /volume*/@optware/{,**}                 rix,  
+```
+
+### 6. Stop Download Station via package center
+
+### 7. Configure the settings.json to execute the execTorrentToMedia.sh script
 
 Edit settings.json: `vi /usr/syno/etc/packages/DownloadStation/download/settings.json`
 		
     "script-torrent-done-enabled": true, 
     "script-torrent-done-filename": "/path/to/execTorrentToMedia.sh",
 
-### 7. Start Download Station via package center
+### 8. Start Download Station via package center
 
 ### Notes
 Output from TorrentToMedia will be logged in a file called "nzbToMedia/logs/nzbtomedia.log".
+
+# AppArmor
+
+On DSM 5.1 and above, AppArmor will prevent Download Station executing scripts from running unless all paths are listed in the AppArmor profile for Download Station. Depending on your environment, it may be difficult to tell where the script may fail and exit. You will need to find the correct path to add to the AppArmor profile.
+
+**i.** Goto Main Menu >> Support Centre >> Log Generation >> System >> Generate logs to download 'debug.dat'.
+
+**ii.** Rename rename 'debug.dat' to 'debug.tar' and extract the compressed files. 
+
+**iii.** Open in a text editor (e.g. TextWrangler) and view /dsm/var/log/kern.log to view where the script has failed.
+
+e.g. An apparmor="DENIED" error that involves the name="/volume1/@optware/lib/libz.so.1.2.5" can be resolved by adding this to the AppArmor profile...
+
+`        /volume*/@optware/{,**}                 rix, `
