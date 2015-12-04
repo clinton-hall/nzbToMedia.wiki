@@ -12,7 +12,7 @@ Copy the autoProcessMedia.cfg.sample to a new file called `autoProcessMedia.cfg`
 
     clientAgent = transmission
 
-Note Disk Station is using transmission under the hood.
+Note Download Station is using transmission under the hood.
 
 **ii.** useLink - Set to hard for physical links, sym for symbolic links, move to move, and no to not use links (copy). For example:
 
@@ -114,14 +114,16 @@ Output from TorrentToMedia will be logged in a file called "nzbToMedia/logs/nzbt
 
 # AppArmor
 
-On DSM 5.1 and above, AppArmor will prevent Download Station from executing scripts unless all executable paths and dependancies are listed in /etc/apparmor.d/pkg_DownloadStation. Depending on your environment, it may be difficult to tell exactly where the script may fail and exit. To troubleshoot this issue, you can try the following...
+On DSM 5.1 and above, AppArmor will prevent Download Station from executing scripts unless all executable paths and dependencies are listed in /etc/apparmor.d/pkg_DownloadStation. Depending on your environment, it may be difficult to tell exactly where the script may fail and exit should a path not be listed. To troubleshoot this issue, you can try the following...
 
-**i.** Goto Main Menu >> Support Centre >> Log Generation >> System >> Generate logs to download 'debug.dat'.
+**i.** Goto Main Menu >> Support Centre >> Log Generation >> System >> Generate logs. This will download 'debug.dat'.
 
 **ii.** Rename 'debug.dat' to 'debug.tar' and extract the compressed files. 
 
-**iii.** Open in a text editor (e.g. TextWrangler) and view /dsm/var/log/kern.log to view where the script has failed.
+**iii.** Open in a text editor (e.g. TextWrangler) and view /dsm/var/log/kern.log and search where profile="/volume*/@appstore/DownloadStation/sbin/scheduler" has failed.
 
-e.g. An apparmor="DENIED" error that involves the name="/volume1/@optware/lib/libz.so.1.2.5" can be resolved by adding this to the AppArmor profile...
+e.g. An apparmor="DENIED" error that shows name="/volume1/@optware/lib/libz.so.1.2.5" can be resolved by adding the following to /etc/apparmor.d/pkg_DownloadStation.
 
-`        /volume*/@optware/{,**}                 rix, `
+```
+           /volume*/@optware/{,**}                 rix, 
+```
