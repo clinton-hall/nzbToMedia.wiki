@@ -15,7 +15,7 @@ Supports failed handling and allows SickBeard to handle all unrar and linking et
 fork=`failed-torrent`
 <p>
 Supports failed handling and allows SickBeard to handle all unrar and linking Plus More.<br>
-fork=`sickrage`
+fork=`sickrage` or `sickragetv`
 
 ## Manual entry based on known forks... 
 ### (seriously though, try `auto` first)
@@ -25,6 +25,9 @@ fork=`default`
 
 ### [SickRage/SickRage](https://github.com/SickRage/SickRage)
 fork=`sickrage`
+
+### [SICKRAGETV/SickRage](https://github.com/SICKRAGETV/SickRage)
+fork=`sickragetv`
 
 ### mr-orange/Sick-Beard	
 [ThePirateBay Branch:](https://github.com/coach0742/Sick-Beard)
