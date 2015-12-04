@@ -77,7 +77,7 @@ python /path/to/nzbToMedia/TorrentToMedia.py
 
 Make it executable: `chmod +x execTorrentToMedia.sh`
 
-### 5. Allow Download Station (on DSM 5.1 and above) to execute scripts when a torrent completes. 
+### 5. Allow Download Station (DSM 5.1 and above) to execute scripts when a torrent completes. 
 
 **i.**  Edit the Download Station AppArmor profile.
 
@@ -108,9 +108,10 @@ Edit settings.json: `vi /usr/syno/etc/packages/DownloadStation/download/settings
 ### Notes
 Output from TorrentToMedia will be logged in a file called "nzbToMedia/logs/nzbtomedia.log".
 
+
 # AppArmor
 
-On DSM 5.1 and above, AppArmor will prevent Download Station executing scripts from running unless all paths are listed in the AppArmor profile for Download Station. Depending on your environment, it may be difficult to tell where the script may fail and exit. You will need to find the correct path to add to the AppArmor profile.
+On DSM 5.1 and above, AppArmor will prevent Download Station from executing scripts unless all paths are listed in the AppArmor profile. Depending on your environment, it may be difficult to tell exactly where the script may fail and exit. You will need to find the correct path and add this to the AppArmor profile.
 
 **i.** Goto Main Menu >> Support Centre >> Log Generation >> System >> Generate logs to download 'debug.dat'.
 
