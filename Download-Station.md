@@ -77,13 +77,24 @@ python /path/to/nzbToMedia/TorrentToMedia.py
 
 Make it executable: `chmod +x execTorrentToMedia.sh`
 
-### 5. Allow Download Station (DSM 5.1 and above) to execute scripts when a torrent completes. 
+### 5. Stop Download Station via package center
+
+### 6. Configure the settings.json to execute the execTorrentToMedia.sh script
+
+Edit settings.json: `vi /usr/syno/etc/packages/DownloadStation/download/settings.json`
+		
+    "script-torrent-done-enabled": true, 
+    "script-torrent-done-filename": "/path/to/execTorrentToMedia.sh",
+
+### 7. Start Download Station via package center
+
+### 8. Allow Download Station (DSM 5.1 and above) to execute scripts when a torrent completes. 
 
 **i.**  Edit the Download Station AppArmor profile.
 
 `vi /etc/apparmor.d/pkg_DownloadStation`
 
-**ii.**  Add any execTorrentToMedia.sh dependant path(s) to the AppArmor profile so dependants can be executed. e.g. nzbToMedia scripts, git, python, ffmpeg. 
+**ii.**  Add execTorrentToMedia.sh and any script dependent path(s) to the AppArmor profile so dependencies can be executed. e.g. nzbToMedia scripts, git, python, ffmpeg. 
 
 ```
 #transmissiond
@@ -94,16 +105,8 @@ Make it executable: `chmod +x execTorrentToMedia.sh`
         /volume*/@optware/{,**}                 rix,  
 ```
 
-### 6. Stop Download Station via package center
+**iii.** Reboot Synology DSM for new AppArmor profile to be applied correctly.
 
-### 7. Configure the settings.json to execute the execTorrentToMedia.sh script
-
-Edit settings.json: `vi /usr/syno/etc/packages/DownloadStation/download/settings.json`
-		
-    "script-torrent-done-enabled": true, 
-    "script-torrent-done-filename": "/path/to/execTorrentToMedia.sh",
-
-### 8. Start Download Station via package center
 
 ### Notes
 Output from TorrentToMedia will be logged in a file called "nzbToMedia/logs/nzbtomedia.log".
