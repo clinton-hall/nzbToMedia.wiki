@@ -88,7 +88,7 @@ Edit settings.json: `vi /usr/syno/etc/packages/DownloadStation/download/settings
 
 ### 7. Start Download Station via package center
 
-### 8. Allow Download Station (DSM 5.1 and above) to execute scripts when a torrent completes. 
+### 8. Allow Download Station (DSM 5.1 and above) to execute scripts when a torrent completes 
 
 **i.**  Edit the Download Station AppArmor profile.
 
@@ -116,14 +116,19 @@ Output from TorrentToMedia will be logged in a file called "nzbToMedia/logs/nzbt
 
 On DSM 5.1 and above, AppArmor will prevent Download Station from executing scripts unless all executable paths and dependencies are listed in /etc/apparmor.d/pkg_DownloadStation. Depending on your environment, it may be difficult to tell exactly where the script may fail and exit should a path not be listed. To troubleshoot this issue, you can try the following...
 
-**i.** Goto Main Menu >> Support Centre >> Log Generation >> System >> Generate logs. This will download 'debug.dat'.
+**i.** On Synology DSM, go to: Main Menu >> Support Centre >> Log Generation >> System >> Generate logs. This will download 'debug.dat'.
 
 **ii.** Rename 'debug.dat' to 'debug.tar' and extract the compressed files. 
 
-**iii.** Open in a text editor (e.g. TextWrangler) and view /dsm/var/log/kern.log and search where profile="/volume*/@appstore/DownloadStation/sbin/scheduler" has failed.
+**iii.** Open the uncompressed files /volume1/ in a text editor (e.g. TextWrangler) and view /dsm/var/log/kern.log and search where profile="/volume*/@appstore/DownloadStation/sbin/scheduler" has failed.
 
 e.g. An apparmor="DENIED" error that shows name="/volume1/@optware/lib/libz.so.1.2.5" can be resolved by adding the following to /etc/apparmor.d/pkg_DownloadStation.
 
 ```
+#transmissiond
+
            /volume*/@optware/{,**}                 rix, 
 ```
+
+### Notes
+Using a wildcard at this path level provides access for all executables at the @optware level.
