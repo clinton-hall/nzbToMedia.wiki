@@ -88,7 +88,7 @@ Make it executable: `chmod +x execTorrentToMedia.sh`
 ```
 #transmissiond
 
-        /volume*/@appstore/sickrage/var/SickRage/contrib/nzbToMedia/{,**}                      rix,          
+        /volume*/@appstore/sickrage/var/SickRage/contrib/nzbToMedia/{,**}   rix,          
         /volume*/@appstore/{,**}                rix,                                                       
         /usr/local/bin/{,**}                    rix,                                                         
         /volume*/@optware/{,**}                 rix,  
