@@ -88,7 +88,7 @@ Edit settings.json: `vi /usr/syno/etc/packages/DownloadStation/download/settings
 
 ### 7. Start Download Station via package center
 
-### 8. Allow Download Station (DSM 5.1 and above) to execute scripts when a torrent completes 
+### 8. Enable Download Station's AppAmor profile (DSM 5.1 and above) to execute scripts when a torrent completes 
 
 **i.**  Edit the Download Station AppArmor profile.
 
@@ -120,9 +120,9 @@ On DSM 5.1 and above, AppArmor will prevent Download Station from executing scri
 
 **ii.** Rename 'debug.dat' to 'debug.tar' and extract the compressed files. 
 
-**iii.** Open the uncompressed files /volume1/ in a text editor (e.g. TextWrangler) and view /dsm/var/log/kern.log and search where profile="/volume*/@appstore/DownloadStation/sbin/scheduler" has failed.
+**iii.** Open the uncompressed files in a text editor (e.g. TextWrangler) and view /dsm/var/log/kern.log and search for profile="/volume*/@appstore/DownloadStation/sbin/scheduler" DENIED logs.
 
-e.g. An apparmor="DENIED" error that shows name="/volume1/@optware/lib/libz.so.1.2.5" can be resolved by adding the following to /etc/apparmor.d/pkg_DownloadStation.
+e.g. An apparmor="DENIED" log that shows name="/volume1/@optware/lib/libz.so.1.2.5" can be resolved by adding the following to /etc/apparmor.d/pkg_DownloadStation.
 
 ```
 #transmissiond
