@@ -88,7 +88,7 @@ Edit settings.json: `vi /usr/syno/etc/packages/DownloadStation/download/settings
 
 ### 7. Start Download Station via package center
 
-### 8. Enable Download Station's AppAmor profile (DSM 5.1 and above) to execute scripts when a torrent completes 
+### 8. Enable Download Station's AppArmor profile (DSM 5.1 and above) to execute scripts when a torrent completes 
 
 **i.**  Edit the Download Station AppArmor profile.
 
