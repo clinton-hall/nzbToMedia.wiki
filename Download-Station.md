@@ -92,7 +92,7 @@ Edit settings.json: `vi /usr/syno/etc/packages/DownloadStation/download/settings
 
 **i.**  Edit the Download Station AppArmor profile.
 
-`vi /etc/apparmor.d/pkg_DownloadStation`
+`vi /var/packages/DownloadStation/target/apparmor/pkg_DownloadStation`
 
 **ii.**  Add execTorrentToMedia.sh and any script dependent path(s) to the AppArmor profile so dependencies can be executed. e.g. nzbToMedia scripts, git, python, ffmpeg. 
 
