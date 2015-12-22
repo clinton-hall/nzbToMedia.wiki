@@ -122,7 +122,7 @@ On DSM 5.1 and above, AppArmor will prevent Download Station from executing scri
 
 **iii.** Open the uncompressed files in a text editor (e.g. TextWrangler) and view /dsm/var/log/kern.log and search for profile="/volume*/@appstore/DownloadStation/sbin/scheduler" DENIED logs.
 
-e.g. An apparmor="DENIED" log that shows name="/volume1/@optware/lib/libz.so.1.2.5" can be resolved by adding the following to /etc/apparmor.d/pkg_DownloadStation.
+e.g. An apparmor="DENIED" log that shows name="/volume1/@optware/lib/libz.so.1.2.5" can be resolved by adding the following to /var/packages/DownloadStation/target/apparmor/pkg_DownloadStation.
 
 ```
 #transmissiond
