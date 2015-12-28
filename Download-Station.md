@@ -114,7 +114,9 @@ Output from TorrentToMedia will be logged in a file called "nzbToMedia/logs/nzbt
 
 # AppArmor
 
-On DSM 5.1 and above, AppArmor will prevent Download Station from executing scripts unless all executable paths and dependencies are listed in /var/packages/DownloadStation/target/apparmor/pkg_DownloadStation. Depending on your environment, it may be difficult to determine exactly where the script may fail and exit should a path not be listed in this profile. To troubleshoot the issue, you can try the following...
+On DSM 5.1 and above, AppArmor will prevent Download Station from executing scripts unless all executable paths and dependencies are listed in 
+`/var/packages/DownloadStation/target/apparmor/pkg_DownloadStation` 
+Depending on your environment, it may be difficult to determine exactly where the script may fail and exit should a path not be listed in this profile. To troubleshoot the issue, you can try the following...
 
 **i.** On Synology DSM, go to: Main Menu >> Support Centre >> Log Generation >> System >> Generate logs. This will download 'debug.dat'.
 
