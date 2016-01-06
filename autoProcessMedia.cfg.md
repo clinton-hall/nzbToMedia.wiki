@@ -52,7 +52,7 @@ clientAgent = Supported clients: `sabnzbd`, `nzbget`
 
 If using SABnzbd
 
-  - sabnzbd_host = The address for SABnzbd access `localhost`
+  - sabnzbd_host = The address for SABnzbd access `http://localhost`
 
   - sabnzbd_port = The port which you use to access SABnzbd Web UI `8080`
 
