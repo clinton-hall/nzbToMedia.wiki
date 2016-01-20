@@ -1,4 +1,4 @@
-# Edit.. 
+# Edit
 We are waiting for Synology to fix the ENVIRONMENT VARIABLE in transmission know as "TR_TORRENT_DIR" which passes a directory (moved/hard linked) to torrents downloaded. TBA 21/01/2016 onwards. This should be fixed shortly.
 
 
