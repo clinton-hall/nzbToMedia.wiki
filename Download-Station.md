@@ -1,7 +1,7 @@
 # Edit
 We are waiting for Synology to fix the ENVIRONMENT VARIABLE in Download Station (Transmission) which is "TR_TORRENT_DIR". This variable does not always represent the final destination/location as specified in the GUI. The incorrect variable returned prevents post processing. You may see something similar to "ENVIRONMENT: TR_TORRENT_DIR: /var/services/download/1877/DOWNLOAD_TR_TMP_DIR" 
 
-TBA 21/01/2016 onwards. This issue should be fixed shortly. A ticket has been raised.
+TBA 21/01/2016 onwards. This issue should be fixed shortly. A ticket has been raised with Synology.
 
 
 # Download Station
