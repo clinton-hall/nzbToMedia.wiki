@@ -1,5 +1,5 @@
 # Edit
-We are waiting for Synology to fix the ENVIRONMENT VARIABLE in transmission know as "TR_TORRENT_DIR" which passes a directory to files downloaded to the final destination for post processing. TBA 21/01/2016 onwards. This should be fixed shortly.
+We are waiting for Synology to fix the ENVIRONMENT VARIABLE in transmission know as "TR_TORRENT_DIR" which passes a directory to files downloaded to the final destination as specified in the GUI for post processing. TBA 21/01/2016 onwards. This should be fixed shortly.
 
 
 # Download Station
