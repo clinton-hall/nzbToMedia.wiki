@@ -1,4 +1,5 @@
-# EDIT.. Waiting for Synology to fix the ENVIRONMENT VARIABLE in transmission "TR_TORRENT_DIR" that passes a temp directory to all scripts. TBA 21/01/2016.
+# EDIT.. 
+Waiting for Synology to fix the ENVIRONMENT VARIABLE in transmission "TR_TORRENT_DIR" that passes a temp directory to all scripts. TBA 21/01/2016.
 
 
 # Download Station
