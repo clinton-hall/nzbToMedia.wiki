@@ -1,5 +1,5 @@
 # Edit
-We are waiting for Synology to fix the ENVIRONMENT VARIABLE in Download Station (Transmission) know as "TR_TORRENT_DIR" which does not always represent the final destination location as specified in the GUI. This prevents post processing. TBA 21/01/2016 onwards. This issue should be fixed shortly. A ticket has been raised.
+We are waiting for Synology to fix the ENVIRONMENT VARIABLE in Download Station (Transmission) know as "TR_TORRENT_DIR" which does not always represent the final destination/location as specified in the GUI. This prevents post processing. TBA 21/01/2016 onwards. This issue should be fixed shortly. A ticket has been raised.
 
 
 # Download Station
