@@ -1,5 +1,5 @@
-# EDIT.. 
-Waiting for Synology to fix the ENVIRONMENT VARIABLE in transmission "TR_TORRENT_DIR" that passes a temp directory to all scripts. TBA 21/01/2016.
+# Edit.. 
+We are waiting for Synology to fix the ENVIRONMENT VARIABLE in transmission know as "TR_TORRENT_DIR" that passes a complete directory (moved/hard linked) to torrents downloaded. TBA 21/01/2016 onwards. At this stage Download Station only provides the temporary directory with this script. To be fixed shortly.
 
 
 # Download Station
