@@ -50,7 +50,7 @@ Note Download Station is using transmission under the hood.
 
 **ii.**  This setting lists all the media files you want to be processed. The default settings are usually pretty safe.
 
-    mediaExtentions: .mkv,.avi,.divx,.xvid,.mov,.wmv,.mp4,.mpg,.mpeg,.vob,.iso
+    mediaExtentions: .mkv,.avi,.divx,.xvid,.mov,.mp4,.mpg,.mpeg,.vob,.iso (.wmv removed due to corrupt spam)
 
 **iii.** This setting lists all the other file extensions you want to be processed. Any other extensions will be ignored and cleaned up.
 
@@ -87,7 +87,7 @@ Edit settings.json: `vi /usr/syno/etc/packages/DownloadStation/download/settings
 
 `vi /var/packages/DownloadStation/target/apparmor/pkg_DownloadStation`
 
-**ii.**  Add execTorrentToMedia.sh and any script dependent path(s) to the AppArmor profile so dependencies can be executed. e.g. nzbToMedia scripts, git, python, ffmpeg. 
+**ii.**  Add TorrentToMedia.py and any script dependent path(s) to the AppArmor profile so dependencies can be executed. e.g. nzbToMedia scripts, git, python, ffmpeg. 
 
 ```
 #transmissiond
@@ -122,7 +122,7 @@ e.g. An apparmor="DENIED" log that shows name="/volume1/@optware/lib/libz.so.1.2
 ```
 #transmissiond
 
-           /volume*/@optware/{,**}                 rix, 
+           /volume*/@optware/{,**}   rix, 
 ```
 
 ### Notes
