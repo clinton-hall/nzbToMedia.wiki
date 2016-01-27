@@ -3,7 +3,7 @@ We are waiting for Synology to fix the ENVIRONMENT VARIABLE in Download Station 
 
 TBA 21/01/2016 onwards. This issue should be fixed shortly. A ticket has been raised with Synology.
 
-Python location should not be an issue if python version you have installed via Synology Package Management. Optware may confuse paths if you have installed python via ipkg. 
+Python location should not be an issue if you have installed via Synology Package Management. Optware may confuse paths if you have installed python via ipkg. 
 
 The command `realpath python` should show you `/volume1/@appstore/python/bin/python2.7`
 
