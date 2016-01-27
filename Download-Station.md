@@ -50,7 +50,7 @@ Note Download Station is using transmission under the hood.
 
 **ii.**  This setting lists all the media files you want to be processed. The default settings are usually pretty safe.
 
-    mediaExtentions: .mkv,.avi,.divx,.xvid,.mov,.mp4,.mpg,.mpeg,.vob,.iso (.wmv removed due to corrupt spam)
+    mediaExtentions: .mkv,.avi,.divx,.xvid,.mov,.mp4,.mpg,.mpeg,.vob,.iso #(.wmv removed due to corrupt spam)
 
 **iii.** This setting lists all the other file extensions you want to be processed. Any other extensions will be ignored and cleaned up.
 
