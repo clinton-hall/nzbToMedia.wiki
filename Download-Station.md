@@ -92,7 +92,8 @@ Edit settings.json: `vi /usr/syno/etc/packages/DownloadStation/download/settings
 
 ```
 #transmissiond
-        
+ 
+        /volume1/@appstore/sickrage/var/SickRage/contrib/nzbToMedia/{,**} rix,  
         /volume*/@appstore/{,**} rix,                                                       
         /usr/local/bin/{,**}     rix,                                                         
         /volume*/@optware/{,**}  rix,  
