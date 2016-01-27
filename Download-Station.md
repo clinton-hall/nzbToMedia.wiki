@@ -128,4 +128,4 @@ e.g. An `apparmor="DENIED"` log that shows `name="/volume1/@optware/lib/libz.so.
 ```
 
 ### Notes
-Using a wildcard at this path level provides access for all executables at the @optware level. You can lock down specific paths or files listed above by providing absolute paths as required which provides extra security.
+Using a wildcard at this path level provides access for all executables at the @optware level. You can lock down specific paths or files listed above by providing absolute paths which provides extra security.
