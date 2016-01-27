@@ -3,6 +3,13 @@ We are waiting for Synology to fix the ENVIRONMENT VARIABLE in Download Station 
 
 TBA 21/01/2016 onwards. This issue should be fixed shortly. A ticket has been raised with Synology.
 
+Python location should be fixed with the latest updated as installed by package manger. Depending on your environment you may need to sym-link to the python version you have installed via Synology Package Management.
+
+```
+lrwxrwxrwx  1 root root       7 2015-12-18 00:09 python -> python2
+lrwxrwxrwx  1 root root       9 2015-12-18 00:09 python2 -> python2.7
+-rwxr-xr-x  1 root root    3492 2015-12-18 00:28 python2.7
+```
 
 # Download Station
 
@@ -67,30 +74,14 @@ Download Station will remove the transmission settings each time it is stopped (
 
 `#  rm ${PACKAGE_DIR}/etc/download/settings.json`
 
-### 4. Create a bash script to tell the system where Python is located and execute TorrentToMedia
-**i.** Choose a location to store the script (e.g. next to your nzbToMedia directory):
-
-`vi execTorrentToMedia.sh`
-
-**ii.** Paste the following lines and change the path to your nzbToMedia directory:
-
-```
-#bin!/bin/sh
-
-PATH=/usr/local/python/bin:$PATH
-python /path/to/nzbToMedia/TorrentToMedia.py
-```
-
-Make it executable: `chmod +x execTorrentToMedia.sh`
-
 ### 5. Stop Download Station via package center
 
-### 6. Configure the settings.json to execute the execTorrentToMedia.sh script
+### 6. Configure the settings.json to execute the TorrentToMedia.py script
 
 Edit settings.json: `vi /usr/syno/etc/packages/DownloadStation/download/settings.json`
 		
     "script-torrent-done-enabled": true, 
-    "script-torrent-done-filename": "/path/to/execTorrentToMedia.sh",
+    "script-torrent-done-filename": "/path/to/TorrentToMedia.py",
 
 ### 7. Start Download Station via package center
 
@@ -104,11 +95,10 @@ Edit settings.json: `vi /usr/syno/etc/packages/DownloadStation/download/settings
 
 ```
 #transmissiond
-
-        /volume*/@appstore/sickrage/var/SickRage/contrib/nzbToMedia/{,**}   rix,          
-        /volume*/@appstore/{,**}                rix,                                                       
-        /usr/local/bin/{,**}                    rix,                                                         
-        /volume*/@optware/{,**}                 rix,  
+        
+        /volume*/@appstore/{,**} rix,                                                       
+        /usr/local/bin/{,**}     rix,                                                         
+        /volume*/@optware/{,**}  rix,  
 ```
 
 **iii.** Reboot Synology DSM for new AppArmor profile to be applied correctly.
