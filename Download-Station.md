@@ -3,7 +3,7 @@ We are waiting for Synology to fix the ENVIRONMENT VARIABLE in Download Station 
 
 TBA 21/01/2016 onwards. This issue should be fixed shortly. A ticket has been raised with Synology.
 
-Python location should be fixed with the latest updated as installed by package manger. Depending on your environment you may need to sym-link to the python version you have installed via Synology Package Management.
+Python location should be fixed with the latest install by package manger. Depending on your environment you may need to sym-link to the python version you have installed via Synology Package Management.
 
 ```
 lrwxrwxrwx  1 root root       7 2015-12-18 00:09 python -> python2
@@ -74,18 +74,18 @@ Download Station will remove the transmission settings each time it is stopped (
 
 `#  rm ${PACKAGE_DIR}/etc/download/settings.json`
 
-### 5. Stop Download Station via package center
+### 4. Stop Download Station via package center
 
-### 6. Configure the settings.json to execute the TorrentToMedia.py script
+### 5. Configure the settings.json to execute the TorrentToMedia.py script
 
 Edit settings.json: `vi /usr/syno/etc/packages/DownloadStation/download/settings.json`
 		
     "script-torrent-done-enabled": true, 
     "script-torrent-done-filename": "/path/to/TorrentToMedia.py",
 
-### 7. Start Download Station via package center
+### 6. Start Download Station via package center
 
-### 8. Enable Download Station AppArmor profile (DSM 5.1 and above) to execute scripts when a torrent completes 
+### 7. Enable Download Station AppArmor profile (DSM 5.1 and above) to execute scripts when a torrent completes 
 
 **i.**  Edit the Download Station AppArmor profile.
 
