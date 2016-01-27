@@ -6,7 +6,7 @@ TBA 29/01/2016 onwards. This issue should be fixed shortly. A ticket has been ra
 Python location should not be an issue if you have installed python via Synology Package Management. Optware may confuse paths if you have installed python via ipkg. Remove this and make sure all paths to python point to the below....
 
 The command `realpath python` should show you `/volume1/@appstore/python/bin/python2.7`
-The AppArmor notes at the end of this wiki should resolve any issue when TorrentToMedia.py cannot locate python.
+Notes throughout this wiki should resolve any issue when TorrentToMedia.py cannot locate python or further library dependancies. AppArmor notes are provided at the end of this wiki.
 
 # Download Station
 
