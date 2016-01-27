@@ -6,6 +6,8 @@ TBA 21/01/2016 onwards. This issue should be fixed shortly. A ticket has been ra
 Python location should be fixed with the latest install by package manger. Depending on your environment you may need to sym-link to the python version you have installed via Synology Package Management.
 
 ```
+/volume1/@appstore/python/bin
+
 lrwxrwxrwx  1 root root       7 2015-12-18 00:09 python -> python2
 lrwxrwxrwx  1 root root       9 2015-12-18 00:09 python2 -> python2.7
 -rwxr-xr-x  1 root root    3492 2015-12-18 00:28 python2.7
