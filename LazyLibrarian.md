@@ -2,4 +2,4 @@
 
 More details to come.
 
-[LazyLibrarian Site](https://github.com/itsmegb/LazyLibrarian)
+[LazyLibrarian Site](https://github.com/DobyTang/LazyLibrarian)
