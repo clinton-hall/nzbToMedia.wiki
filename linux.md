@@ -56,7 +56,7 @@ This will append the tv or movies sub directory again ensuring that all links an
 
 Finally, in SickBeard and Couchpotato, you use /media/tv and /media/movies/ as the final library location to move the renamed files to. 
 
-The best part here is that you use /media in your media player (XBMC, Plex etc) and all media is available from this one directory, but your mocies and TV are both stored on different physical disks.
+The best part here is that you use /media in your media player (XBMC, Plex etc) and all media is available from this one directory, but your movies and TV are both stored on different physical disks.
 
 ###Here is the "flow" of the processing.
 
