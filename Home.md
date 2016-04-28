@@ -41,7 +41,7 @@ Note for Deluge: Win 8 must run in "desktop mode" not "application mode".
 # Media Tools
 
 * [SickBeard](https://github.com/clinton-hall/nzbToMedia/wiki/sickbeard) for TV automation
-* [SickRage](https://github.com/SiCKRAGE/sickrage-issues/wiki/NZBtoMedia) for TV automation
+* [SickRage](https://github.com/Sickrage/Sickrage/wiki/NZBtoMedia) for TV automation
 * [Sonarr](https://github.com/clinton-hall/nzbToMedia/wiki/Sonarr) for TV automation
 * [CouchPotatoServer](https://github.com/clinton-hall/nzbToMedia/wiki/couchpotato) for Movie automation
 * [HeadPhones](https://github.com/clinton-hall/nzbToMedia/wiki/HeadPhones) for Music automation
