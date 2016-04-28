@@ -67,7 +67,7 @@ default_downloadDirectory = Enter the default path to your default download dire
 clientAgent = Set to whatever torrent client you use.
         Supported values: `utorrent`, `transmission`, `deluge`, `rtorrent`, `other`
 
-useLink = Set to `hard` for physical links, `sym` for symbolic links, `move` to move, and `no` to not use links (copy) 
+useLink = Set to `hard` for physical links, `sym` for symbolic links (in destination folder that point to the seeding files), `move` to move, `move-sym` to move and then sym-link back (for seeding), and `no` to not use links (copy) 
 
 outputDirectory = Default output directory (categories will be appended as sub directory to outputDirectory)
 
