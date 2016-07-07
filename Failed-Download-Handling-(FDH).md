@@ -38,7 +38,7 @@ The original, standard version, [midgetspy/Sick-Beard](https://github.com/midget
 
 Tolstyak was the first to develop FDH for Sick Beard in March 2012. Several PRs were made to midgetspy/Sick-Beard but they were never merged so development moved to his fork archived at [Tolstyak/Sick-Beard](https://github.com/hugepants/Sick-Beard "Tolstyak's Sick Beard fork"). This fork regularly pulled in updates from upstream, so it was very similar to the standard version but with the addition of FDH. Development of this fork ended in 2013 but it still works today and its FDH code continues to work great.
 
-Tolstyak's FDH code was added to [mr-orange/Sick-Beard](https://github.com/coach0742/Sick-Beard) and continued in [SickRage](https://github.com/SickRage/SickRage "SickRage Github") (based on Mr Orange).
+Tolstyak's FDH code was added to [mr-orange/Sick-Beard](https://github.com/coach0742/Sick-Beard) and continued in [SickRagetv](https://github.com/SickRagetv/SickRage "SickRagetv Github") (based on Mr Orange) and split over to [SickRage](https://github.com/SickRage/SickRage "SickRage Github")
 
 Of all the Sick Beard+FDH forks, SickRage and SickGear are the only forks in active development. However, the discontinued "Mr Orange TPB" and "Tolstyak" forks are valid working alternatives.
 
@@ -63,6 +63,7 @@ nzbToMedia autoProcessMedia.cfg settings for Sick Beard forks [here](https://git
 | [mr-orange/Sick-Beard: ThePirateBay Branch:](https://github.com/coach0742/Sick-Beard)  | Yes | Torrent support, updated UI | No |
 | [mr-orange/Sick-Beard: Pistachitos Branch](https://github.com/Pistachitos/Sick-Beard)  | ?  | ? | Yes |
 | [thorli/Sick-Beard](https://github.com/thorli/Sick-Beard)  | ? | ? | No |
+| [SickRagetv](https://github.com/SickRagetv/SickRage)  | Yes | Based on Mr Orange with more added features| Yes |
 | [SickRage](https://github.com/SickRage/SickRage)  | Yes | Based on Mr Orange with more added features| Yes |
 | [SickGear](https://github.com/SickGear/SickGear)  | Yes | Based on SickBeard and SickRage | Yes |
 
