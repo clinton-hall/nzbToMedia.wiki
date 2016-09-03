@@ -14,6 +14,8 @@ The following must be configured in SickBeard:
 	
 	v.   Scan and Process = must be unticked.
 
+	vi.  Unpack = must be unticked. 
+
 2. Settings -> Post Processing -> Naming
 	
 	The naming must be specified as per user choice. 
