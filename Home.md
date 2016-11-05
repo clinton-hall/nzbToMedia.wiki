@@ -40,13 +40,23 @@ Note for Deluge: Win 8 must run in "desktop mode" not "application mode".
 
 # Media Tools
 
-* [SickBeard](https://github.com/clinton-hall/nzbToMedia/wiki/sickbeard) for TV automation
-* [SickRage](https://github.com/Sickrage/Sickrage/wiki/NZBtoMedia) for TV automation
-* [Sonarr](https://github.com/clinton-hall/nzbToMedia/wiki/Sonarr) for TV automation
-* [CouchPotatoServer](https://github.com/clinton-hall/nzbToMedia/wiki/couchpotato) for Movie automation
-* [HeadPhones](https://github.com/clinton-hall/nzbToMedia/wiki/HeadPhones) for Music automation
-* [Mylar](https://github.com/clinton-hall/nzbToMedia/wiki/Mylar) for Comic Book automation
-* [Gamez](https://github.com/clinton-hall/nzbToMedia/wiki/Gamez) for Game automation
+__Comic Book Automation__
+* [Mylar](https://github.com/clinton-hall/nzbToMedia/wiki/Mylar)
+
+__Game Automation__
+* [Gamez](https://github.com/clinton-hall/nzbToMedia/wiki/Gamez)
+
+__Movie Automation__
+* [CouchPotatoServer](https://github.com/clinton-hall/nzbToMedia/wiki/couchpotato)
+
+__Music Automation__
+* [HeadPhones](https://github.com/clinton-hall/nzbToMedia/wiki/HeadPhones)
+
+__TV Automation__
+* [Medusa](https://github.com/pymedusa/Medusa/wiki/NZBtoMedia)
+* [SickBeard](https://github.com/clinton-hall/nzbToMedia/wiki/sickbeard)
+* [SickRage](https://github.com/Sickrage/Sickrage/wiki/NZBtoMedia)
+* [Sonarr](https://github.com/clinton-hall/nzbToMedia/wiki/Sonarr)
 
 If you are running multiple instances of any of these tools, look [here](https://github.com/clinton-hall/nzbToMedia/wiki/Multiple-Servers)
 
