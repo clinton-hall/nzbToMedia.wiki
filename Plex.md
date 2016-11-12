@@ -27,3 +27,11 @@ To find section number in PMS than go to
 http://[PMS_IP_Address]:32400/library/sections
 ```
 find in page for word "key" , value of key is section number.
+
+Another method you can use is to login to the web interface like normal, right click on the section you wish to obtain the number from, and select **Copy Link Address**, the link copied to your clipboard should look similar to this:
+
+```
+http://[PMS_IP_Address]:32400/web/index.html#!/server/[SOMERANDOMHASH]/section/7
+```
+
+As you can tell above, the URL you copied has the section number in it.  Voila!
