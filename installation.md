@@ -59,3 +59,12 @@ Download from here [nzbToMedia-v9.2](http://bit.ly/PnuStM)
 Download from here [nzbToMedia-v9.3dev](http://bit.ly/1kBgtVO)
 
 ######[Compiling for Windows from Source](https://github.com/clinton-hall/nzbToMedia/wiki/Compiling-for-Windows)
+
+### Update manually using Git (OS/Linux)
+These instructions will update nzbToMedia and will leave your autoProcessMedia.cfg as-is.
+
+**Ensure that you have made a backup of autoProcessMedia.cfg. Just in case an update of nzbToMedia _might_ overwrite/break your config.**
+
+1. Open Terminal
+2. cd into intended scripts directory (for instance: `cd /volumes/shared/scripts/nzbToMedia`)
+3. issue `git pull`. The update should finish in a few seconds.
