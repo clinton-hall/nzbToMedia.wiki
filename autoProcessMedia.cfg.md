@@ -1,6 +1,6 @@
 Copy the autoProcessMedia.cfg.spec file to autoProcessMedia.cfg and edit config parameters as described here.
 
-##[General]
+## [General]
 
 version_notify = Enable/Disable (`1`/`0`) update notifications
 
@@ -30,7 +30,7 @@ check_media =  media file checking using ffprobe. (This will identify, mark as f
 
 safe_mode = Enable/Disable (`1`/`0`) a safety check to ensure we don't process all downloads in the default_downloadDirectories by mistake.
 
-##[Posix]
+## [Posix]
 
 Process priority setting for External commands (Extractor and Transcoder) on Posix (Unix/Linux/OSX) systems.
  
@@ -40,13 +40,13 @@ ionice_class = `2` Set the ionice scheduling class. 0 for none, 1 for real time,
 
 ionice_classdata = `4` Set the ionice scheduling class data. This defines the class data, if the class accepts an argument. For real time and best-effort, 0-7 is valid data.
 
-##[Network]
+## [Network]
     
 mount_points = Enter Mount points as LocalPath,RemotePath and separate each pair with '|'
 e.g. `MountPoints = /volume1/Public/,E:\|/volume2/share/,\\NAS\`
  
 
-##[Nzb]
+## [Nzb]
     
 clientAgent = Supported clients: `sabnzbd`, `nzbget`
 
@@ -77,7 +77,7 @@ categories = Complete list of categories/labels used in your downloader. `music_
 
 noFlatten =  Complete list of categories that you don't want flattened. i.e you want the directory structure preserved. Particularly useful for userscript. This will accept `UNCAT` for any downloads without a category assigned, but **does not accept `ALL`**. e.g. `music,UNCAT`
 
-If using µtorrent:
+##### If using µtorrent:
 
   - uTorrentWEBui = `http://localhost:8090/gui/`
 
@@ -85,7 +85,7 @@ If using µtorrent:
 
   - uTorrentPWD = your password µTorrent's web UI
 
-If using Transmission (see Transmission's settings.json)
+#### If using Transmission (see Transmission's settings.json)
 
   - TransmissionHost = The address for Transmission access `localhost`
 
@@ -95,7 +95,7 @@ If using Transmission (see Transmission's settings.json)
 
   - TransmissionPWD = your password for Transmission rpc access
 
-If using Deluge:
+#### If using Deluge:
 
   - DelugeHost = The address for Deluge access `localhost`
 
@@ -191,7 +191,7 @@ process_method. set this to `move`, `copy`, `hardlink`, `symlink` as appropriate
 force = set `1` to force the processing of already processed content when running a **manual** scan. (SickRage only)
 
 
-##[HeadPhones]
+## [HeadPhones]
 
 This should match the category passed to the downloader by HeadPhones, all other options go below this category section.<br>
 `[[music]]`
@@ -208,7 +208,7 @@ ssl = Set this to `1` if you access HeadPhones via ssl (https) otherwise leave t
 
 web_root = Set this to the web_root value specified in HeadPhones for Apache Reverse Proxy. (optional)
 
-##[Mylar]
+## [Mylar]
 
 This should match the category passed to the downloader by Mylar, all other options go below this category section.<br>
 `[[comics]]`
@@ -228,7 +228,7 @@ ssl = Set this to `1` if you access Mylar via ssl (https) otherwise leave this a
 web_root = Set this to the web_root value specified in Mylar for Apache Reverse Proxy. (optional)
 
 
-##[Gamez]
+## [Gamez]
 
 This should match the category passed to the downloader by Gamez, all other options go below this category section.<br>
 `[[games]]`
@@ -247,7 +247,7 @@ web_root = Set this to the web_root value specified in Gamez for Apache Reverse 
 
 
 
-##[Extensions]
+## [Extensions]
 compressedExtensions = `.zip, .rar, .7z, .gz, .bz, .tar, .arj, .1, .01, .001`
 
 mediaExtensions = `.mkv, .avi, .divx, .xvid, .mov, .wmv, .mp4, .mpg, .mpeg, .vob, .iso, .m4v`
@@ -347,7 +347,7 @@ outputAudioOtherBitrate = The audio bitrate to use. `128000`
 outputSubtitleCodec = The Subtitle codec to use for embedded subs. `mov_text`
 
 
-##[WakeOnLan]
+## [WakeOnLan]
     
 wake = Enable/Disable (`1`,`0`) Waking of another system before processing.
 
@@ -357,7 +357,7 @@ port = Port to use for WOL command `80`
 
 mac = MAC address of the system to be woken `00:01:2e:2D:64:e1`
 
-##[UserScript]
+## [UserScript]
 
 This should match the category to have the userscript run, all other options go below this category section.<br>
 `[[ALL]]`
@@ -391,11 +391,11 @@ unique_path = Enable/Disable (`1`/`0`) putting each download into a unique direc
 
 watch_dir =Set to path where download client places completed downloads locally for this category. Used for Manual TorrentToMedia.py execution.
 
-##[ASCII]
+## [ASCII]
 
 convert = `0` (default won't do anything). `1` will to convert any "foreign" characters to ASCII (utf-8) before passing to SB/CP etc. Additionally, if using SABnzbd, enable `Special > sanitize_safe` and `Switches > Naming > Replace Illegal Characters in Folder Names`.
 
-##[passwords]
+## [passwords]
 Just create a list of passwords to attempt to use for extraction of password protected archives.
 
 PassWordFile = `/full/path/to/passwords.txt`
