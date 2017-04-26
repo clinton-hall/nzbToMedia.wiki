@@ -100,7 +100,7 @@ example :
 
 **ii.** Set the watch directory for transmission to look in for new .torrent files (if needed)
 				 
-    "watch-dir": "/usr/local/torrents/blackhole/tv',
+    "watch-dir": "/usr/local/torrents/blackhole/tv",
     "watch-dir-enabled": true,
 
 ### Notes
