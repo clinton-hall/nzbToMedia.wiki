@@ -48,6 +48,7 @@ __Game Automation__
 
 __Movie Automation__
 * [CouchPotatoServer](https://github.com/clinton-hall/nzbToMedia/wiki/couchpotato)
+* [Radarr](https://github.com/clinton-hall/nzbToMedia/wiki/radarr)
 
 __Music Automation__
 * [HeadPhones](https://github.com/clinton-hall/nzbToMedia/wiki/HeadPhones)
