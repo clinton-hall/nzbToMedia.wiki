@@ -36,3 +36,13 @@ You can use your favourite text editor to achieve this or can be done with a one
 		`/usr/local/deluge/nzbToMedia/TorrentToMedia.py`	
 
 3. Output from TorrentToMedia will be logged where the scripts reside, in a file called `logs/nzbToMedia.log`
+
+#### Windows Notes
+
+Deluge on Windows cannot execute python scripts directly.  Therefore you cannot directly call "x:\path\to\nzbToMedia\TorrentToMedia.py" directly.  Instead you must create a .bat(ch) file which in turn calls the python script.
+
+The contents of the .bat file should be simply:
+
+`x:\path\to\nzbToMedia\TorrentToMedia.py %1 %2 %3`
+
+Then configure the Execute plugin to run this batch script.  The Execute plugin will pass the 3 internal variables ([ID hash, file name of torrent, folder of torrent](http://dev.deluge-torrent.org/wiki/Plugins/Execute)) to the batch script which in turn calls the TorrentToMedia.py with the three variables.
