@@ -66,6 +66,7 @@ nzbToMedia autoProcessMedia.cfg settings for Sick Beard forks [here](https://git
 | [SickRagetv](https://github.com/SickRagetv/SickRage)  | Yes | Based on Mr Orange with more added features| Yes |
 | [SickRage](https://github.com/SickRage/SickRage)  | Yes | Based on Mr Orange with more added features| Yes |
 | [SickGear](https://github.com/SickGear/SickGear)  | Yes | Based on SickBeard and SickRage | Yes |
+| [Medusa](https://github.com/pymedusa/Medusa)  | Yes | 2017 fork from SickRage | Yes |
 
 # Sonarr
 [Sonarr](https://github.com/Sonarr/Sonarr) added its own implementation of FDH in October 2013. It is in active development, gaining popularity, and is widely praised.
