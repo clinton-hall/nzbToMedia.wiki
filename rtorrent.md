@@ -10,6 +10,7 @@ If you are using rTorrent, perform the following steps to configure postprocessi
 		quicker and less harddisk used, if download and final location are on the same hard-disk
 		set uselink = no to use normal copy options. 
 		Any movement across hard disks / network MUST use "no"
+		?? used when ?? from where to where ?? please explain ??
 		
 	iii. [Torrent] categories: all categories/labels/sub-directories used by your downloader.
 		
