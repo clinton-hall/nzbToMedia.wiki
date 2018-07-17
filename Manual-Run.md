@@ -13,3 +13,15 @@ e.g.:
 `TorrentToMedia.py "16b2463c1f1dab2ecfb38ac481f044d752349218" "My.Show.S02E01.rar" "D:\queue\processing\tv\torrent\"`
 
 for testing purposes the hash ID can be random/gibberish to simply test file operations (though no operation on an active torrent can be performed).
+
+Note, this assumes clientAgent=utorrent
+for other clients, you need to pass the string as defined for that client.
+For Transmission, you need to export the variables into the Environment
+
+```
+export TR_TORRENT_DIR="/share/processing/tv/torrent"
+export TR_TORRENT_NAME="My.Show.S02E01.rar"
+export TR_TORRENT_HASH="16b2463c1f1dab2ecfb38ac481f044d752349218"
+export TR_TORRENT_ID="464475734535433"
+./TorrentToMedia.py
+```
