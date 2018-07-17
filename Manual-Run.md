@@ -16,6 +16,7 @@ for testing purposes the hash ID can be random/gibberish to simply test file ope
 
 Note, this assumes clientAgent=utorrent
 for other clients, you need to pass the string as defined for that client.
+
 For Transmission, you need to export the variables into the Environment
 
 ```
