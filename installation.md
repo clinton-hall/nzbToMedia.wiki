@@ -12,7 +12,8 @@ You system should have python2 existing in the path as a sym-link to python2.7 b
 1. Find out where your python2.7 is `which python2.7`.
 2. Create a sym-link `python2` in the path (probably the same directory as your python2.7 and python executables.)
   - `ln -sf /usr/bin/python2.7 /usr/bin/python2`
-   depending on permissions for your system, you may need to use `sudo` followed by the admin password or `su` to login as admin super user.
+   
+depending on permissions for your system, you may need to use `sudo` followed by the admin password or `su` to login as admin super user.
   - `sudo ln -sf /usr/bin/python2.7 /usr/bin/python2`
 
 In Some cases (e.g. OSX Mavericks) you may have issues sym-linking etc. I have therefore created an `OSX` branch that I will keep up-to-date with `Master`. If you switch to OSX branch these scripts will call python2.7 from system path.
