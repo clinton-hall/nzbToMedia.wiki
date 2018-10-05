@@ -169,6 +169,8 @@ username = Set this to the user name required to log on to the SickBeard web GUI
 
 password = Set this to the password required to log on to the SickBeard web GUI. (optional)
 
+api = Used for SiCKRAGE fork only.
+
 ssl = Set this to `1` if you access SickBeard via ssl (https) otherwise leave this as `0` for http.
 
 web_root = Set this to the web_root value specified in SickBeard for Apache Reverse Proxy. (optional)
