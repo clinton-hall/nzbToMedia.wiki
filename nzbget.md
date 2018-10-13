@@ -12,6 +12,7 @@
   - `Category2PostScript` = `DeleteSamples.py, ResetDateTime.py, nzbToCouchPotato.py, Email.py, Logger.py`
 
   *Email and Logger can be removed if you don't want these enabled*
+
 5. In order for correct failed download handling with SickBeard and CouchPotato
   - NZBGet, Settings, PAR CHECK/REPAIR, HealthCheck = `Delete` 
   - NZBGet, Settings, DOWNLOAD QUEUE, DeleteCleanupDisk = `No`
