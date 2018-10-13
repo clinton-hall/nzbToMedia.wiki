@@ -181,7 +181,7 @@ wait_for = `2` Change this value to the number of minutes to wait for processing
 
 watch_dir = Should be the same as outputDirectory. Only needed for manual run, or if SickBeard and the downloader are on different systems. (optional)
 
-fork = `auto`... For manual fork entry see [SickBeard Forks](https://github.com/clinton-hall/nzbToMedia/wiki/sickbeard-branches). (optional)
+fork = `auto`... For manual fork entry see [SickBeard Forks](https://github.com/clinton-hall/nzbToMedia/wiki/sickbeard-forks). (optional)
 
 nzbExtractionBy = `Downloader`. Set this to `Destination` if you want to pass rar files direct to SickBeard and not use NZBGet or SABnzbd extraction. This only works with a SB fork that supports extraction.
 
