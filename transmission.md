@@ -16,7 +16,7 @@ Copy the autoProcessMedia.cfg.sample to a new file called `autoProcessMedia.cfg`
 
     useLink = Choose an option 
 
-**iii.** Other categories/labels defined for your downloader. Does not include CouchPotato, SickBeard, HeadPhones, Mylar categories. (make sure Tranmission downloads to categories (Like TV) otherwise nzbtomedia does not know the category & how to process)
+**iii.** Other categories/labels defined for your downloader. Does not include CouchPotato, SickBeard, HeadPhones, Mylar categories. (make sure Transmission downloads to categories (Like TV) otherwise nzbtomedia does not know the category & how to process)
 
     categories = music,music_videos,pictures,software
 
