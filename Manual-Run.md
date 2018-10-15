@@ -15,7 +15,8 @@ e.g.:
 for testing purposes the hash ID can be random/gibberish to simply test file operations (though no operation on an active torrent can be performed).
 
 Note, this assumes clientAgent=utorrent
-for other clients, you need to pass the string as defined for that client.
+for other clients, you need to pass the string as defined for that client and detailed below.
+
 
 For Transmission, you need to export the variables into the Environment
 
@@ -26,3 +27,22 @@ export TR_TORRENT_HASH="16b2463c1f1dab2ecfb38ac481f044d752349218"
 export TR_TORRENT_ID="464475734535433"
 ./TorrentToMedia.py
 ```
+
+for qBittorrent you need to pass this as
+
+`./TorrentToMedia.py <torrent folder>|<torrent name>|<Torrent label>|<torrent ID (hash)>`
+
+for vuze
+
+`C:\full\path\to\nzbToMedia\TorrentToMedia.py "<torrent folder><torrent name><Torrent label><torrent ID (hash)>'single'<file name>`
+Note. The `single` here tells the script that the download is a single media file, and uses the file name to identify it.
+
+for deluge
+
+`./TorrentToMedia.py <torrent ID (hash)> <torrent name> <torrent folder>`
+
+for rtirrent
+
+`./TorrentToMedia.py <torrent folder> <torrent name> <Torrent category> <torrent ID (hash)>`
+
+
