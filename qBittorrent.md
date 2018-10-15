@@ -1,0 +1,1 @@
+python TorrentToMedia.py "path/to/sickchill/DL|TORRENTNAME|sickchill|HASH
