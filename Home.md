@@ -25,6 +25,7 @@ If you find any problems with the information presented, have a clearer method o
 * [µTorrent](https://github.com/clinton-hall/nzbToMedia/wiki/utorrent)
 * [Transmission](https://github.com/clinton-hall/nzbToMedia/wiki/transmission)
 * [rTorrent](https://github.com/clinton-hall/nzbToMedia/wiki/rtorrent)
+* [qBittorrent](https://github.com/clinton-hall/nzbToMedia/wiki/qbittorrent)
 * [Download Station (Synology)](https://github.com/clinton-hall/nzbToMedia/wiki/Download-Station)
 * [vuze](https://github.com/clinton-hall/nzbToMedia/wiki/vuze)
 
