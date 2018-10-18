@@ -40,7 +40,7 @@ If you are using qBittorrent, perform the following steps to configure postproce
 
 2. In qBittorrent set the PP script as.
  
-        C:\full\path\to\nzbToMedia\TorrentToMedia.py "%D|%N|%L|%I"
+        C:\full\path\python27\python.exe C:\full\path\to\nzbToMedia\TorrentToMedia.py ""%D"|"%N"|"%L"|"%I""
 
 
 3. Output from TorrentToMedia will be logged where the scripts reside, in a file called "postprocess.log"
