@@ -38,11 +38,11 @@ If you are using rTorrent, perform the following steps to configure postprocessi
 		Configure the remaining settings as describes in nzbToCouchPotato and nzbToSickBeard on the autoProcessMedia.cfg page.
 		
 
-2. In rTorrent (tested on rtorrent 0.9.2). just need to add a line to .rtorrent.rc to execute on download finished.
+2. In rTorrent (tested on rtorrent 0.9.7). just need to add a line to .rtorrent.rc to execute on download finished.
  
-	here is the execution script for .rtorrent.rc (confirm python path, replace /path/to TorrentToMedia.py):
+	here is the execution script for .rtorrent.rc (confirm python path, replace /path/to/TorrentToMedia.py):
 
-        system.method.set_key = event.download.finished,TorrentToMedia,"execute={/usr/bin/python,/path/to/nzbToMedia/TorrentToMedia.py,\"$d.get_base_path=\",\"$d.get_name=\",\"$d.get_custom1=\",\"$d.get_hash=\"}"
+        method.set_key = event.download.finished,TorrentToMedia,"execute=/usr/local/bin/python2,/path/to/TorrentToMedia.py,$d.base_path=,$d.name=,$d.custom1=,$d.hash="
 
 
-3. Output from TorrentToMedia will be logged where the scripts reside, in a file called "postprocess.log"
+3. Output from TorrentToMedia will be logged where the scripts reside, in a file called "nzbtomedia.log"
