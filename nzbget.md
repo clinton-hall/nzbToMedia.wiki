@@ -32,14 +32,20 @@ Under [General] Set the git_path variable to the git binary from the git package
 
 `git_path = /usr/local/git/bin/git`
 
-Make sure the nzbget user is owner of the ppscript folder 'nzbToMedia':
+Make sure the nzbget user is owner of the ppscript folder 'nzbToMedia':   
 
-New package `chown -R sc-nzbget:users /path/to/nzbToMedia`
-Old package `chown -R nzbget:users /path/to/nzbToMedia`
+New SynoCommunity package:  
+`chown -R sc-nzbget:users /path/to/nzbToMedia`   
 
-If nzbToMedia doesn't execute properly after an update, you might need to remove the old *.PYC files. Run inside the nzbToMedia folder:
+Old SynoCommunity package:   
+`chown -R nzbget:users /path/to/nzbToMedia`   
 
-`find . -name '*.pyc' -delete`
+Example:  
+`chown -R sc-nzbget:users /volume1/@appstore/nzbget/share/nzbget/scripts/nzbToMedia`   
+   
+If nzbToMedia doesn't execute properly after an update, you might need to remove the old *.pyc files. Run inside the nzbToMedia folder:
+
+`find . -name "*.pyc" -exec rm -f {} \;`
 
 ### Windows
 
