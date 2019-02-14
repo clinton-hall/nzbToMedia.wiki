@@ -34,7 +34,12 @@ Under [General] Set the git_path variable to the git binary from the git package
 
 Make sure the nzbget user is owner of the ppscript folder 'nzbToMedia':
 
-`chown -R nzbget:users /path/to/nzbToMedia`
+New package `chown -R sc-nzbget:users /path/to/nzbToMedia`
+Old package `chown -R nzbget:users /path/to/nzbToMedia`
+
+If nzbToMedia doesn't execute properly after an update, you might need to remove the old *.PYC files. Run inside the nzbToMedia folder:
+
+`find . -name '*.pyc' -delete`
 
 ### Windows
 
