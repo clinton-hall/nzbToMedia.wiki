@@ -47,6 +47,9 @@ __Comic Book Automation__
 __Game Automation__
 * [Gamez](https://github.com/clinton-hall/nzbToMedia/wiki/Gamez)
 
+__Book Automation__
+* [LazyLibrarian](https://gitlab.com/LazyLibrarian/LazyLibrarian)
+
 __Movie Automation__
 * [CouchPotatoServer](https://github.com/clinton-hall/nzbToMedia/wiki/couchpotato)
 * [Radarr](https://github.com/clinton-hall/nzbToMedia/wiki/radarr)
