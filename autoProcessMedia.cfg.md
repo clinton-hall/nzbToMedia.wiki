@@ -248,6 +248,23 @@ ssl = Set this to `1` if you access Gamez via ssl (https) otherwise leave this a
 web_root = Set this to the web_root value specified in Gamez for Apache Reverse Proxy. (optional)
 
 
+## [LazyLibrarian]
+
+This should match the category passed to the downloader by LazyLibrarian, all other options go below this category section.<br>
+`[[books]]`
+
+enabled = Enable/Disable (`1`/`0`). Enable the appropriate category for LazyLibrarian.
+
+apikey = Enter the api key used for LazyLibrarian.
+
+host = `localhost`
+
+port = `5299`
+
+ssl = Set this to `1` if you access LazyLibrarian via ssl (https) otherwise leave this as `0` for http.
+
+web_root = Set this to the web_root value specified in LazyLibrarian for Apache Reverse Proxy. (optional)
+
 
 ## [Extensions]
 compressedExtensions = `.zip, .rar, .7z, .gz, .bz, .tar, .arj, .1, .01, .001`
