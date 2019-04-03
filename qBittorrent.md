@@ -4,7 +4,7 @@ If you are using qBittorrent, perform the following steps to configure postproce
 
 1. Rename the autoProcessMedia.cfg.sample to autoProcessMedia.cfg and edit the parameters:
 
-        i.   [Torrent] clientAgent = qbitorrent
+        i.   [Torrent] clientAgent = qbittorrent
 
 	ii.  [Torrent] uselink = hard to allow hard-linking of files
 		quicker and less harddisk used, if download and final location are on the same hard-disk
