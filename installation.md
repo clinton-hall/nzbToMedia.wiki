@@ -11,11 +11,12 @@ These scripts call /usr/bin/env python.  Your system should have python existing
 In this example we will use Python 2.7, substitute any supported python version below.
 1. Find out where your python is located.  
   - `which python2.7`
-2. Create a sym-link `python` in the path (probably the same directory as your python executables.)
-  - `ln -sf /usr/bin/python /usr/bin/python2`
+  - for this example, we assume this returned `/usr/bin/python2.7`
+2. Create a sym-link `python` in the path that links to your python executable. 
+  - `ln -sf /usr/bin/python2.7 /usr/bin/python`
 
 depending on permissions for your system, you may need to use `sudo` followed by the admin password or `su` to login as admin super user.
-  - `sudo ln -sf /usr/bin/python /usr/bin/python2`
+  - `sudo ln -sf /usr/bin/python2.7 /usr/bin/python`
 
 ###### Install external tools.
 
