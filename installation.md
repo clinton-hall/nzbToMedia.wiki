@@ -9,7 +9,7 @@
 These scripts call /usr/bin/env python.  Your system should have python existing in the path as a sym-link to a supported python version binary. If not, you will need to create a sym-link to it.
 
 In this example we will use Python 2.7, substitute any supported python version below.
-1. Find out where your python is located.  For example to find python 2.7 run `which python2.7`.
+1. Find out where your python is located.  For example to find python 2.7 run `which python2.7`
 2. Create a sym-link `python` in the path (probably the same directory as your python executables.)
   - `ln -sf /usr/bin/python /usr/bin/python2`
 
