@@ -32,21 +32,21 @@ depending on permissions for your system, you may need to use `sudo` followed by
 
 1. Install [python3.7](https://www.python.org/downloads/release/python-373/)
 2. Install pywin: `pip install pywin32`
-3. Download source 
-  - zip OR
+3. Download source (either zip or git)
+  - zip install
     - Download the source from [https://github.com/clinton-hall/nzbToMedia/archive/master.zip](https://github.com/clinton-hall/nzbToMedia/archive/master.zip)
     - extract the contents of the zip folder into the intended scripts directory
-  - git
+  - git install
     - Install [git](http://git-scm.com/) 
     - cd into intended scripts directory and issue `git clone https://github.com/clinton-hall/nzbToMedia.git`
 4. Download and install [ffmpeg](http://ffmpeg.zeranoe.com/builds/)
-5. Add C:\Python27 to your path
+5. Add python to your path
   - windows/start
   - right-click computer (my Computer)
   - Advanced system settings
   - Environment Variables
   - in System variables, select Path, edit
-  - at the end of "Variable value" files, add `;C:\Python27`
+  - at the end of "Variable value" files, add the path separated by a semicolon.  (e.g. for Python 2.7 add `;C:\Python27`)
 
 
 ### Windows compiled executable binaries (.exe)
