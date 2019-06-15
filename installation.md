@@ -30,7 +30,7 @@ depending on permissions for your system, you may need to use `sudo` followed by
 
 ## Windows from source.
 
-1. Install [python3.7](http://www.python.org/download/releases/3.7.3/)
+1. Install [python3.7](https://www.python.org/downloads/release/python-373/)
 2. Install [pywin](http://sourceforge.net/projects/pywin32/files/pywin32/Build%20218/)
 3. Download source 
   - zip OR
