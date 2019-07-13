@@ -107,6 +107,7 @@ noFlatten =  Complete list of categories that you don't want flattened. i.e you 
 
 deleteOriginal = Enable/Disable (`1`/`0`) deletion of the original files and Torrent from the torrent client. 
 
+chmodDirectory = `0` disables. Otherwise set the 3 digit integer with a leading 0, to apply file and folder permissions in the outPutDirectory. e.g set `0755` to achieve rwxr-xr-x permissions.
 
 
 ## [CouchPotato]
