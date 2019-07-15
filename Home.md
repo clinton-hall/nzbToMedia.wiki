@@ -2,6 +2,13 @@ Welcome to the nzbToMedia wiki!
 
 These pages are open for editing by the community. Please look here for details on how to configure and link the various applications for efficient postprocessing of your media.
 
+**Please Note:**
+
+For NZBs - These scripts can be run as **EITHER** 
+* 1 script `nzbToMedia.py` for all categories, **OR**
+* multiple scripts for multiple categories e.g. `nzbToSickBeard.py` for category `tv`
+Please do not try running both scripts simultaneously. They do the same, it just depends on how you want to configure your downloader to trigger them.
+
 **[New Features that need testing](https://github.com/clinton-hall/nzbToMedia/wiki/Testing)**
 
 If you find any problems with the information presented, have a clearer method of presenting the information, or want to share the configuration you use, please create pages or otherwise edit as needed.
