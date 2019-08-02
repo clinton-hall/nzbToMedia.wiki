@@ -41,13 +41,13 @@ If you are using µTorrent, perform the following steps to configure postprocess
 
 2. In µTorrent go to preferences > Advanced > Run Program > Run this program when torrent finishes:
  
-	i.   Set full path to script, pass paramaters as "%D" "%N" "%L" "%I".
+	i.   Set full path to script, pass paramaters as "%D" "%N" "%L" "%I". (Add the full python path to avoid issues)
 	
-		/usr/local/utorrent/nzbToMedia/TorrentToMedia.py "%D" "%N" "%L" "%I"
+		C:\python37\python.exe C:\nzbToMedia\TorrentToMedia.py %D %N %L %I
 
 	ii.  For Linux users who use uTorrent Server Alpha (3.0 build 27079) there is a [bug](https://forum.utorrent.com/viewtopic.php?id=123076) in the run program configuration which drops the first argument specified. So in order to use this script properly, the correct line for uTorrent Server is:
 
-		/usr/local/utorrent/nzbToMedia/TorrentToMedia.py "%D" "%D" "%N" "%L" "%I"
+		python /usr/local/utorrent/nzbToMedia/TorrentToMedia.py "%D" "%D" "%N" "%L" "%I"
 	
 3. In uTorrent set the following directories.
  
