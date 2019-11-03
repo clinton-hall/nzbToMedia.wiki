@@ -1,5 +1,7 @@
 ### qBittorrent
 
+**Support for Client V4.1.0+ only**
+
 If you are using qBittorrent, perform the following steps to configure postprocessing for "TorrentToMedia":
 
 1. Rename the autoProcessMedia.cfg.sample to autoProcessMedia.cfg and edit the parameters:
