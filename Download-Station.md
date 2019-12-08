@@ -1,11 +1,8 @@
 # Edit
-We are waiting for Synology to fix the ENVIRONMENT VARIABLE in Download Station (Transmission) which is "TR_TORRENT_DIR". This variable does not always represent the final destination/location as specified in the GUI. The incorrect variable returned prevents post processing. You may see something similar to "ENVIRONMENT: TR_TORRENT_DIR: /var/services/download/1877/DOWNLOAD_TR_TMP_DIR" 
+The temporary ENVIRONMENT VARIABLE in Download Station (Transmission) is "TR_TORRENT_DIR". This variable does not represent the final destination/location as specified in the GUI. The incorrect variable returned prevents post processing. You may see something similar to this in nzbToMedia logs:  "ENVIRONMENT: TR_TORRENT_DIR: /var/services/download/1877/DOWNLOAD_TR_TMP_DIR" 
 
-TBA 29/01/2016 onwards. This issue should be fixed shortly. A ticket has been raised with Synology.
-
-Python location should not be an issue if you have installed python via Synology Package Management. Optware may confuse paths if you have installed python via ipkg. Remove this and make sure all paths to python point to the below....
-
-The command `realpath python` should show you `/volume1/@appstore/python/bin/python2.7`
+# Python
+`/bin/python` should be symlinked to `/volume1/@appstore/python3/bin/python3.5`
 Notes throughout this wiki should resolve any issue when TorrentToMedia.py cannot locate python or further library dependancies. AppArmor notes are provided at the end of this wiki.
 
 # Download Station
@@ -93,10 +90,8 @@ Edit settings.json: `vi /usr/syno/etc/packages/DownloadStation/download/settings
 ```
 #transmissiond
  
-        /volume1/@appstore/sickrage/var/SickRage/contrib/nzbToMedia/{,**} rix,  
         /volume*/@appstore/{,**} rix,                                                       
-        /usr/local/bin/{,**}     rix,                                                         
-        /volume*/@optware/{,**}  rix,  
+        /usr/local/bin/{,**}     rix,                                                          
 ```
 
 **iii.** Reboot Synology DSM for new AppArmor profile to be applied correctly.
@@ -124,7 +119,7 @@ e.g. An `apparmor="DENIED"` log that shows `name="/volume1/@optware/lib/libz.so.
 ```
 #transmissiond
 
-           /volume*/@optware/{,**}   rix, 
+           /volume*/@appstore/{,**} rix,  
 ```
 
 ### Notes
