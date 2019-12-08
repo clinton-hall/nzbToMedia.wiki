@@ -123,4 +123,4 @@ e.g. An `apparmor="DENIED"` log that shows `name="/volume1/@apstore/nzbToMedia/T
 ```
 
 ### Notes
-Using a wildcard at this path level provides access for all executables at the @optware level. You can lock down specific paths or files by providing absolute paths which will provide extra security.
+Using a wildcard at this path level provides access for all executables within subfolders of  `/volume1/@appstore`. You can lock down specific paths or files by providing absolute paths which will provide extra security.
