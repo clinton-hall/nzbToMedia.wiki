@@ -7,13 +7,15 @@ The temporary ENVIRONMENT VARIABLE in Download Station (which is basically Trans
 
 To link to the latest version of python:
 ```
-rm /bin/python
+cd /bin
+rm python
 ln -s /volume1/@appstore/python3/bin/python3 python
 ```
 To revert back to the DSM version of python 2.7
 ```
-rm /bin/python
-ln -s /bin/python2 python
+cd /bin
+rm python
+ln -s python2 python
 ```
 
 # Download Station
