@@ -4,7 +4,7 @@ The temporary ENVIRONMENT VARIABLE in Download Station (Transmission) is "TR_TOR
 # Python
 `/bin/python` should be symlinked to `/volume1/@appstore/python3/bin/python3.5`
 Notes throughout this wiki should resolve any issue when TorrentToMedia.py cannot locate python or further library dependancies. 
-**Note: that some functions of DSM 6.2.2-24922 Update 4 and below still require python 2.7 i.e. deleting shared folders from the GUI, so you may need to change this back occasionally**
+**Note: Some functions of DSM 6.2.2-24922 Update 4 and below still require python 2.7 i.e. deleting shared folders from the GUI, so you may need to change this back occasionally**
 
 # Download Station
 
