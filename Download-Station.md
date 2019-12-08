@@ -114,7 +114,7 @@ Depending on your environment, it may be difficult to determine exactly where th
 
 **iii.** Open the uncompressed files in a text editor (e.g. TextWrangler) and view /dsm/var/log/kern.log and search for profile="/volume*/@appstore/DownloadStation/sbin/scheduler" DENIED logs.
 
-e.g. An `apparmor="DENIED"` log that shows `name="/volume1/@optware/lib/libz.so.1.2.5"` can be resolved by adding the following to `/var/packages/DownloadStation/target/apparmor/pkg_DownloadStation`
+e.g. An `apparmor="DENIED"` log that shows `name="/volume1/@apstore/nzbToMedia/TorrentToMedia.py"` can be resolved by adding the following to `/var/packages/DownloadStation/target/apparmor/pkg_DownloadStation`
 
 ```
 #transmissiond
