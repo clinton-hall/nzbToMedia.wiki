@@ -2,9 +2,19 @@
 The temporary ENVIRONMENT VARIABLE in Download Station (which is basically Transmission under the hood, with a few changes) is "TR_TORRENT_DIR". This variable does not represent the final destination/location as specified in the GUI. The incorrect variable returned prevents post processing. You may see something similar to this in nzbToMedia logs:  "ENVIRONMENT: TR_TORRENT_DIR: /var/services/download/1877/DOWNLOAD_TR_TMP_DIR" 
 
 # Python
-`/bin/python` should be symlinked to `/volume1/@appstore/python3/bin/python3.5`
-Notes throughout this wiki should resolve any issue when TorrentToMedia.py cannot locate python or further library dependancies. 
+`/bin/python` can be symlinked to `/volume1/@appstore/python3/bin/python3.5` which can be downloaded from the @appstore 
 **Note: Some functions of DSM 6.2.2-24922 Update 4 and below still require python 2.7 i.e. deleting shared folders from the GUI, so you may need to change this back occasionally**
+
+To link to the latest version of python:
+```
+rm /bin/python
+ln -s /volume1/@appstore/python3/bin/python3 python
+```
+To revert back to the DSM version of python 2.7
+```
+rm /bin/python
+ln -s /bin/python2 python
+```
 
 # Download Station
 
