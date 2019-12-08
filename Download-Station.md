@@ -7,7 +7,7 @@ Notes throughout this wiki should resolve any issue when TorrentToMedia.py canno
 
 # Download Station
 
-If you are using Download Station on your Synology, perform the following steps to configure postprocessing for "TorrentToMedia":
+If you are using Download Station on your Synology, perform the following steps to configure postprocessing for "TorrentToMedia.py":
 
 ### 1. Configure autoProcessMedia.cfg
 Copy new config file from sample (skip this step if you already have autoProcessMedia.cfg)
