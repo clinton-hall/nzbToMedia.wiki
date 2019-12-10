@@ -103,12 +103,15 @@ Edit settings.json: `vi /usr/syno/etc/packages/DownloadStation/download/settings
 ```
 #transmissiond
  
-        /volume*/@appstore/{,**} rix,                                                       
+        /volume*/@appstore/nzbToMedia{,**} rwux,                                                       
         /usr/local/bin/{,**}     rix,                                                          
 ```
 
-**iii.** Reboot Synology DSM for new AppArmor profile to be applied correctly.
-
+**iii.** Restart AppAmor to ensure new profile settings are applied.
+```
+/usr/syno/etc.defaults/rc.sysv/apparmor.sh stop
+/usr/syno/etc.defaults/rc.sysv/apparmor.sh start
+```
 
 ### Notes
 Output from TorrentToMedia will be logged in a file called "nzbToMedia/logs/nzbtomedia.log".
