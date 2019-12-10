@@ -114,7 +114,7 @@ Edit settings.json: `vi /usr/syno/etc/packages/DownloadStation/download/settings
 ```
 
 ### Notes
-Output from TorrentToMedia will be logged in a file called "nzbToMedia/logs/nzbtomedia.log".
+Output from TorrentToMedia will be logged here `/nzbToMedia/logs/nzbtomedia.log"
 
 
 # AppArmor
