@@ -1,5 +1,5 @@
 # Edit
-The temporary ENVIRONMENT VARIABLE in Download Station (which is basically Transmission under the hood, with a few changes) is "TR_TORRENT_DIR". This variable does not represent the final destination/location as specified in the GUI. The incorrect variable returned prevents post processing. You may see something similar to this in nzbToMedia logs:  "ENVIRONMENT: TR_TORRENT_DIR: /var/services/download/1877/DOWNLOAD_TR_TMP_DIR" 
+The temporary ENVIRONMENT VARIABLE in Download Station (which is basically Transmission under the hood with a few Synology changes) is "TR_TORRENT_DIR". This variable does not represent the final destination/location as specified in the GUI. The incorrect variable returned prevents post processing. You may see something similar to this in nzbToMedia logs:  "ENVIRONMENT: TR_TORRENT_DIR: /var/services/download/1877/DOWNLOAD_TR_TMP_DIR" 
 
 # Python
 `/bin/python` can be symlinked to `/volume1/@appstore/python3/bin/python3.5` which should be downloaded from the @appstore 
@@ -11,7 +11,7 @@ cd /bin
 rm python
 ln -s /volume1/@appstore/python3/bin/python3 python
 ```
-To revert link back to the DSM version python 2.7
+To link back to the original DSM version of python 2.7
 ```
 cd /bin
 rm python
@@ -125,14 +125,14 @@ Depending on your environment, it may be difficult to determine exactly where th
 
 **ii.** Rename 'debug.dat' to 'debug.tar' and extract the compressed files. 
 
-**iii.** Open the uncompressed files in a text editor (e.g. TextWrangler) and view /dsm/var/log/kern.log and search for profile="/volume*/@appstore/DownloadStation/sbin/scheduler" DENIED logs.
+**iii.** Open the uncompressed files in a text editor (e.g. TextWrangler) and view /dsm/var/log/apparmor.log and search for profile="/volume*/@appstore/DownloadStation/sbin/scheduler" DENIED logs.
 
 e.g. An `apparmor="DENIED"` log that shows `name="/volume1/@apstore/nzbToMedia/TorrentToMedia.py"` can be resolved by adding the following to `/var/packages/DownloadStation/target/apparmor/pkg_DownloadStation`
 
 ```
 #transmissiond
 
-           /volume*/@appstore/{,**} rix,  
+           /volume*/@appstore/nzbToMedia/{,**} rix,  
 ```
 
 ### Notes
