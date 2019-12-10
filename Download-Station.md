@@ -114,7 +114,7 @@ Edit settings.json: `vi /usr/syno/etc/packages/DownloadStation/download/settings
 ```
 
 ### Notes
-Output from TorrentToMedia will be logged here `/nzbToMedia/logs/nzbtomedia.log"
+Output from TorrentToMedia will be logged here `/nzbToMedia/logs/nzbtomedia.log`
 
 
 # AppArmor
@@ -128,14 +128,14 @@ Depending on your environment, it may be difficult to determine exactly where th
 
 **ii.** Rename 'debug.dat' to 'debug.tar' and extract the compressed files. 
 
-**iii.** Open the uncompressed files in a text editor (e.g. TextWrangler) and view /dsm/var/log/apparmor.log and search for profile="/volume*/@appstore/DownloadStation/sbin/scheduler" DENIED logs.
+**iii.** Open the uncompressed files in a text editor (e.g. TextWrangler) and view `/dsm/var/log/apparmor.log` and search for DENIED logs.
 
 e.g. An `apparmor="DENIED"` log that shows `name="/volume1/@apstore/nzbToMedia/TorrentToMedia.py"` can be resolved by adding the following to `/var/packages/DownloadStation/target/apparmor/pkg_DownloadStation`
 
 ```
 #transmissiond
 
-           /volume*/@appstore/nzbToMedia/{,**} rix,  
+           /volume*/@appstore/nzbToMedia/{,**} rwux,  
 ```
 
 ### Notes
