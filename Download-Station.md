@@ -102,9 +102,7 @@ Edit settings.json: `vi /usr/syno/etc/packages/DownloadStation/download/settings
 
 ```
 #transmissiond
- 
-        /volume*/@appstore/nzbToMedia{,**} rwux,                                                       
-        /usr/local/bin/{,**}     rix,                                                          
+        /volume*/@appstore/nzbToMedia{,**} rwux,                                                                                                       
 ```
 
 **iii.** Restart AppAmor to ensure new profile settings are applied.
