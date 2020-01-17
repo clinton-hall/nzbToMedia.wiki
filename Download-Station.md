@@ -1,5 +1,5 @@
 # Edit
-The temporary ENVIRONMENT VARIABLE in Download Station (which is basically Transmission under the hood with a few Synology changes) is "TR_TORRENT_DIR". This variable does not represent the final destination/location as specified in the GUI. The incorrect variable returned prevents post processing. You may see something similar to this in nzbToMedia logs:  "ENVIRONMENT: TR_TORRENT_DIR: /var/services/download/1877/DOWNLOAD_TR_TMP_DIR" 
+17-01-20120 - Download Station wiki will soon be updated after further testing.
 
 # Python
 `/bin/python` can be symlinked to `/volume1/@appstore/python3/bin/python3.5` which should be downloaded from the @appstore 
