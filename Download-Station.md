@@ -1,5 +1,3 @@
-# Download Station
-
 If you are using Download Station on your Synology, perform the following steps to configure postprocessing for "TorrentToMedia.py":
 
 ### 1. Configure autoProcessMedia.cfg
@@ -16,13 +14,13 @@ Copy the autoProcessMedia.cfg.sample to a new file called `autoProcessMedia.cfg`
 
     useLink = move 
 
-**iii.** Other categories/labels defined for your downloader. Does not include CouchPotato, SickBeard, HeadPhones, Mylar categories. (make sure Tranmission downloads to categories (Like TV) otherwise nzbtomedia does not know the category & how to process)
+**iii.** Default output directory (categories will be appended as sub directory to outputDirectory)
+   
+     outputDirectory = /abs/path/to/complete/
+
+**iv.** Other categories/labels defined for your downloader. Does not include CouchPotato, SickBeard, HeadPhones, Mylar categories. (make sure Download Station downloads to categories (Like TV) otherwise nzbToMedia does not know the category & how to process)
 
     categories = music,music_videos,pictures,software
-
-**iv.** This needs to be where the folder that all the separate applications (Couchpotato, etc.) watch for new content. Category will be added on the end before the content is moved.
-
-    outputDirectory = /abs/path/to/complete/
 
 **v.** Synology Download Station 
 * synoHost = localhost
