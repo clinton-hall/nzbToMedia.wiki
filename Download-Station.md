@@ -30,9 +30,7 @@ Copy the autoProcessMedia.cfg.sample to a new file called `autoProcessMedia.cfg`
 
 **i.** First step is to set the torrent client you are using. This tells the script which variables to expect when the script is called. 
 
-    clientAgent = transmission
-
-Note Download Station is using transmission under the hood.
+    clientAgent = synods
 
 **ii.** useLink - Set to hard for physical links, sym for symbolic links, move to move, and no to not use links (copy). For example:
 
@@ -46,11 +44,11 @@ Note Download Station is using transmission under the hood.
 
     outputDirectory = /abs/path/to/complete/
 
-**v.** Transmission 
-* TransmissionHost = localhost
-* TransmissionPort = 9093
-* TransmissionUSR = 
-* TransmissionPWD = 
+**v.** Synology Download Station 
+* synoHost = localhost
+* synoPort = 5000
+* synoUSR = 
+* synoPWD = 
 
 
 ### `[Extensions]`
@@ -67,11 +65,10 @@ Note Download Station is using transmission under the hood.
 
     metaExtensions: .nfo,.sub,.srt,.jpg,.gif
 
-### 2. Check if the transmission settings file that Download Station is using is present
-`ls /usr/syno/etc/packages/DownloadStation/download` here you should see `settings.json`. If you don't see this file you should start a torrent download with Download Station and then the file will be created.
+### 2. Check if the settings.json file that Download Station is using is present.
+`ls -l /usr/syno/etc/packages/DownloadStation/download` here you should see `settings.json`. If you don't see this file you should start a torrent download with Download Station and then the file will be created.
 
-### 3. Stop Download Station from removing the settings file when it's stopped
-Download Station will remove the transmission settings each time it is stopped (manually or in package center). 
+### 3. Stop Download Station from removing the settings.json file each time the service is stopped
 
 **i.** Edit the start-stop-status script that is used for Download Station:
 
@@ -98,14 +95,15 @@ Edit settings.json: `vi /usr/syno/etc/packages/DownloadStation/download/settings
 
 `vi /var/packages/DownloadStation/target/apparmor/pkg_DownloadStation`
 
-**ii.**  Add TorrentToMedia.py and any script dependent path(s) to the AppArmor profile so dependencies can be executed. e.g. nzbToMedia scripts, git, python, ffmpeg. 
+**ii.**  Add TorrentToMedia.py to the AppArmor profile using rwux permissions so logs can be created and further dependencies can be executed. 
 
 ```
 #transmissiond
         /volume*/@appstore/nzbToMedia{,**} rwux,                                                                                                       
 ```
 
-**iii.** Restart AppAmor to ensure new profile settings are applied.
+**iii.** Restart AppAmor to ensure new profile settings are applied. You may need to do this each time you reboot DSM.
+The Synology Community is waiting on a workaround for this issue.
 ```
 /usr/syno/etc.defaults/rc.sysv/apparmor.sh stop
 /usr/syno/etc.defaults/rc.sysv/apparmor.sh start
@@ -120,13 +118,9 @@ Output from TorrentToMedia will be logged here `/nzbToMedia/logs/nzbtomedia.log`
 On DSM 5.1 and above, AppArmor will prevent Download Station from executing scripts unless all executable paths and dependencies are listed in 
 `/var/packages/DownloadStation/target/apparmor/pkg_DownloadStation`
 
-Depending on your environment, it may be difficult to determine exactly where the script may fail and exit should a path not be listed in this profile. To troubleshoot the issue, you can try the following...
+Depending on your environment, it may be difficult to determine exactly where the script may fail and exit should a path not be listed in this profile. To troubleshoot the issue, you can view the apparmor log...
 
-**i.** On Synology DSM, go to: Main Menu >> Support Centre >> Log Generation >> System >> Generate logs. This will download 'debug.dat'.
-
-**ii.** Rename 'debug.dat' to 'debug.tar' and extract the compressed files. 
-
-**iii.** Open the uncompressed files in a text editor (e.g. TextWrangler) and view `/dsm/var/log/apparmor.log` and search for DENIED logs.
+`vi /var/log/apparmor.log` and search for DENIED logs.
 
 e.g. An `apparmor="DENIED"` log that shows `name="/volume1/@apstore/nzbToMedia/TorrentToMedia.py"` can be resolved by adding the following to `/var/packages/DownloadStation/target/apparmor/pkg_DownloadStation`
 
@@ -137,4 +131,4 @@ e.g. An `apparmor="DENIED"` log that shows `name="/volume1/@apstore/nzbToMedia/T
 ```
 
 ### Notes
-Using a wildcard at this path level provides access for all executables within subfolders of  `/volume1/@appstore`. You can lock down specific paths or files by providing absolute paths which will provide extra security.
+Using a wildcard at this path level provides access for all executables within subfolders of  `/volume1/@appstore/{,**} rix,`. You can lock down specific paths or files by providing absolute paths which will provide extra security.
