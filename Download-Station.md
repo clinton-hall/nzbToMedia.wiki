@@ -122,6 +122,7 @@ e.g. An `apparmor="DENIED"` log that shows `name="/volume1/@apstore/nzbToMedia/T
            /volume*/@appstore/nzbToMedia/{,**} rwux,  
 ```
 **Access Modes**
+
        File permission access modes consists of combinations of the following modes:
 
        r    - read
