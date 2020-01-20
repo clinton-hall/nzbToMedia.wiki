@@ -102,8 +102,7 @@ Edit settings.json: `vi /usr/syno/etc/packages/DownloadStation/download/settings
         /volume*/@appstore/nzbToMedia{,**} rwux,                                                                                                       
 ```
 
-**iii.** Restart AppAmor to ensure new profile settings are applied. You may need to do this each time you reboot DSM.
-The Synology Community is waiting on a workaround for this issue.
+**iii.** Restart AppAmor to ensure new profile settings are applied. You may need to do this each time DSM is started. The Synology Community is waiting on a response from support regarding this issue as the AppArmor pkg_DownloadStation as mentioned above is ignored on start-up.
 ```
 /usr/syno/etc.defaults/rc.sysv/apparmor.sh stop
 /usr/syno/etc.defaults/rc.sysv/apparmor.sh start
@@ -129,6 +128,3 @@ e.g. An `apparmor="DENIED"` log that shows `name="/volume1/@apstore/nzbToMedia/T
 
            /volume*/@appstore/nzbToMedia/{,**} rwux,  
 ```
-
-### Notes
-Using a wildcard at this path level provides access for all executables within subfolders of  `/volume1/@appstore/{,**} rix,`. You can lock down specific paths or files by providing absolute paths which will provide extra security.
