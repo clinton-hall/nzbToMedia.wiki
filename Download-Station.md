@@ -1,23 +1,3 @@
-# Edit
-17-01-20120 - Download Station wiki will soon be updated after further testing.
-
-# Python
-`/bin/python` can be symlinked to `/volume1/@appstore/python3/bin/python3.5` which should be downloaded from the @appstore 
-**Note: Some functions of DSM 6.2.2-24922 Update 4 and below still require python 2.7 i.e. deleting shared folders from the GUI, so you may need to change this back occasionally**
-
-To link to the latest version of python 3:
-```
-cd /bin
-rm python
-ln -s /volume1/@appstore/python3/bin/python3 python
-```
-To link back to the original DSM version of python 2.7
-```
-cd /bin
-rm python
-ln -s python2 python
-```
-
 # Download Station
 
 If you are using Download Station on your Synology, perform the following steps to configure postprocessing for "TorrentToMedia.py":
@@ -59,7 +39,7 @@ Copy the autoProcessMedia.cfg.sample to a new file called `autoProcessMedia.cfg`
 
 **ii.**  This setting lists all the media files you want to be processed. The default settings are usually pretty safe.
 
-    mediaExtentions: .mkv,.avi,.divx,.xvid,.mov,.mp4,.mpg,.mpeg,.vob,.iso #(.wmv removed due to corrupt spam)
+    mediaExtentions: .mkv,.avi,.divx,.xvid,.mov,.mp4,.mpg,.mpeg,.vob,.iso #(.wmv removed due to spam)
 
 **iii.** This setting lists all the other file extensions you want to be processed. Any other extensions will be ignored and cleaned up.
 
@@ -72,7 +52,7 @@ Copy the autoProcessMedia.cfg.sample to a new file called `autoProcessMedia.cfg`
 
 **i.** Edit the start-stop-status script that is used for Download Station:
 
-`vi /var/packages/DownloadStation/scripts/start-stop-status`
+`nano /var/packages/DownloadStation/scripts/start-stop-status`
 
 **ii.** Find the line where the settings.json file is removed and comment it out so that it looks like this:
 
@@ -82,7 +62,7 @@ Copy the autoProcessMedia.cfg.sample to a new file called `autoProcessMedia.cfg`
 
 ### 5. Configure the settings.json to execute the TorrentToMedia.py script
 
-Edit settings.json: `vi /usr/syno/etc/packages/DownloadStation/download/settings.json`
+Edit settings.json: `nano /usr/syno/etc/packages/DownloadStation/download/settings.json`
 		
     "script-torrent-done-enabled": true, 
     "script-torrent-done-filename": "/path/to/TorrentToMedia.py",
@@ -93,7 +73,7 @@ Edit settings.json: `vi /usr/syno/etc/packages/DownloadStation/download/settings
 
 **i.**  Edit the Download Station AppArmor profile.
 
-`vi /var/packages/DownloadStation/target/apparmor/pkg_DownloadStation`
+`nano /var/packages/DownloadStation/target/apparmor/pkg_DownloadStation`
 
 **ii.**  Add TorrentToMedia.py to the AppArmor profile using rwux permissions so logs can be created and further dependencies can be executed. 
 
@@ -102,7 +82,7 @@ Edit settings.json: `vi /usr/syno/etc/packages/DownloadStation/download/settings
         /volume*/@appstore/nzbToMedia{,**} rwux,                                                                                                       
 ```
 
-**iii.** Restart AppAmor to ensure new profile settings are applied. You may need to do this each time DSM is started. The Synology Community is waiting on a response from support regarding this issue as the AppArmor pkg_DownloadStation as mentioned above is ignored on start-up.
+**iii.** Restart AppAmor to ensure new profile settings are applied. You may need to do this each time DSM is started. The Synology Community are waiting on a response from support regarding this issue as the AppArmor profile: pkg_DownloadStation as mentioned above is ignored on start-up.
 ```
 /usr/syno/etc.defaults/rc.sysv/apparmor.sh stop
 /usr/syno/etc.defaults/rc.sysv/apparmor.sh start
@@ -111,20 +91,51 @@ Edit settings.json: `vi /usr/syno/etc/packages/DownloadStation/download/settings
 ### Notes
 Output from TorrentToMedia will be logged here `/nzbToMedia/logs/nzbtomedia.log`
 
+# Python
+`/bin/python` can be symlinked to `/volume1/@appstore/python3/bin/python3.5` which should be downloaded from the @appstore 
+**Note: Some functions of DSM 6.2.2-24922 Update 4 and below still require python 2.7 i.e. deleting shared folders from the GUI, so you may need to change this back occasionally**
+
+To link to the latest version of python 3:
+```
+cd /bin
+rm python
+ln -s /volume1/@appstore/python3/bin/python3 python
+```
+To link back to the original DSM version of python 2.7
+```
+cd /bin
+rm python
+ln -s python2 python
+```
 
 # AppArmor
 
-On DSM 5.1 and above, AppArmor will prevent Download Station from executing scripts unless all executable paths and dependencies are listed in 
-`/var/packages/DownloadStation/target/apparmor/pkg_DownloadStation`
+AppArmor will prevent Download Station from executing scripts unless all executable paths and dependencies are listed in 
+`/var/packages/DownloadStation/target/apparmor/pkg_DownloadStation` and the profile has been applied.
 
 Depending on your environment, it may be difficult to determine exactly where the script may fail and exit should a path not be listed in this profile. To troubleshoot the issue, you can view the apparmor log...
 
-`vi /var/log/apparmor.log` and search for DENIED logs.
+`nano /var/log/apparmor.log` and search for DENIED logs.
 
 e.g. An `apparmor="DENIED"` log that shows `name="/volume1/@apstore/nzbToMedia/TorrentToMedia.py"` can be resolved by adding the following to `/var/packages/DownloadStation/target/apparmor/pkg_DownloadStation`
 
 ```
 #transmissiond
-
            /volume*/@appstore/nzbToMedia/{,**} rwux,  
 ```
+*Access Modes*
+       File permission access modes consists of combinations of the following modes:
+
+       r    - read
+       w    - write -- conflicts with append
+       a    - append -- conflicts with write
+       ux   - unconfined execute
+       Ux   - unconfined execute -- scrub the environment
+       px   - discrete profile execute
+       Px   - discrete profile execute -- scrub the environment
+       cx   - transition to subprofile on execute
+       Cx   - transition to subprofile on execute -- scrub the environment
+       ix   - inherit execute
+       m    - allow PROT_EXEC with mmap(2) calls
+       l    - link
+       k    - lock
