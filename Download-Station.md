@@ -14,7 +14,7 @@ Copy the autoProcessMedia.cfg.sample to a new file called `autoProcessMedia.cfg`
 
     useLink = move 
 
-**iii.** Default output directory (categories will be appended as sub directory to outputDirectory)
+**iii.** Default output directory. Categories will be appended as sub directory to outputDirectory e.g. tv,movie
    
      outputDirectory = /abs/path/to/complete/
 
