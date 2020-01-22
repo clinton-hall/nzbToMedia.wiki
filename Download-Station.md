@@ -80,10 +80,9 @@ Edit settings.json: `nano /usr/syno/etc/packages/DownloadStation/download/settin
         /volume*/@appstore/nzbToMedia{,**} rwux,                                                                                                       
 ```
 
-**iii.** Restart AppAmor to ensure new profile settings are applied. You may need to do this each time DSM is started. The Synology Community are waiting on a response from support regarding this issue as the AppArmor profile: pkg_DownloadStation as mentioned above is ignored on start-up.
+**iii.** Restart AppAmor to ensure new profile settings are applied. You may need to do this each time DSM is started as the change to the above mentioned profile is ignored on start-up. Synology Community are still looking in to this.
 ```
-/usr/syno/etc.defaults/rc.sysv/apparmor.sh stop
-/usr/syno/etc.defaults/rc.sysv/apparmor.sh start
+/usr/syno/etc.defaults/rc.sysv/apparmor.sh restart
 ```
 
 ### Notes
