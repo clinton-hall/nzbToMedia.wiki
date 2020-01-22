@@ -89,7 +89,7 @@ Edit settings.json: `nano /usr/syno/etc/packages/DownloadStation/download/settin
 Output from TorrentToMedia will be logged here `/nzbToMedia/logs/nzbtomedia.log`
 
 # Python
-`/bin/python` can be symlinked to `/volume1/@appstore/python3/bin/python3.5` which should be downloaded from the @appstore 
+`/bin/python` can be symlinked to `/volume1/@appstore/python3/bin/python3.5` which should be downloaded from the Synology Community Package Centre. 
 **Note: Some functions of DSM 6.2.2-24922 Update 4 and below still require python 2.7 i.e. deleting shared folders from the GUI, so you may need to change this back occasionally**
 
 To link to the latest version of python 3:
