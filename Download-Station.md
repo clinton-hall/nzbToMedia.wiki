@@ -43,7 +43,7 @@ Copy the autoProcessMedia.cfg.sample to a new file called `autoProcessMedia.cfg`
 
     metaExtensions: .nfo,.sub,.srt,.jpg,.gif
 
-### 2. Check if the settings.json file that Download Station is using is present.
+### 2. Check if the settings.json file is present.
 `ls -l /usr/syno/etc/packages/DownloadStation/download` here you should see `settings.json`. If you don't see this file you should start a torrent download with Download Station and then the file will be created.
 
 ### 3. Stop Download Station from removing the settings.json file each time the service is stopped
