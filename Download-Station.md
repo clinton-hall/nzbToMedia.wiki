@@ -80,7 +80,7 @@ Edit settings.json: `nano /usr/syno/etc/packages/DownloadStation/download/settin
         /volume*/@appstore/nzbToMedia{,**} rwux,                                                                                                       
 ```
 
-**iii.** Restart AppAmor to ensure new profile settings are applied. You may need to do this each time DSM is started as the change to the above mentioned profile is ignored on start-up. The Synology Community are looking in to this.
+**iii.** Restart AppAmor to ensure new profile settings are applied. You may need to do this each time DSM is started as the change to the above mentioned profile is ignored on start-up. You could also set a scheduled task every 12 hours with the following...
 ```
 /usr/syno/etc.defaults/rc.sysv/apparmor.sh restart
 ```
