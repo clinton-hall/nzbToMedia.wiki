@@ -277,7 +277,7 @@ audioExtensions = `.mp3, .aac, .ogg, .ape, .m4a, .asf, .wma, .flac`
 
 metaExtensions = `.nfo,.sub,.srt,.jpg,.gif`
 
-##[Transcoder]
+## [Transcoder]
 
 getsubs = Enable/Disable (`1`/`0`) download of subtitles.
 
