@@ -1,4 +1,4 @@
-If you are using Download Station on your Synology, perform the following steps to configure postprocessing for "TorrentToMedia.py":
+If you are using Download Station on your Synology, perform the following steps to configure postprocessing for "TorrentToMedia.py" currently only available on the nzbToMedia *nightly* branch (April 2020):
 
 ### 1. Configure autoProcessMedia.cfg
 Copy new config file from sample (skip this step if you already have autoProcessMedia.cfg)
