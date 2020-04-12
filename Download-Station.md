@@ -80,9 +80,10 @@ Edit settings.json: `nano /usr/syno/etc/packages/DownloadStation/download/settin
         /volume*/@appstore/nzbToMedia{,**} rwux,                                                                                                       
 ```
 
-**iii.** Restart AppAmor to ensure new profile settings are applied. You may need to do this each time DSM is started as the change to the above mentioned profile is ignored on start-up. You could also set a scheduled task every 12 hours with the following...
+**iii.** Restart AppAmor to ensure new profile settings are applied. You may need to do this each time DSM is started as the change to the above mentioned profile is ignored on start-up. You could also set a scheduled task every 12 hours with the following and note the 'Restart' option does not work, you will need to stop/start...
 ```
-/usr/syno/etc.defaults/rc.sysv/apparmor.sh restart
+/usr/syno/etc.defaults/rc.sysv/apparmor.sh stop
+/usr/syno/etc.defaults/rc.sysv/apparmor.sh start
 ```
 
 ### Notes
