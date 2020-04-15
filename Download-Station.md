@@ -80,8 +80,8 @@ Edit settings.json: `nano /usr/syno/etc/packages/DownloadStation/download/settin
         /volume*/@appstore/nzbToMedia{,**} rwux,                                                                                                       
 ```
 
-**iii.** Restart AppArmor to ensure new profile settings are applied. You may need to do this each time DSM is re-started as the change to the above-mentioned profile is ignored when at start-up, and only defaults are loaded. 
-To overcome this, go to Task Scheduler, create a Triggered Task as a 'User Defined Script' with Event: Boot-up and paste the following in to the user-defined script section...
+**iii.** Restart AppArmor to ensure new profile settings have been applied. You may need to do this each time DSM is re-started as this change to the above-mentioned profile is ignored at start-up, and only DSM defaults are loaded. 
+To overcome this, go to Task Scheduler, create a Triggered Task as a 'User Defined Script' with Event: Boot-up and paste the following into the user-defined script section...
 ```
 /usr/syno/etc.defaults/rc.sysv/apparmor.sh stop
 /usr/syno/etc.defaults/rc.sysv/apparmor.sh start
@@ -92,8 +92,8 @@ Note: although there is a restart option in DSM, `/usr/syno/etc.defaults/rc.sysv
 Output from TorrentToMedia will be logged here `/nzbToMedia/logs/nzbtomedia.log`
 
 # Python
-`/bin/python` can be symlinked to `/volume1/@appstore/python3/bin/python3.5` which should be downloaded from the Synology Community Package Centre. 
-**Note: Some functions of DSM 6.2.2-24922 Update 4 and below still require python 2.7 i.e. deleting shared folders from the GUI, so you may need to change this back occasionally**
+`/bin/python` can be symlinked to `/volume1/@appstore/python3/bin/python3.5` which can be downloaded from the Synology Community Package Centre (Allan Clark). 
+**Important note: Some functions of DSM still require python 2.7 i.e. deleting shared folders from the GUI, so you may need to change this back occasionally when deleting shares**
 
 To link to the latest version of python 3:
 ```
