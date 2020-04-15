@@ -80,13 +80,13 @@ Edit settings.json: `nano /usr/syno/etc/packages/DownloadStation/download/settin
         /volume*/@appstore/nzbToMedia{,**} rwux,                                                                                                       
 ```
 
-**iii.** Restart AppArmor to ensure new profile settings have been applied. You may need to do this each time DSM is re-started as this change to the above-mentioned profile is ignored at start-up, and only DSM defaults are loaded. 
-To overcome this, go to Task Scheduler, create a Triggered Task as a 'User Defined Script' with Event: Boot-up and paste the following into the user-defined script section...
+**iii.** Restart AppArmor to ensure new profile settings have been applied. You may need to do this each time DSM is re-started as this change to the above-mentioned profile is ignored at start-up. Only DSM defaults are loaded. 
+To overcome this, go to Task Scheduler, create a Triggered Task as a 'User Defined Script' with Event: Boot-up,  paste the following into the user-defined script section, and run the task.
 ```
 /usr/syno/etc.defaults/rc.sysv/apparmor.sh stop
 /usr/syno/etc.defaults/rc.sysv/apparmor.sh start
 ```
-Note: although there is a restart option in DSM, `/usr/syno/etc.defaults/rc.sysv/apparmor.sh restart` will fail and disable your web GUI login, you should stop & start the service separately as per the above.
+Note: although there is a restart option in DSM for this service, `/usr/syno/etc.defaults/rc.sysv/apparmor.sh restart` will fail and eventually disable your web GUI login. You should stop & start the service separately as per the above.
 
 ### Notes
 Output from TorrentToMedia will be logged here `/nzbToMedia/logs/nzbtomedia.log`
