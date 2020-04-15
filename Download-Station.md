@@ -14,7 +14,7 @@ Copy the autoProcessMedia.cfg.sample to a new file called `autoProcessMedia.cfg`
 
     useLink = move 
 
-**iii.** Default output directory. Categories will be appended as sub directory to outputDirectory e.g. tv,movie
+**iii.** Default output directory. Categories will be appended as subdirectory to outputDirectory e.g. tv,movie
    
      outputDirectory = /abs/path/to/complete/
 
@@ -80,11 +80,13 @@ Edit settings.json: `nano /usr/syno/etc/packages/DownloadStation/download/settin
         /volume*/@appstore/nzbToMedia{,**} rwux,                                                                                                       
 ```
 
-**iii.** Restart AppAmor to ensure new profile settings are applied. You may need to do this each time DSM is started as the change to the above mentioned profile is ignored on start-up. You could also set a scheduled task every 12 hours with the following and note the `/usr/syno/etc.defaults/rc.sysv/apparmor.sh restart` option does not work and may disable your web GUI login, you should stop/start the service as per the following...
+**iii.** Restart AppArmor to ensure new profile settings are applied. You may need to do this each time DSM is re-started as the change to the above-mentioned profile is ignored when at start-up, and only defaults are loaded. 
+To overcome this, go to Task Scheduler, create a Triggered Task as a 'User Defined Script' with Event: Boot-up and paste the following in to the user-defined script section...
 ```
 /usr/syno/etc.defaults/rc.sysv/apparmor.sh stop
 /usr/syno/etc.defaults/rc.sysv/apparmor.sh start
 ```
+Note: although there is a restart option in DSM, `/usr/syno/etc.defaults/rc.sysv/apparmor.sh restart` will fail and disable your web GUI login, you should stop & start the services separately.
 
 ### Notes
 Output from TorrentToMedia will be logged here `/nzbToMedia/logs/nzbtomedia.log`
