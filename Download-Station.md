@@ -86,7 +86,7 @@ To overcome this, go to Task Scheduler, create a Triggered Task as a 'User Defin
 /usr/syno/etc.defaults/rc.sysv/apparmor.sh stop
 /usr/syno/etc.defaults/rc.sysv/apparmor.sh start
 ```
-Note: although there is a restart option in DSM, `/usr/syno/etc.defaults/rc.sysv/apparmor.sh restart` will fail and disable your web GUI login, you should stop & start the services separately.
+Note: although there is a restart option in DSM, `/usr/syno/etc.defaults/rc.sysv/apparmor.sh restart` will fail and disable your web GUI login, you should stop & start the services separately as per the above.
 
 ### Notes
 Output from TorrentToMedia will be logged here `/nzbToMedia/logs/nzbtomedia.log`
