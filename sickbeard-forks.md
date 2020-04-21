@@ -15,7 +15,12 @@ Supports failed handling and allows SickBeard to handle all unrar and linking et
 fork=`failed-torrent`
 
 Supports failed handling and allows SickBeard to handle all unrar and linking Plus More.<br>
-fork= `medusa`, `medusa-api`, `sickgear`, `sickchill`, or `sickrage`
+These forks all use user/pass to connect.<br>
+fork= `medusa`, `sickgear`, `sickchill`, or `sickrage`
+
+Supports failed handling and allows SickBeard to handle all unrar and linking Plus More.<br>
+These forks all connect via api.<br>
+fork= `medusa-api`, `sickgear-api`, or `sickchill-api`
 
 ## Manual entry based on known forks... 
 ### (seriously though, try `auto` first)
@@ -27,7 +32,13 @@ fork=`default`
 fork=`sickrage`
 
 ### [SickChill/SickChill](https://github.com/SickChill/SickChill)
-fork=`sickchill`
+fork=`sickchill` or `sickchill-api`
+
+### [SickGear/SickGear](https://github.com/SickGear/SickGear)
+fork=`sickgear` or `sickgear-api`
+
+### [pymedusa/Medusa](https://github.com/pymedusa/Medusa)
+fork=`medusa` or `medusa-api`
 
 ### mr-orange/Sick-Beard	
 [ThePirateBay Branch:](https://github.com/coach0742/Sick-Beard)
