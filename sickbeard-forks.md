@@ -15,7 +15,7 @@ Supports failed handling and allows SickBeard to handle all unrar and linking et
 fork=`failed-torrent`
 
 Supports failed handling and allows SickBeard to handle all unrar and linking Plus More.<br>
-fork=`sickrage`, `sickchill`, `medusa-api`, or `sickgear`
+fork= 'medusa', 'medusa-api', 'sickbeard-api', 'sickgear', 'sickchill', or 'sickrage'
 
 ## Manual entry based on known forks... 
 ### (seriously though, try `auto` first)
