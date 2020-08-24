@@ -68,7 +68,7 @@ __Music Automation__
 __TV Automation__
 * [Medusa](https://github.com/pymedusa/Medusa/wiki/NZBtoMedia)
 * [SickBeard](https://github.com/clinton-hall/nzbToMedia/wiki/sickbeard)
-* [SickChill](https://github.com/clinton-hall/nzbToMedia/wiki/sickchill)
+* [SickChill](https://github.com/SickChill/SickChill/wiki/NZBtoMedia)
 * [SickGear](https://github.com/clinton-hall/nzbToMedia/wiki/sickgear)
 * [SickRage](https://github.com/Sickrage/Sickrage/wiki/NZBtoMedia)
 * [Sonarr](https://github.com/clinton-hall/nzbToMedia/wiki/Sonarr)
