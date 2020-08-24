@@ -1,6 +1,6 @@
 ### [SickGear](https://github.com/SickGear/SickGear)
 
-The following outlines options to be configured in SickGear. This is based on the "SickBeard" config, so please let me know as you identify options that are different:
+The following outlines options to be configured in SickGear:
 	
 1. Settings -> Media Process -> Post-Processing
 
