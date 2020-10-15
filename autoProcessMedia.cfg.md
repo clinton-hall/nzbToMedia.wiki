@@ -154,6 +154,8 @@ remote_path = Enable (`1`) if Couchpotato is on a remote server for this categor
 
 watch_dir = Set to path where download client places completed downloads locally for this category. Used for manual execution of these scripts.
 
+no_status_check = Enable (`1`) if you want to stop a download being marked as failed because we were unable to confirm the movie has been renamed. This is particularly relevant when you are using hard-links in CP (so we can't confirm if files have been moved) and the release was not snatched by CP (and/or we don't have an imdb id) so we are unable to confirm the release status has changed.
+
 
 ## [SickBeard]
 
