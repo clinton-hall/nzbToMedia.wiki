@@ -60,6 +60,7 @@ If using SABnzbd
 
 default_downloadDirectory = Enter the default path to your default download directory (non-category downloads). this directory is protected by safe_mode.
 
+no_manual = `0` default, will perform a manual scan. `1` will prevent a manual scan when invalid arguments received. Particularly helpful when wanting to prevent a manual scan (and re-processing) of an entire download directory. This applies only to nzbTo* scripts.
 
 
 ## [Torrent]
@@ -108,6 +109,8 @@ noFlatten =  Complete list of categories that you don't want flattened. i.e you 
 deleteOriginal = Enable/Disable (`1`/`0`) deletion of the original files and Torrent from the torrent client. 
 
 chmodDirectory = `0` disables. Otherwise set the 3 digit integer with a leading 0, to apply file and folder permissions in the outPutDirectory. e.g set `0755` to achieve rwxr-xr-x permissions.
+
+no_manual = `0` default, will perform a manual scan. `1` will prevent a manual scan when invalid arguments received. Particularly helpful when wanting to prevent a manual scan (and re-processing) of an entire download directory. This applies only to TorrentToMedia script.
 
 
 ## [CouchPotato]
