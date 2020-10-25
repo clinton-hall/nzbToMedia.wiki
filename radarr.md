@@ -37,5 +37,5 @@ The following must be changed in case of transmission
       `[[movies]]`
       - This will make TorrentToMedia recognize `movies` as the Movie directory.
       - If another category is used, enter `"category"`.
-      - If transmission is used, enter `."category"`. e.g. `[[.movies]]`
+      - If an older version of transmission is used, or otherwise the category directory is prefixed with a `.`, enter `."category"`. e.g. `[[.movies]]`
 
