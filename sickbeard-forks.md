@@ -38,7 +38,8 @@ fork=`sickchill` or `sickchill-api`
 fork=`sickgear` or `sickgear-api`
 
 ### [pymedusa/Medusa](https://github.com/pymedusa/Medusa)
-fork=`medusa` or `medusa-api`
+fork=`medusa`, `medusa-api` or `medusa-apiv2`
+medusa-apiv2 supports async postprocessing. For more info: ([wiki](https://github.com/pymedusa/Medusa/wiki/NZBtoMedia#fork--medusa-apiv2))
 
 ### mr-orange/Sick-Beard	
 [ThePirateBay Branch:](https://github.com/coach0742/Sick-Beard)
