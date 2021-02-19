@@ -81,8 +81,11 @@ Edit settings.json: `nano /usr/syno/etc/packages/DownloadStation/download/settin
 ```
 
 **iii.** Restart AppArmor to ensure new profile settings have been applied. You may need to do this each time DSM is re-started as this change to the above-mentioned profile is ignored at start-up. Only DSM defaults are loaded. 
-To overcome this, go to Task Scheduler, create a Triggered Task as a 'User Defined Script' with Event: Boot-up,  paste the following into the user-defined script section, and run the task.
+To overcome this, go to Task Scheduler, create a Triggered Task as a 'User Defined Script' with Event: Boot-up,  paste the following into the user-defined script section, and run the task. 
+
+Note: `sleep 30` will delay the 'User Defined Script' from running by 30 seconds, this may or may not be required on your NAS. You may need to extend this to 60 seconds depending on when this script is triggered in the boot order, depending on your DSM version.
 ```
+sleep 30
 /usr/syno/etc.defaults/rc.sysv/apparmor.sh stop
 /usr/syno/etc.defaults/rc.sysv/apparmor.sh start
 ```
