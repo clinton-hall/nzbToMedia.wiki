@@ -87,7 +87,7 @@ sleep 30
 /usr/syno/etc.defaults/rc.sysv/apparmor.sh stop
 /usr/syno/etc.defaults/rc.sysv/apparmor.sh start
 ```
-Note: `sleep 30` will delay the 'User Defined Script' from running by 30 seconds, this may or may not be required on your NAS. You may need to extend this to 60 seconds depending on when this script is triggered in the boot order, depending on your DSM version.
+Note: `sleep 30` will delay the 'User Defined Script' from running by 30 seconds, this may or may not be required on your NAS. You may need to extend this to 60 seconds depending on when this script is triggered in the boot order.
 
 Note: although there is a restart option in DSM for this service, `/usr/syno/etc.defaults/rc.sysv/apparmor.sh restart` will fail and eventually disable your web GUI login. You should stop & start the service separately as per the above.
 
