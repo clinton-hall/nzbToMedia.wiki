@@ -94,7 +94,7 @@ Note: although there is a restart option in DSM for this service, `/usr/syno/etc
 ### Notes
 Output from TorrentToMedia will be logged here `/nzbToMedia/logs/nzbtomedia.log`
 
-# Python (NOT REQUIRED FOR DSM 7.0)
+# Python (this adjustment is not required for DSM 7.0)
 `/bin/python` can be symlinked to `/volume1/@appstore/python3/bin/python3.5` which can be downloaded from the Synology Community Package Centre (Allan Clark). 
 **Important note: Some functions of DSM still require python 2.7 i.e. deleting shared folders from the GUI, so you may need to change this back occasionally when deleting shares**
 
