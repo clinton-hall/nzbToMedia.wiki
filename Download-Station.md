@@ -67,7 +67,7 @@ Edit settings.json: `nano /usr/syno/etc/packages/DownloadStation/download/settin
 
 ### 6. Start Download Station via package center
 
-### 7. Enable Download Station AppArmor profile (DSM 5.1 and above) to execute scripts when a torrent completes 
+### 7. NOT REQUIRED FOR DSM 7.0. For DSM 5.1 to 6.2.4-xxxx, Enable Download Station AppArmor profile to execute script when a torrent completes 
 
 **i.**  Edit the Download Station AppArmor profile.
 
