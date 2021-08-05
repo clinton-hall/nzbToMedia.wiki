@@ -52,7 +52,7 @@ Copy the autoProcessMedia.cfg.sample to a new file called `autoProcessMedia.cfg`
 
 `nano /var/packages/DownloadStation/scripts/start-stop-status`
 
-**ii.** Find the line where the settings.json file is removed and comment it out so that it looks like this:
+**ii.** Find the line where the settings.json file is removed and comment it out (with a # hash) so that it looks like this:
 
 `#  rm ${PACKAGE_DIR}/etc/download/settings.json`
 
