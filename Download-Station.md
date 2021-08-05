@@ -67,7 +67,7 @@ Edit settings.json: `nano /usr/syno/etc/packages/DownloadStation/download/settin
 
 ### 6. Start Download Station via package center
 
-### 7. NOT REQUIRED FOR DSM 7.0. For DSM 5.1 to 6.2.4-xxxx, Enable Download Station AppArmor profile to execute script when a torrent completes 
+### 7. This adjustment is not required for DSM 7.0. For DSM 5.1 to 6.2.4-xxxx, Enable Download Station AppArmor profile to execute script when a torrent completes 
 
 **i.**  Edit the Download Station AppArmor profile.
 
@@ -111,7 +111,7 @@ rm python
 ln -s python2 python
 ```
 
-# AppArmor (NOT REQUIRED FOR DSM 7.0)
+# AppArmor (this adjustment is not required for DSM 7.0)
 
 AppArmor will prevent Download Station from executing scripts unless all executable paths and dependencies are listed in 
 `/var/packages/DownloadStation/target/apparmor/pkg_DownloadStation` and the profile has been applied.
