@@ -94,7 +94,7 @@ Note: although there is a restart option in DSM for this service, `/usr/syno/etc
 ### Notes
 Output from TorrentToMedia will be logged here `/nzbToMedia/logs/nzbtomedia.log`
 
-# Python
+# Python (NOT REQUIRED FOR DSM 7.0)
 `/bin/python` can be symlinked to `/volume1/@appstore/python3/bin/python3.5` which can be downloaded from the Synology Community Package Centre (Allan Clark). 
 **Important note: Some functions of DSM still require python 2.7 i.e. deleting shared folders from the GUI, so you may need to change this back occasionally when deleting shares**
 
@@ -111,7 +111,7 @@ rm python
 ln -s python2 python
 ```
 
-# AppArmor
+# AppArmor (NOT REQUIRED FOR DSM 7.0)
 
 AppArmor will prevent Download Station from executing scripts unless all executable paths and dependencies are listed in 
 `/var/packages/DownloadStation/target/apparmor/pkg_DownloadStation` and the profile has been applied.
