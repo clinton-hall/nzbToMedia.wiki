@@ -14,7 +14,7 @@
   *Email and Logger can be removed if you don't want these enabled*
 
 5. In order for correct failed download handling with SickBeard and CouchPotato
-  - NZBGet, Settings, PAR CHECK/REPAIR, HealthCheck = `Delete` 
+  - NZBGet, Settings, CHECK AND REPAIR, HealthCheck = `Delete` 
   - NZBGet, Settings, DOWNLOAD QUEUE, DeleteCleanupDisk = `No`
 6. Download Queue, PostStrategy = `Sequential` or `Balanced`
   - Note that if `Aggressive` or `Rocket` is set, nzbToMedia will only allow 1 instance to run at any time, and will therefore have stalled processes running. 
