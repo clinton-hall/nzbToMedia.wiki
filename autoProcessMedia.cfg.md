@@ -70,9 +70,11 @@ clientAgent = Set to whatever torrent client you use.
 
 useLink = Set to `hard` for physical links, `sym` for symbolic links (in destination folder that point to the seeding files), `move` to move, `move-sym` to move and then sym-link back (for seeding), and `no` to not use links (copy) 
 
-outputDirectory = Default output directory (categories will be appended as sub directory to outputDirectory)
+outputDirectory = Default output directory (categories will be appended as sub directory to outputDirectory). outputDirectory is where TorrentToMedia moves files to. When set to move/copy/hard-link the script will process the files from the download directory to the output directory so that SC/SR/SB/CP etc can process those files from that location.
 
-default_downloadDirectory = Enter the default path to your default download directory (non-category downloads). this directory is protected by safe_mode. 
+default_downloadDirectory = Enter the default path to your default download directory (non-category downloads). this directory is protected by safe_mode.
+
+
 
 categories = Complete list of categories/labels used in your downloader. `music_videos,pictures,software`
 
