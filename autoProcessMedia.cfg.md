@@ -135,7 +135,7 @@ ssl = `0`
 Set this to the web_root value specified in CouchPotatoServer for Apache Reverse Proxy. (optional)<br>
 web_root = `""`
 
-Torrent_NoLink = Enable/Disable (`0`/`1`) linking of torrents for this category. If set to `1` all copying/linking is disabled.
+Torrent_NoLink = Enable/Disable (`0`/`1`) linking of torrents for this category. If set to `1` all copying/linking is disabled and will leave the files in place for default application processing.
 
 delay = `65`
 
