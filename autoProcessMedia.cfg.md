@@ -28,6 +28,8 @@ ffmpeg_path = Set to the **parent directory** where your ffmpeg/ffprobe executab
 
 check_media =  media file checking using ffprobe. (This will identify, mark as failed, and then delete any "corrupt" videos/fakes)
 
+require_lan = Required media audio language for media to be deemed valid. Leave blank to disregard media audio language check. A comma separated list will allow you to accept videos as valid if they contain at least 1 or the required language. e.g. `require_lan = eng,jap` will accept any video that has at least and English or Japanese audio stream.
+
 safe_mode = Enable/Disable (`1`/`0`) a safety check to ensure we don't process all downloads in the default_downloadDirectories by mistake.
 
 ## [Posix]
