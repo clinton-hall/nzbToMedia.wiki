@@ -30,7 +30,8 @@ If you have either of your programs on docker, even if you set up the config and
 
 Your Sickbeard, Sonarr or etc. section must also be filled out correctly and enable remote hosts so it can talk to and know to use the mount points you created. (example below)
 
-Example wth anime category added addtionally:
+Example with anime category added addtionally:
+```
 [SickBeard]
     #### autoProcessing for TV Series
     #### tv - category that gets called for post-processing with SB
@@ -89,17 +90,17 @@ Example wth anime category added addtionally:
         **remote_path = 1**
         **watch_dir = "/volume1/downloads/complete/"**
         chmodDirectory = 0
-
+```
 
 The watch directory was filled in with the local directory of where the downloader (sab or nzbget) send the completed download to.
 
 The network category in the nzbtomedia.cfg file must be configured with mount points that point to paths in your docker instance and syno package instance where the completed downloads are.
-
+```
 [Network]
     # Enter Mount points as LocalPath,RemotePath and separate each pair with '|'
     # e.g. MountPoints = /volume1/Public/,E:\|/volume2/share/,\\NAS\
     mount_points = /volume1/downloads/complete, /downloads/complete/
-
+```
 Once you have setup your cfg file and filled in all the sections above you can save your nzbtomedia.cfg.
 
 at this point you can setup the relevant scripts in your sab or nzbget for nzbtomedia for your processor of choice following the guide: https://github.com/clinton-hall/nzbToMedia/wiki and begin testing.
@@ -111,27 +112,28 @@ If you are receiving python errors confirm with bash cmd prompty in your docker 
 If you are receiving folder not found errors confirm you have mapped a docker folder to the same download path as your sab or nzb get
 
 A Failure feedback may look something this from sabnzbd:
-
+```
 [08:11:55] [POSTPROCESS]::SICKBEARD: SUCCESS: The download succeeded, sending a post-process request
 [08:11:55] [POSTPROCESS]::**SICKBEARD: Post-processing attempted but directory doesn't exist: /volume1/downloads/complete/[HorribleSubs].Boruto-Naruto.Next.Generations-162.[720p].3**
 **[08:11:55] [ERROR]::MAIN: A problem was reported in the /volume1/@appstore/sabnzbd/var/scripts/nzbToMedia/nzbToSickBeard.py script.**
 Changing to directory: /volume1/@appstore/sabnzbd/var/scripts/nzbToMedia
-
+```
 This is sab output before adding a link in docker to the completed folder 
 
 ex.
 /volume1/downloads/complete >>> /volume1/downloads/complete
 
 + our network mounts from before from the local path to remote path we fix this issue
+```
 [Network]
     # Enter Mount points as LocalPath,RemotePath and separate each pair with '|'
     # e.g. MountPoints = /volume1/Public/,E:\|/volume2/share/,\\NAS\
     mount_points = /volume1/downloads/complete, /downloads/complete/
-
+```
 once we added the correct local path, mount point in docker for both sides and enabled the remote hosts options on our config we get what we want which is:
 
 **The example output below is sabnzbd on my local syno as a package talking to medusa on a docker container which is technically walled off even though they are the same system so remote host setup applies here**
-
+```
 [08:22:54] [INFO]::MAIN: Loading config from [/volume1/@appstore/sabnzbd/var/scripts/nzbToMedia/autoProcessMedia.cfg]
 [08:22:54] [INFO]::MAIN: Python v3.7 will reach end of life in 1038 days.
 [08:22:54] [INFO]::MAIN: Checking database structure...
@@ -194,7 +196,7 @@ Returning to directory:  /volume1/@appstore/sabnzbd/share/SABnzbd
 -- Cleanup finished --
 
 SickBeard: Successfully post-processed [HorribleSubs].Boruto-Naruto.Next.Generations-162.[720p]!
-
+```
 SAB and Sick were able to confirm the paths on both ends where the completed download folder are because the mount point we setup earlier
 
 In a nutshell we told the script: "Hey this where the completed download folder is on my syno locally and this where the download folder is in my docker"
