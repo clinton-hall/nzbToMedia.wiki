@@ -38,6 +38,14 @@ Support is also available for lib-av as this appears to be the standard supplied
 
 So, install lib-av and enter the path to the avconv and avprobe binaries in autoProcessMedia.cfg as the `ffmpeg_path`
 
+### Docker
+To install _ffmpeg_ into your docker instance e.g. you are running `NZBtoMedia` in a `sabnzbd` container - you'll need to either build a custom docker image to include _ffmpeg_ OR extend the base image to install _ffmpeg_ at runtime.
+
+Most of the pre-built images include the ability to extend the image via the `DOCKER_MODS` & `INSTALL_PACKAGES` environment variable in the docker `*.env` file. See the documentation for the specific image you are using 
+
+e.g if you are using the LinuxServer sabnzbd image see here:
+`https://github.com/linuxserver/docker-sabnzbd?tab=readme-ov-file#docker-mods`
+
 # Tips *(Please add yours here)*
 
 ### Transcoding .iso/.bin or VIDEO_TS folders.
